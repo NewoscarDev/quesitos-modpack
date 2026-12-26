@@ -1,0 +1,12 @@
+# Textos y enlaces propios de Quesitos
+[ejs.app]
+title = "Quesitos"
+
+[ejs.settings]
+sourceGithubLink = "https://github.com/NewoscarDev/quesitos-modpack"
+supportLink = "https://github.com/NewoscarDev/quesitos-modpack/issues"
+
+[ejs.welcome]
+welcomeHeader = "Bienvenido a la aldea"
+welcomeDescription = "Un dragón viejo y gruñón guarda nuestro tesoro, y no es oro: es queso. Aquí se instala todo solo, se actualiza solo y entras directo al servidor."
+welcomeDescCTA = "Solo necesitas tu cuenta de Minecraft Java."

@@ -1,0 +1,50 @@
+<div id="landingContainer" style="display: none;">
+    <header id="barraSuperior">
+        <div id="image_seal_container">
+            <img id="image_seal" src="assets/images/escudo.png" alt=""/>
+            <div id="updateAvailableTooltip"><%- lang('landing.updateAvailableTooltip') %></div>
+        </div>
+        <div id="user_content">
+            <span id="user_text"><%- lang('landing.usernamePlaceholder') %></span>
+            <div id="avatarContainer">
+                <button id="avatarOverlay"><%- lang('landing.usernameEditButton') %></button>
+            </div>
+        </div>
+    </header>
+    <main id="panelPrincipal">
+        <img id="logoPrincipal" src="assets/images/quesitos/logo.png" alt="Quesitos"/>
+        <div id="server_status_wrapper">
+            <span id="antorcha"></span>
+            <span id="landingPlayerLabel"><%- lang('landing.serverStatus') %></span>
+            <span id="player_count"><%- lang('landing.serverStatusPlaceholder') %></span>
+        </div>
+        <div id="launch_content">
+            <button id="launch_button"><span><%- lang('landing.launchButton') %></span></button>
+            <button id="settingsMediaButton" class="tablon"><span><%- lang('landing.settingsTooltip') %></span></button>
+            <button id="botonSalir" class="tablon"><span><%- lang('landing.salir') %></span></button>
+        </div>
+        <div id="launch_details">
+            <div class="ruedaQueso" id="ruedaProgreso"><%- include('rueda') %></div>
+            <div id="launch_details_right">
+                <span id="fraseProgreso"></span>
+                <span id="launch_details_text"><%- lang('landing.launchDetails') %></span>
+                <span id="launch_progress_label">0%</span>
+            </div>
+        </div>
+    </main>
+    <!-- Piezas de Helios que Quesitos no muestra, pero que su lógica necesita. -->
+    <div hidden>
+        <progress id="launch_progress" value="0" max="100"></progress>
+        <button id="server_selection_button"></button>
+        <span id="mojang_status_icon"></span>
+        <div id="mojangStatusEssentialContainer"></div><div id="mojangStatusNonEssentialContainer"></div>
+        <button id="newsButton"></button><div id="newsButtonAlert"></div>
+        <div id="newsContainer"><div id="newsContent">
+            <a id="newsArticleTitle"></a><span id="newsArticleDate"></span><span id="newsArticleAuthor"></span><a id="newsArticleComments"></a>
+            <button id="newsNavigateLeft"></button><span id="newsNavigationStatus"></span><button id="newsNavigateRight"></button>
+            <div id="newsArticleContentScrollable"></div></div>
+            <div id="newsErrorContainer"><div id="newsErrorLoading"><span id="nELoadSpan"></span></div><div id="newsErrorFailed"><button id="newsErrorRetry"></button></div><div id="newsErrorNone"></div></div>
+        </div>
+    </div>
+    <script src="./assets/js/scripts/landing.js"></script>
+</div>

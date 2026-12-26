@@ -1,0 +1,271 @@
+[ejs.landing]
+updateAvailableTooltip = "Actualización disponible"
+usernamePlaceholder = "Jugador"
+usernameEditButton = "Cuenta"
+settingsTooltip = "Opciones"
+salir = "Salir"
+serverStatus = "Servidor:"
+serverStatusPlaceholder = "comprobando…"
+launchButton = "Entrar al servidor"
+launchDetails = "Un momento…"
+newsNavigationStatus = "{currentPage} de {totalPages}"
+
+[ejs.login]
+loginCancelText = "Cancelar"
+
+[ejs.loginOptions]
+loginOptionsTitle = "Identifícate, vikingo"
+explicacion = "Usa la cuenta de Microsoft con la que compraste Minecraft Java. Tu contraseña la escribes en la web de Microsoft: este launcher nunca la ve."
+loginWithMicrosoft = "Entrar con Microsoft"
+cancelButton = "Cancelar"
+
+[ejs.overlay]
+serverSelectHeader = "Servidores"
+serverSelectConfirm = "Elegir"
+serverSelectCancel = "Cancelar"
+accountSelectHeader = "Elige una cuenta"
+accountSelectConfirm = "Elegir"
+accountSelectCancel = "Cancelar"
+
+[ejs.settings]
+navHeaderText = "Opciones"
+navAccount = "Cuenta"
+navMinecraft = "Minecraft"
+navMods = "Mods"
+navJava = "Memoria y Java"
+navLauncher = "Launcher"
+navAbout = "Acerca de"
+navUpdates = "Actualizaciones"
+navDone = "Listo"
+tabAccountHeaderText = "Cuenta"
+tabAccountHeaderDesc = "Añade cuentas o cambia de una a otra."
+addMicrosoftAccount = "+ Añadir cuenta de Microsoft"
+minecraftTabHeaderText = "Minecraft"
+minecraftTabHeaderDesc = "Cómo se abre el juego."
+gameResolutionTitle = "Tamaño de la ventana"
+launchFullscreenTitle = "Abrir a pantalla completa."
+autoConnectTitle = "Entrar directamente al servidor al abrir el juego."
+launchDetachedTitle = "Mantener el juego abierto si cierro el launcher."
+launchDetachedDesc = "Si lo desactivas, al cerrar el launcher también se cerrará el juego."
+tabModsHeaderText = "Mods"
+tabModsHeaderDesc = "Los mods del servidor se instalan y actualizan solos."
+switchServerButton = "Cambiar"
+requiredMods = "Mods obligatorios"
+optionalMods = "Mods opcionales"
+dropinMods = "Mods añadidos a mano"
+addMods = "Añadir mods"
+dropinRefreshNote = "(F5 para actualizar la lista)"
+shaderpacks = "Shaders"
+shaderpackDesc = "Los shaders solo van fluidos en ordenadores potentes. Puedes añadir los tuyos aquí."
+selectShaderpack = "Elegir shader"
+tabJavaHeaderText = "Memoria y Java"
+tabJavaHeaderDesc = "Si el juego va a tirones, prueba a cambiar la memoria."
+memoryTitle = "Memoria"
+maxRAM = "Memoria máxima"
+minRAM = "Memoria mínima"
+memoryDesc = "Lo recomendable para este servidor son 6 GB de máxima. No pongas más de la mitad de la memoria de tu ordenador."
+memoryTotalTitle = "Total"
+memoryAvailableTitle = "Libre"
+javaExecutableTitle = "Programa de Java"
+javaExecSelDialogTitle = "Elige el programa de Java"
+javaExecSelButtonText = "Elegir archivo"
+javaExecDesc = "Se comprueba antes de abrir el juego."
+javaPathDesc = "La ruta debe terminar en <strong>{pathSuffix}</strong>."
+jvmOptsTitle = "Opciones avanzadas de Java"
+jvmOptsDesc = "Solo si sabes lo que haces. No incluyas <em>-Xms</em> ni <em>-Xmx</em>."
+launcherTabHeaderText = "Launcher"
+launcherTabHeaderDesc = "Opciones del propio launcher."
+allowPrereleaseTitle = "Recibir versiones de prueba."
+allowPrereleaseDesc = "Pueden tener novedades sin probar del todo."
+dataDirectoryTitle = "Carpeta de datos"
+selectDataDirectory = "Elige la carpeta de datos"
+chooseFolder = "Elegir carpeta"
+dataDirectoryDesc = "Aquí se guardan el juego, los mods y Java. Tus capturas y ajustes están en la subcarpeta <em>instances</em>."
+aboutTabHeaderText = "Acerca de"
+aboutTabHeaderDesc = "Quesitos está basado en Helios Launcher, de Daniel Scalzi (licencia MIT). No es un producto oficial de Minecraft ni está aprobado por Mojang o Microsoft."
+aboutTitle = "Quesitos"
+stableRelease = "Versión estable"
+versionText = "Versión "
+sourceGithub = "Código (GitHub)"
+support = "Ayuda"
+devToolsConsole = "Consola"
+releaseNotes = "Notas de la versión"
+changelog = "Cambios"
+noReleaseNotes = "Sin notas de la versión"
+viewReleaseNotes = "Ver las notas en GitHub"
+launcherUpdatesHeaderText = "Actualizaciones"
+launcherUpdatesHeaderDesc = "Actualizaciones del launcher. Los mods se actualizan solos al entrar."
+checkForUpdates = "Buscar actualizaciones"
+whatsNew = "Novedades"
+updateReleaseNotes = "Notas de la actualización"
+
+[ejs.waiting]
+waitingText = "Esperando a Microsoft…"
+
+[ejs.welcome]
+continueButton = "Empezar"
+
+[js.quesitos]
+frases = ["Despertando al dragón…", "Afilando hachas…", "Curando el queso…", "Contando los agujeros…", "Encendiendo antorchas…", "Botando el drakkar…", "Escondiendo el gruyer…", "Peinando barbas…"]
+preparandoForge = "Preparando Forge. Solo tarda la primera vez."
+sinClientIdTitulo = "Falta un paso"
+sinClientIdTexto = "Este launcher todavía no está registrado en Microsoft, así que aún no se puede iniciar sesión."
+modManualTitulo = "Falta un trozo de queso"
+modManualTexto = "El autor de <strong>{mod}</strong> pide que cada jugador lo descargue desde su página. Solo tendrás que hacerlo una vez.<br><br>Pulsa el botón, descarga el archivo y vuelve aquí: lo encontraremos en tu carpeta de Descargas y seguiremos solos."
+modManualAbrir = "Abrir la página del mod"
+modManualCancelar = "Ahora no"
+
+[js.index]
+microsoftLoginTitle = "Iniciar sesión con Microsoft"
+microsoftLogoutTitle = "Cerrar sesión de Microsoft"
+
+[js.landing.launch]
+pleaseWait = "Un momento…"
+failureTitle = "No se ha podido abrir el juego"
+failureText = "Vuelve a intentarlo. Si sigue igual, pulsa Ctrl + Mayús + I y manda una captura."
+okay = "Entendido"
+
+[js.landing.selectedAccount]
+noAccountSelected = "Sin cuenta"
+
+[js.landing.selectedServer]
+noSelection = "Sin servidor"
+loading = "Cargando…"
+
+[js.landing.serverStatus]
+server = "Servidor:"
+offline = "apagado o durmiendo"
+players = "Servidor encendido. Jugadores:"
+
+[js.landing.systemScan]
+checking = "Comprobando Java…"
+noCompatibleJava = "Falta Java"
+installJavaMessage = "Minecraft necesita Java {major} de 64 bits. ¿Lo instalamos por ti? Solo lo usará este launcher."
+installJava = "Instalar Java"
+installJavaManually = "Lo instalo yo"
+javaDownloadPrepare = "Preparando la descarga de Java…"
+javaDownloadFailureTitle = "No se ha podido descargar Java"
+javaDownloadFailureText = "Comprueba tu conexión y vuelve a intentarlo."
+javaRequired = "Java es necesario"
+javaRequiredMessage = "Necesitas Java {major} de 64 bits para jugar. Puedes descargarlo de <a href=\"https://adoptium.net/temurin/releases/?version=17\">adoptium.net</a>."
+javaRequiredDismiss = "Entendido"
+javaRequiredCancel = "Volver"
+
+[js.landing.downloadJava]
+findJdkFailure = "No se ha encontrado una descarga de Java."
+javaDownloadCorruptedError = "Java se ha descargado mal. Vuelve a intentarlo."
+extractingJava = "Instalando Java"
+javaInstalled = "Java instalado"
+
+[js.landing.dlAsync]
+loadingServerInfo = "Buscando actualizaciones…"
+fatalError = "Error grave"
+unableToLoadDistributionIndex = "No se ha podido descargar la lista de mods. Comprueba tu conexión."
+pleaseWait = "Un momento…"
+errorDuringLaunchTitle = "No se ha podido abrir el juego"
+seeConsoleForDetails = "Vuelve a intentarlo. Si sigue igual, pulsa Ctrl + Mayús + I y manda una captura."
+validatingFileIntegrity = "Revisando los archivos…"
+errorDuringFileVerificationTitle = "Error al revisar los archivos"
+downloadingFiles = "Descargando mods y juego…"
+errorDuringFileDownloadTitle = "Error en la descarga"
+preparingToLaunch = "Preparando el juego…"
+launchingGame = "Abriendo el juego…"
+doneEnjoyServer = "¡Listo! Nos vemos dentro."
+checkConsoleForDetails = "Pulsa Ctrl + Mayús + I y manda una captura."
+
+[js.overlay]
+dismiss = "Cerrar"
+
+[js.settings.fileSelectors]
+executables = "Programas"
+allFiles = "Todos los archivos"
+
+[js.settings.mstfLogin]
+errorTitle = "Algo ha fallado"
+errorMessage = "No se ha podido iniciar sesión con Microsoft. Vuelve a intentarlo."
+okButton = "Entendido"
+
+[js.settings.mstfLogout]
+errorTitle = "Algo ha fallado"
+errorMessage = "No se ha podido cerrar la sesión. Vuelve a intentarlo."
+okButton = "Entendido"
+
+[js.settings.msftLogin]
+errorTitle = "No se ha podido iniciar sesión"
+errorMessage = "Microsoft no ha aceptado la cuenta. Vuelve a intentarlo."
+okButton = "Entendido"
+
+[js.settings.authAccountSelect]
+selectButton = "Usar esta cuenta"
+selectedButton = "Cuenta en uso &#10004;"
+
+[js.settings.authAccountLogout]
+lastAccountWarningTitle = "Es tu única cuenta"
+lastAccountWarningMessage = "Si cierras sesión, tendrás que volver a entrar para jugar.<br><br>¿Seguro?"
+confirmButton = "Cerrar sesión"
+cancelButton = "Cancelar"
+
+[js.settings.authAccountPopulate]
+username = "Nombre"
+uuid = "UUID"
+selectAccount = "Usar esta cuenta"
+selectedAccount = "Cuenta en uso ✓"
+logout = "Cerrar sesión"
+
+[js.settings.dropinMods]
+removeButton = "Quitar"
+deleteFailedTitle = "No se ha podido borrar<br>{fullName}"
+deleteFailedMessage = "Cierra el juego y vuelve a intentarlo."
+failedToggleTitle = "No se ha podido cambiar algún mod"
+okButton = "Entendido"
+
+[js.settings.serverListing]
+mainServer = "Servidor principal"
+
+[js.settings.java]
+selectedJava = "En uso: Java {version} ({vendor})"
+invalidSelection = "No es válido"
+requiresJava = "Hace falta Java {major} de 64 bits."
+availableOptions = "Opciones disponibles para Java {major}"
+
+[js.settings.about]
+preReleaseTitle = "Versión de prueba"
+stableReleaseTitle = "Versión estable"
+releaseNotesFailed = "Todavía no hay notas de la versión."
+
+[js.settings.updates]
+newReleaseTitle = "Hay una versión nueva"
+newPreReleaseTitle = "Hay una versión de prueba nueva"
+downloadingButton = "Descargando…"
+latestVersionTitle = "Tienes la última versión"
+checkForUpdatesButton = "Buscar actualizaciones"
+checkingForUpdatesButton = "Buscando…"
+
+[js.uibinder.startup]
+fatalErrorTitle = "No hay conexión con Quesitos"
+fatalErrorMessage = "No se ha podido descargar la información del servidor y no hay ninguna copia guardada.<br><br>Comprueba tu conexión a internet y vuelve a abrir el launcher."
+closeButton = "Cerrar"
+
+[js.uibinder.validateAccount]
+failedMessageTitle = "La sesión ha caducado"
+failedMessage = "No se ha podido renovar la sesión de <strong>{account}</strong>. Elige otra cuenta o vuelve a entrar."
+failedMessageSelectAnotherAccount = "No se ha podido renovar la sesión de <strong>{account}</strong>. Vuelve a entrar."
+loginButton = "Entrar"
+selectAnotherAccountButton = "Elegir otra cuenta"
+
+[js.uicore.autoUpdate]
+checkingForUpdateButton = "Buscando…"
+installNowButton = "Instalar ahora"
+checkForUpdatesButton = "Buscar actualizaciones"
+
+[js.auth.microsoft.error]
+noProfileTitle = "Esta cuenta no tiene Minecraft"
+noProfileDesc = "Si lo has comprado hace poco, crea antes tu perfil en <a href=\"https://minecraft.net/\">minecraft.net</a>. Comprueba también que es la cuenta con la que lo compraste."
+noXboxAccountTitle = "Falta el perfil de Xbox"
+noXboxAccountDesc = "Esta cuenta de Microsoft no tiene perfil de Xbox. Créalo gratis en xbox.com y vuelve a intentarlo."
+xblBannedTitle = "Xbox Live no está disponible"
+xblBannedDesc = "Xbox Live no está disponible en el país de esta cuenta."
+under18Title = "Hace falta permiso de un adulto"
+under18Desc = "Un adulto tiene que añadir esta cuenta a su familia de Microsoft."
+unknownTitle = "Error desconocido al entrar"
+unknownDesc = "Vuelve a intentarlo dentro de un rato."

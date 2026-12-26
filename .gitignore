@@ -3,3 +3,6 @@
 *.exe
 __pycache__/
 /pruebas/
+node_modules/
+dist/
+!launcher/libraries/java/PackXZExtract.jar
