@@ -1,0 +1,20 @@
+# Cómo entrar a Quesitos
+
+Necesitas Windows 10 u 11, una cuenta de Microsoft con **Minecraft Java comprado**, 8 GB de memoria (mejor 16) y unos 3 GB libres.
+
+1. Descarga **Quesitos.exe** y ábrelo. Si Windows dice que protegió tu PC, pulsa **Más información → Ejecutar de todas formas**. Sale porque el programa no está firmado; descárgalo solo del enlace que te pasemos nosotros.
+2. Pulsa **Instalar**.
+3. Cuando salga **«Falta un trozo de queso»**, pulsa **Abrir la página** y descarga el mod. Si el navegador pregunta, elige **Conservar**. No hay que abrirlo ni moverlo.
+4. Inicia sesión con tu cuenta de Microsoft. Si tu navegador ya tenía una sesión abierta, puede entrar solo con esa cuenta.
+5. Espera a que se descarguen los mods. El juego se abre y entra al servidor.
+
+**Las próximas veces:** doble clic en el icono **Quesitos** del escritorio. Los mods se actualizan solos.
+
+## Si algo falla
+
+- **No se puede conectar o «Unknown host»:** el servidor está apagado. Pregunta en Discord.
+- **Se abrió con la cuenta equivocada:** abre `%LOCALAPPDATA%\Quesitos\prism\prismlauncher.exe` y cámbiala arriba a la derecha.
+- **Va a tirones:** en ese mismo programa, clic derecho en Quesitos → **Editar → Configuración → Memoria**.
+- **Desinstalar:** borra la carpeta `%LOCALAPPDATA%\Quesitos` y el icono. Ahí están también tus capturas y ajustes.
+
+El juego se abre con [Prism Launcher](https://prismlauncher.org), un programa libre. Quesitos no es un producto oficial de Minecraft ni está aprobado por Mojang o Microsoft, ni por Prism Launcher.

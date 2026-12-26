@@ -6,3 +6,4 @@ __pycache__/
 node_modules/
 dist/
 !launcher/libraries/java/PackXZExtract.jar
+!instalador/recursos/packwiz-installer-bootstrap.jar
