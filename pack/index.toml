@@ -22,11 +22,11 @@ hash = "25a67f55dfec38e19f4d50b5849fa4237ad9bc68b4a26aaadcad08f7a200cb9a"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/fondo.jpg"
-hash = "1a304fb56fb09464c9131371e40bd8b9916540941c91f21d853d4d906660acfe"
+hash = "eead5a0eff9292c548208e484bea0ea532ea207fab080a57382aa78eedaed3b3"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/gracias.png"
-hash = "079bd2736b23aaf24d4f574bfdce2bc130ac4991c3878d25302cbddaac248980"
+hash = "2781a304cd9c738faef0f282f044eb46a06ffec7d8763aa31c9c34f99733afb9"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/logo.png"
@@ -294,7 +294,7 @@ hash = "4a55fc019a553705b5558d5c1cda4bf2741c9ab7758cf54c6983ee6dc7ed6a6b"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/version.png"
-hash = "01cdf603d0614961d87c29fc1002751570ef346e6029a102243243d1b56e20b2"
+hash = "69e09db3b03d82da78b8aaaf0463226914b315b67e65a3286a66d4bc150fca4e"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -302,11 +302,11 @@ hash = "732c590a7bdf49b74c250bc1ce7611caa72c57f4037f565fd341a506cdd36168"
 
 [[files]]
 file = "config/fancymenu/customization/quesitos_menu.txt"
-hash = "3a5d80fae965097472086a7754b155b3ff2ed7b8feb9406b73ad9c83dd1357de"
+hash = "f0f5194db921d2530033d5fb0580bbe952668323bc24f02cec9ff02c2f0ee3de"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "fc71c3b9478ab5ad16cf4544dc65c632b04cd7b5fcd658d4ae118f88d5bfe7cd"
+hash = "b1c0f9ca5daabb1ff2c43892f52607e1676db6b7fe1801b6f4eeb2903d2d1f4f"
 
 [[files]]
 file = "mods/a-good-place.pw.toml"
@@ -835,5 +835,5 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "68fc4fc1639d86037dda9bfd21fe23e95b011845d10d8dadca9152639b06e928"
+hash = "ac25a6eaebeb45c9fcfd5018a7235dd9236c653d13d934b002a7e744c3b72d29"
 preserve = true

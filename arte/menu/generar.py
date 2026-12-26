@@ -14,10 +14,12 @@ partes = ["type = fancymenu_layout\n"]
 def bloque(tipo, **p):
     partes.append(tipo + " {\n" + "".join(f"  {k} = {v}\n" for k, v in p.items()) + "}\n")
 
-def elemento(tipo, ident, x, cy, w, h, condicion=None, ancla="mid-left", **extra):
-    """x: borde izquierdo; cy: centro vertical. Con otra ancla, x y cy son desplazamientos."""
-    dy = cy - 540 if ancla == "mid-left" else cy
-    p = {"element_type": tipo, "instance_identifier": ident, "anchor_point": ancla, "x": round(x / 2), "y": round(dy / 2),
+ORIGEN = {"mid-left": (0, 540), "bottom-left": (0, 1080), "bottom-right": (1920, 1080)}
+def elemento(tipo, ident, x0, y0, w, h, condicion=None, ancla="mid-left", **extra):
+    """x0, y0: esquina superior izquierda. FancyMenu guarda su distancia al ancla
+    (sin sticky_anchor no descuenta el tamaño de la pieza)."""
+    ox, oy = ORIGEN[ancla]
+    p = {"element_type": tipo, "instance_identifier": ident, "anchor_point": ancla, "sticky_anchor": "false", "x": round((x0 - ox) / 2), "y": round((y0 - oy) / 2),
          "width": round(w / 2), "height": round(h / 2), "stay_on_screen": "false", "should_be_affected_by_decoration_overlays": "false"}
     if condicion:
         c, r = ident + "-cond", ident + "-req"
@@ -26,14 +28,14 @@ def elemento(tipo, ident, x, cy, w, h, condicion=None, ancla="mid-left", **extra
         p[f"[loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:{condicion}][req_id:{r}]"] = SERVIDOR
     p.update(extra); bloque("element", **p)
 
-def boton(ident, x, cy, w, h, accion, valor=""):
+def boton(ident, x, y, w, h, accion, valor=""):
     b, a = ident + "-bloque", ident + "-accion"
-    elemento("custom_button", ident, x, cy, w, h, label="", backgroundnormal=f"{IMG}{ident}.png", backgroundhovered=f"{IMG}{ident}-luz.png",
+    elemento("custom_button", ident, x, y, w, h, label="", backgroundnormal=f"{IMG}{ident}.png", backgroundhovered=f"{IMG}{ident}-luz.png",
              button_element_executable_block_identifier=b, navigatable="true",
              **{f"[executable_block:{b}][type:generic]": f"[executables:{a};]", f"[executable_action_instance:{a}][action_type:{accion}]": valor})
 
-def texto(ident, x, cy, w, h, contenido, escala, **k):
-    elemento("text_v2", ident, x, cy, w, h, source_mode="direct", source=contenido, scale=escala, interactable="false",
+def texto(ident, x, y, w, h, contenido, escala, **k):
+    elemento("text_v2", ident, x, y, w, h, source_mode="direct", source=contenido, scale=escala, interactable="false",
              parse_markdown="false", auto_line_wrapping="false", user_scrolling="false", **k)
 
 bloque("layout-meta", identifier="quesitos_menu", render_custom_elements_behind_vanilla="false", last_edited_time=0, is_enabled="true",
@@ -44,14 +46,11 @@ bloque("menu_background", background_type="image", instance_identifier="fondo", 
 bloque("customization", action="backgroundoptions", keepaspectratio="true")
 
 POS = json.loads((raiz / "arte/menu/posiciones.json").read_text(encoding="utf-8"))
-def sitio(n, ancla="mid-left"):
-    """Traduce la caja de la pieza (x0, y0, x1, y1) a x, y, ancho y alto respecto a su ancla."""
+def sitio(n):
     x0, y0, x1, y1 = POS[n]
-    if ancla == "bottom-right": return x1 - 1920, y1 - 1080, x1 - x0, y1 - y0
-    if ancla == "bottom-left": return x0, y1 - 1080, x1 - x0, y1 - y0
-    return x0, (y0 + y1) / 2, x1 - x0, y1 - y0
+    return x0, y0, x1 - x0, y1 - y0
 def imagen(ident, archivo, donde, condicion=None, ancla="mid-left"):
-    elemento("image", ident, *sitio(donde, ancla), condicion, ancla, source=IMG + archivo)
+    elemento("image", ident, *sitio(donde), condicion, ancla, source=IMG + archivo)
 def jugadores(parte):  # el servidor responde "3/20"; 0 = conectados, 1 = máximo
     total = '{"placeholder":"serverplayercount","values":{"ip":"%s"}}' % SERVIDOR
     return '{"placeholder":"split_text","values":{"input":"%s","regex":"/","max_parts":"2","split_index":"%d"}}' % (total, parte)
@@ -67,7 +66,7 @@ boton("opciones", *sitio("opciones"), "opengui", "options_screen")
 boton("salir", *sitio("salir"), "quitgame")
 imagen("version", "version.png", "version", ancla="bottom-left")
 imagen("gracias", "gracias.png", "gracias", ancla="bottom-right")
-texto("copyright", -8, -2, 330, 16, "Copyright Mojang AB. Do not distribute!", 0.75, ancla="bottom-right")
+texto("copyright", 1590, 1064, 320, 14, "Copyright Mojang AB. Do not distribute!", 0.75, ancla="bottom-right")
 
 (destino / "customization").mkdir(parents=True, exist_ok=True)
 def escribir(ruta, t): (destino / ruta).write_text(t, encoding="utf-8", newline="\n")
@@ -90,7 +89,7 @@ custom_gui {
 }
 """)
 o = pathlib.Path(sys.argv[1]).read_text(encoding="utf-8")
-for clave, valor in {"modpack_mode": "true", "show_customization_overlay": "false", "custom_window_title": "Quesitos"}.items():
+for clave, valor in {"modpack_mode": "true", "show_customization_overlay": "false", "custom_window_title": "Quesitos", "play_vanilla_menu_music": "false"}.items():
     o, n = re.subn(rf"^(\w:{clave} = )'.*?';", rf"\g<1>'{valor}';", o, flags=re.M)
     assert n == 1, clave
 escribir("options.txt", o)

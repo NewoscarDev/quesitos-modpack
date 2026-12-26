@@ -2,7 +2,7 @@
 Uso: python arte/menu/piezas.py    (necesita opencv, numpy y pillow)
 
 menu-completo.png  la imagen aprobada, con la interfaz pintada
-menu-paisaje.png   el mismo paisaje sin interfaz; solo se usa debajo de cada pieza
+menu-paisaje.png   el fondo del menú, sin interfaz
 Deja en pack/config/fancymenu/assets/quesitos/ las piezas y en arte/menu/posiciones.json su sitio (en 1920 x 1080)."""
 import json, pathlib, re, shutil
 import cv2, numpy as np
@@ -62,26 +62,10 @@ oscuro = (A.max(2) < 165).astype(np.uint8)
 for pieza, x0, y0, x1, y1 in (("logo",294,300,312,328), ("logo",679,300,697,328), ("cadenas",250,540,268,556), ("cadenas",743,540,762,556)):
     z = np.zeros((H, W), np.uint8); z[y0:y1, x0:x1] = 1; alfas[pieza][(z & oscuro) > 0] = 255
 
-# --- fondo: la imagen aprobada, con el paisaje solo debajo de las piezas
-C = B.copy()
-C[600:660, 175:300] = B[600:660, 330:455]                   # el dragón cambiado asomaba aquí
-hueco = np.zeros((H, W), np.uint8)
-for a in alfas.values(): hueco = np.maximum(hueco, a)
-CAJAS = {"version": (64, 882, 245, 924), "gracias": (1266, 880, 1626, 926)}
-for x0, y0, x1, y1 in CAJAS.values(): hueco[y0:y1, x0:x1] = 255
-hueco = cv2.dilate(hueco, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (11, 11)))
-# Iguala el color del paisaje con el que rodea cada hueco, de lo lejano a lo cercano
-fuera = (hueco == 0).astype(np.float32); dif = (A.astype(np.float32) - C) * fuera[..., None]; corr = np.zeros_like(dif)
-for sigma in (90, 45, 22, 11, 5):
-    peso = cv2.GaussianBlur(fuera, (0, 0), sigma); local = cv2.GaussianBlur(dif, (0, 0), sigma) / np.maximum(peso, 1e-4)[..., None]
-    k = np.clip(peso * 2, 0, 1)[..., None]; corr = corr * (1 - k) + local * k
-mezcla = np.clip(C + corr, 0, 255)
-suave = cv2.GaussianBlur(hueco, (0, 0), 1.5)[..., None] / 255.
-fondo = (A * (1 - suave) + mezcla * suave).astype(np.uint8)
-
+CAJAS = {"gracias": (1266, 880, 1626, 926)}
 shutil.rmtree(sal, ignore_errors=True); (sal / "n").mkdir(parents=True); (sal / "m").mkdir()
 grande = lambda im, inter=cv2.INTER_LANCZOS4: cv2.resize(im, (1920, 1080), interpolation=inter)
-Image.fromarray(grande(fondo)[..., ::-1]).save(sal / "fondo.jpg", quality=93, subsampling=0)
+Image.fromarray(grande(B)[..., ::-1]).save(sal / "fondo.jpg", quality=93, subsampling=0)
 
 posiciones = {}; GA = grande(A)
 def caja(alfa, margen):
@@ -128,10 +112,13 @@ for m in (0, 4, 5, 6, 8, 10, 12, 15, 16, 20, 24, 25, 30, 32, 40, 50, 60, 64, 80,
 posiciones["n"] = (X - 22, BASE - 28, X + 6, BASE + 12); posiciones["m"] = (X, BASE - 28, X + 44, BASE + 12)
 
 # --- textos de abajo
-def bajo(nombre):
-    x0, y0, x1, y1 = CAJAS[nombre]; a = np.zeros((H, W), np.uint8); a[y0:y1, x0:x1] = 255
-    return cv2.GaussianBlur(grande(a, cv2.INTER_LINEAR), (0, 0), 1)
-pieza("gracias", GA, bajo("gracias")).save(sal / "gracias.png")
-v = Image.new("RGBA", (220, 48)); ImageDraw.Draw(v).rounded_rectangle((0, 0, 219, 47), 9, fill=(16, 10, 20, 110)); escribir(v, 19, 33, f"Quesitos v{version}", 24); v.save(sal / "version.png")
+cristal = lambda im: ImageDraw.Draw(im).rounded_rectangle((0, 0, im.width - 1, im.height - 1), 9, fill=(16, 10, 20, 120))
+x0, y0, x1, y1 = (round(c * k) // 4 * 4 for c, k in zip(CAJAS["gracias"], (FX, FY, FX, FY)))
+trozo = GA[y0:y1, x0:x1]; letra = np.clip((trozo.min(2).astype(np.float32) - 120) / 90, 0, 1)
+letra[:9] = letra[-9:] = 0; letra[:, :14] = letra[:, -14:] = 0      # solo letras y corazón, sin el agua del borde
+gr = Image.new("RGBA", (x1 - x0, y1 - y0)); cristal(gr)
+gr.alpha_composite(Image.fromarray(np.dstack([np.full_like(trozo, 1) * np.array(CREMA[:3], np.uint8), (letra * 255).astype(np.uint8)]), "RGBA")); gr.save(sal / "gracias.png")
+posiciones["gracias"] = (x0, y0, x1, y1)
+v = Image.new("RGBA", (220, 48)); cristal(v); escribir(v, 19, 33, f"Quesitos v{version}", 24); v.save(sal / "version.png")
 posiciones["version"] = (74, 1014, 294, 1062)
 (raiz / "arte/menu/posiciones.json").write_text(json.dumps(posiciones, indent=1), encoding="utf-8")
