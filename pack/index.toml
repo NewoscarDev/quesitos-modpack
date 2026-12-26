@@ -1,6 +1,58 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/fancymenu/assets/quesitos/apagado.png"
+hash = "4da5b11d13d805374de44400bdc2dc3d136e5dda89d012088002de4142a2dceb"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/encendido.png"
+hash = "169698d38622410eb8e98f9be1acbe639c7148cbca5f059fd9f620ec7668c96f"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/entrar-luz.png"
+hash = "6b69b2e78706d23a2aed28c99310a93856aac2d203a37798b479ff674eb9bae6"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/entrar.png"
+hash = "ad24ee3868a7c810d480cf1bed4aae1bbae6f267e1f135ed81ef750d6732913f"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/fondo.jpg"
+hash = "c4b88ba219fc8c824990234c21cafb0bc62a49806997ecd147f6d067a16696af"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/logo.png"
+hash = "8f785b35a69de4eb30ba5a310e0dd92deb61b5a32b655cadadf4f436ab6b6f73"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/opciones-luz.png"
+hash = "3005fa871f84579f1e611a06b2dac0b7bb92a776193fd3e598e692c2961d9ed2"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/opciones.png"
+hash = "dae00c87c4b1224917b3c44f7ac8f2a68d9cbb112f54a1c5dc9a64d830698254"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/salir-luz.png"
+hash = "3256089bab87726d059ef0729303a4ea398f3c46ad3de30c9b49bb5c3b1f71a4"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/salir.png"
+hash = "65722b7edc6ef40535292711cf5e3b96fe847b4f9a1cfe2c7480beae5db61678"
+
+[[files]]
+file = "config/fancymenu/custom_gui_screens.txt"
+hash = "732c590a7bdf49b74c250bc1ce7611caa72c57f4037f565fd341a506cdd36168"
+
+[[files]]
+file = "config/fancymenu/customization/quesitos_menu.txt"
+hash = "6ef7ee45366089384d5882d87494efc1b2741d13882b06f3c5c71175fabdcbba"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "fc71c3b9478ab5ad16cf4544dc65c632b04cd7b5fcd658d4ae118f88d5bfe7cd"
+
+[[files]]
 file = "mods/a-good-place.pw.toml"
 hash = "864e9ab08541b272941a0d6ed9ca8af78d5720208136c266ccbd01b78b51463f"
 metafile = true
@@ -524,3 +576,8 @@ metafile = true
 file = "mods/yacl.pw.toml"
 hash = "f3b3d035b89519faccc4ddd8b0b4407ce96c0eb49068fe50a445d43a3baa8bea"
 metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "68fc4fc1639d86037dda9bfd21fe23e95b011845d10d8dadca9152639b06e928"
+preserve = true

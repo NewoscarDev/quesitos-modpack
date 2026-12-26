@@ -1,12 +1,12 @@
 name = "Quesitos"
 author = "NewoscarDev"
-version = "0.1.0"
+version = "0.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "40f08fe2aad5770e34f4f50e4ae03b3d28d91cd383525644f23f443ae5c6dd5b"
+hash = "a2cb825c9469dbdee721ae8d614398f9a3e06ae960a0a6ba2034c42332ca4458"
 
 [versions]
 forge = "47.4.32"

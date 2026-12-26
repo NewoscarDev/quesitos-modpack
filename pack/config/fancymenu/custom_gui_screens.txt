@@ -1,0 +1,16 @@
+type = custom_gui_screens
+
+overridden_screens {
+  title_screen = quesitos_menu
+}
+
+custom_gui {
+  identifier = quesitos_menu
+  title = 
+  allow_esc = false
+  transparent_world_background = true
+  transparent_world_background_overlay = false
+  pause_game = true
+  popup_mode = false
+  popup_mode_background_overlay = false
+}

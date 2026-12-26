@@ -14,6 +14,7 @@ canvas{position:fixed;inset:0;width:100%;height:100%}
 .fila{display:grid;grid-template-columns:1fr 1fr;gap:1.6vh}
 .pie{position:fixed;bottom:1.6vh;font-size:1.75vh;color:#c5ced8;text-shadow:0 .1vh .3vh #000}
 .nota{position:fixed;right:7vw;top:57vh;width:44vh;padding:2vh;border:.25vh dashed rgba(246,236,216,.55);text-align:center;font-size:2.2vh;line-height:1.35;background:rgba(11,22,38,.55)}
+.fondo .menu,.fondo .pie,.fondo .nota{display:none}
 </style>
 <canvas></canvas><div class="sombra"></div>
 <div class="nota">Aquí dormirá el dragón, enroscado sobre su montaña de quesos.<br>Este paisaje es provisional.</div>
@@ -21,6 +22,7 @@ canvas{position:fixed;inset:0;width:100%;height:100%}
 <div class="b gran">Entrar al servidor</div><div class="fila"><div class="b">Opciones</div><div class="b">Salir</div></div></div>
 <div class="pie" style="left:6.6vw">Quesitos 0.1.0</div><div class="pie" style="right:1.2vw">Copyright Mojang AB. Do not distribute!</div>
 <script>
+if(location.search)document.documentElement.className=location.search.slice(1)
 const c=document.querySelector('canvas'),W=c.width=innerWidth,H=c.height=innerHeight,g=c.getContext('2d');let s=11;const r=()=>(s=(s*16807)%2147483647)/2147483647
 const lg=(a,b,...p)=>{const q=g.createLinearGradient(0,a,0,b);p.forEach(([o,k])=>q.addColorStop(o,k));return q}
 g.fillStyle=lg(0,H*.72,[0,'#071021'],[.45,'#132b48'],[.76,'#45506e'],[.93,'#c2744a'],[1,'#f0a65a']);g.fillRect(0,0,W,H)
