@@ -6,7 +6,7 @@ Necesitas Windows 10 u 11, una cuenta de Microsoft con **Minecraft Java comprado
 2. Pulsa **Instalar**.
 3. Cuando salga **«Falta un trozo de queso»**, pulsa **Abrir la página** y descarga el mod. Si el navegador pregunta, elige **Conservar**. No hay que abrirlo ni moverlo.
 4. Inicia sesión con tu cuenta de Microsoft. Si tu navegador ya tenía una sesión abierta, puede entrar solo con esa cuenta.
-5. Espera a que se descarguen los mods. El juego se abre y entra al servidor.
+5. Espera a que se descarguen los mods. Cuando se abra el menú, pulsa **Entrar al servidor**.
 
 **Las próximas veces:** doble clic en el icono **Quesitos** del escritorio. Los mods se actualizan solos.
 

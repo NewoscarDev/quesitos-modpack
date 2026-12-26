@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8"><title>Boceto del menú de Quesitos</title>
+<style>
+@font-face{font-family:Meta;src:url(../fuentes/Metamorphous-Regular.ttf)}
+@font-face{font-family:Ale;font-weight:700;src:url(../../launcher/app/assets/fonts/alegreya-sans-latin-700-normal.woff2)}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#0b1626;color:#f6ecd8;font-family:Ale;font-size:1.08vh}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+.sombra{position:fixed;inset:0;background:linear-gradient(90deg,rgba(5,11,20,.78),rgba(5,11,20,.42) 36%,transparent 56%),linear-gradient(0deg,rgba(5,11,20,.6),transparent 16%)}
+.menu{position:fixed;left:6.2vw;top:0;bottom:0;width:62vh;display:flex;flex-direction:column;justify-content:center}
+.logo{width:72vh;margin:0 0 2.6vh -1.2vh}
+.estado{font-size:2.35vh;margin:0 0 2.4vh 1vh;display:flex;align-items:center;gap:1.2vh;text-shadow:0 .2vh .5vh #000}
+.estado i{width:1.5vh;height:1.5vh;border-radius:50%;background:#ff9a3d;box-shadow:0 0 1.8vh .6vh rgba(255,154,61,.75)}
+.b{height:7.6vh;background:url(../png/tablon.png) center/100% 100%;display:grid;place-items:center;font-size:2.7vh;text-shadow:0 .25vh .4vh #000}
+.gran{height:12.2vh;background-image:url(../png/tablon-queso-luz.png);font:3.9vh Meta;color:#2a1606;text-shadow:0 .1vh 0 rgba(255,240,190,.75);filter:drop-shadow(0 0 2.6vh rgba(255,154,61,.85));margin-bottom:1.8vh}
+.fila{display:grid;grid-template-columns:1fr 1fr;gap:1.6vh}
+.pie{position:fixed;bottom:1.6vh;font-size:1.75vh;color:#c5ced8;text-shadow:0 .1vh .3vh #000}
+.nota{position:fixed;right:7vw;top:57vh;width:44vh;padding:2vh;border:.25vh dashed rgba(246,236,216,.55);text-align:center;font-size:2.2vh;line-height:1.35;background:rgba(11,22,38,.55)}
+</style>
+<canvas></canvas><div class="sombra"></div>
+<div class="nota">Aquí dormirá el dragón, enroscado sobre su montaña de quesos.<br>Este paisaje es provisional.</div>
+<div class="menu"><img class="logo" src="../png/logo.png"><div class="estado"><i></i>Servidor encendido · 3 vikingos dentro</div>
+<div class="b gran">Entrar al servidor</div><div class="fila"><div class="b">Opciones</div><div class="b">Salir</div></div></div>
+<div class="pie" style="left:6.6vw">Quesitos 0.1.0</div><div class="pie" style="right:1.2vw">Copyright Mojang AB. Do not distribute!</div>
+<script>
+const c=document.querySelector('canvas'),W=c.width=innerWidth,H=c.height=innerHeight,g=c.getContext('2d');let s=11;const r=()=>(s=(s*16807)%2147483647)/2147483647
+const lg=(a,b,...p)=>{const q=g.createLinearGradient(0,a,0,b);p.forEach(([o,k])=>q.addColorStop(o,k));return q}
+g.fillStyle=lg(0,H*.72,[0,'#071021'],[.45,'#132b48'],[.76,'#45506e'],[.93,'#c2744a'],[1,'#f0a65a']);g.fillRect(0,0,W,H)
+for(let i=0;i<260;i++){g.globalAlpha=r()*.8;g.fillStyle='#e8f0ff';const z=r()*H/620+.4;g.fillRect(r()*W,r()*H*.4,z,z)}g.globalAlpha=1
+// Relieve por desplazamiento del punto medio
+function sierra(y,amp,n,color,niebla){let a=[r()-.5,r()-.5],k=1;for(let i=0;i<n;i++){const o=[];for(let j=0;j<a.length-1;j++)o.push(a[j],(a[j]+a[j+1])/2+(r()-.5)*k);o.push(a[a.length-1]);a=o;k*=.54}
+ g.beginPath();g.moveTo(0,H);a.forEach((v,i)=>g.lineTo(i/(a.length-1)*W,y-v*amp));g.lineTo(W,H);g.fillStyle=lg(y-amp*.6,y+H*.16,[0,color],[1,niebla]);g.fill()}
+sierra(H*.50,H*.42,9,'#34415f','#a87060');sierra(H*.57,H*.36,9,'#22304c','#72586a');sierra(H*.65,H*.26,9,'#142138','#3f4359')
+const A=H*.735;g.fillStyle=lg(A,H,[0,'#8a5d50'],[.2,'#33415c'],[1,'#091322']);g.fillRect(0,A,W,H-A)
+for(let i=0;i<340;i++){const t=r(),y=A+t*t*(H-A),w=(20+r()*150)*(.3+t*1.5)*H/1080;g.globalAlpha=.05+r()*.13;g.fillStyle=r()<.35?'#ffb468':'#9db4d0';g.fillRect(W*(.38+r()*.62)-w/2,y,w,1+t*2)}g.globalAlpha=1
+for(const[x,y,w,h,o]of[[.55,.73,.7,.10,.30],[.85,.70,.6,.09,.26],[.2,.76,.6,.08,.2]]){g.save();g.translate(W*x,H*y);g.scale(W*w/2,H*h);const q=g.createRadialGradient(0,0,0,0,0,1);q.addColorStop(0,`rgba(200,196,205,${o})`);q.addColorStop(1,'rgba(200,196,205,0)');g.fillStyle=q;g.fillRect(-1,-1,2,2);g.restore()}
+for(let i=0;i<46;i++){const x=W*(.45+r()*.55),y=H*(.45+r()*.5),z=(1+r()*2.4)*H/1080;g.globalAlpha=.3+r()*.7;g.fillStyle='#ffb050';g.shadowColor='#ff7a1a';g.shadowBlur=14;g.beginPath();g.arc(x,y,z,0,7);g.fill()}
+</script>

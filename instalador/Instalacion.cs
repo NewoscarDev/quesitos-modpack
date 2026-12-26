@@ -19,7 +19,7 @@ class Instalacion
 {
     const string PrismUrl = "https://github.com/PrismLauncher/PrismLauncher/releases/download/12.0.0/PrismLauncher-Windows-MinGW-w64-Portable-12.0.0.zip";
     const string PrismSha256 = "5bbcca31731ec5e267e8492899f51f983b4ee2ba79e220d1ba467c651073e593";
-    const string Minecraft = "1.20.1", Forge = "47.4.32", Servidor = "quesitos.seedloaf.gg";
+    const string Minecraft = "1.20.1", Forge = "47.4.32";
 
     // Las variables de entorno solo sirven para probar sin tocar la instalación real.
     public static string Web { get { return Entorno("QUESITOS_URL", "https://newoscardev.github.io/quesitos-modpack/"); } }
@@ -81,7 +81,13 @@ class Instalacion
         if (!File.Exists(cfg)) Escribir(cfg,
             "[General]\nConfigVersion=1.3\nInstanceType=OneSix\nname=Quesitos\niconKey=quesitos\nOverrideCommands=true\n" + orden + "\n" +
             "OverrideMemory=true\nMinMemAlloc=1024\nMaxMemAlloc=" + MemoriaMb() + "\n" +
-            "JoinServerOnLaunch=true\nJoinServerOnLaunchAddress=" + Servidor + "\n");
+            "JoinServerOnLaunch=false\n");
+        else
+        {
+            // La versión 0.1.0 entraba sola al servidor; ahora se entra desde el menú.
+            string antes = File.ReadAllText(cfg), ahora = antes.Replace("JoinServerOnLaunch=true", "JoinServerOnLaunch=false");
+            if (ahora != antes) Escribir(cfg, ahora);
+        }
 
         string mmc = Path.Combine(Instancia, "mmc-pack.json");
         if (!File.Exists(mmc)) Escribir(mmc,

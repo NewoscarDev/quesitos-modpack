@@ -2,7 +2,6 @@
 Uso: crear_instancia.py URL_pack.toml bootstrap.jar salida.zip"""
 import sys, json, zipfile, pathlib, tomllib
 url, boot, out = sys.argv[1], pathlib.Path(sys.argv[2]), pathlib.Path(sys.argv[3])
-SERVIDOR = "quesitos.seedloaf.gg"
 pack = tomllib.loads((pathlib.Path(__file__).resolve().parent.parent / "pack/pack.toml").read_text(encoding="utf-8"))
 v = pack["versions"]
 mmc = {"formatVersion": 1, "components": [
@@ -18,8 +17,7 @@ PreLaunchCommand="\\"$INST_JAVA\\" -jar packwiz-installer-bootstrap.jar {url}"
 OverrideMemory=true
 MinMemAlloc=1024
 MaxMemAlloc=6144
-JoinServerOnLaunch=true
-JoinServerOnLaunchAddress={SERVIDOR}
+JoinServerOnLaunch=false
 """
 out.parent.mkdir(parents=True, exist_ok=True)
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
