@@ -1,0 +1,4428 @@
+[
+ {
+  "file": "a_good_place-1.20-1.2.8.jar",
+  "size": 260591,
+  "sha1": "6880cb588e81d14c7d42a3e36805d3717fff4f30",
+  "sha512": "f127dfbdf6a3bb98efed18c525a90bd043251932cdbadb7ec1cb8add2edd51fca184da58f326c8e1f7f0df98f6095fc04cc0c1abdb67e66e2db7a4cf3c0ed70f",
+  "jar": {
+   "ids": [
+    "a_good_place"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.1,)",
+     "CLIENT"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.21)",
+     "CLIENT"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "A Good Place"
+  },
+  "modrinth": {
+   "project": "BwPeriwJ",
+   "slug": "a-good-place",
+   "title": "A Good Place",
+   "version_id": "k6rtjTCX",
+   "version": "1.20-1.2.8",
+   "client": "required",
+   "server": "unsupported",
+   "license": "MIT",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "accurateblockplacement-1.3.1.jar",
+  "size": 15827,
+  "sha1": "8b0a838caaaa7374a70c4e12a3729f63ee0e743b",
+  "sha512": "0434bd6cc3e7aa3dec5ee04911956e4b8e85faa532803c9aad12e88afa28c8af97911557770370791c1dfdf95c69819ab93ecda8470ff8c4bb1386aefadf8f78",
+  "jar": {
+   "ids": [
+    "accurateblockplacement"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "CLIENT"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,1.21)",
+     "CLIENT"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": "IGNORE_ALL_VERSION",
+   "name": "Accurate Block Placement"
+  },
+  "modrinth": {
+   "project": "hBaXGu88",
+   "slug": "accurate-block-placement-reforked",
+   "title": "Accurate Block Placement Reforked",
+   "version_id": "Vg3MnIr7",
+   "version": "1.3.1-1.20.1",
+   "client": "required",
+   "server": "unsupported",
+   "license": "MIT",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1",
+    "1.20.2",
+    "1.20.3",
+    "1.20.4",
+    "1.20.5",
+    "1.20.6"
+   ]
+  }
+ },
+ {
+  "file": "aether-1.20.1-1.5.2-neoforge.jar",
+  "size": 39746319,
+  "sha1": "fb6af601028e399016271bc166fd1de888680de7",
+  "sha512": "e45d040345b86b7bb9f4548477937932c3fc2bcb72bad0f0246b50282eaf445f70c8af8264ee6290bc24ef9981802f791c0ee0cb9b710b07d1d99bf360f48131",
+  "jar": {
+   "ids": [
+    "aether"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.1.0,)",
+     "BOTH"
+    ],
+    [
+     "curios",
+     true,
+     "[5.3.1+1.20.1,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1]",
+     "BOTH"
+    ]
+   ],
+   "license": "Assets: All Rights Reserved; Code: LGPL-3.0",
+   "displayTest": null,
+   "name": "The Aether"
+  }
+ },
+ {
+  "file": "alltheleaks-1.1.6-1.20.1-forge.jar",
+  "size": 1274425,
+  "sha1": "e61dfd54696a2feaa836c14cb4f523b5d227d3d1",
+  "sha512": "04f2eeb288bdc6ac48086b560134aba08b1c90fae6c87e86a82f7819660f5221c8e3d1cb3067899f2763fdb1aac5d2e3dd6c6db071849b596dd1da1308d8f970",
+  "jar": {
+   "ids": [
+    "alltheleaks"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.2.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,1.20.2)",
+     "BOTH"
+    ],
+    [
+     "geckolib",
+     false,
+     "[4.4.8,)",
+     "BOTH"
+    ],
+    [
+     "moonlight",
+     false,
+     "[1.20-2.13.32,)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "All The Leaks"
+  }
+ },
+ {
+  "file": "AmbientSounds_FORGE_v6.4.1_mc1.20.1.jar",
+  "size": 54517503,
+  "sha1": "d58407d37a7079529c0b1185ea973bb0c9761dbd",
+  "sha512": "a5856c3a8fa9b9cbdad9da8ca9e485967d727fcd06240972d578f49efba1600d7948fca5da7f80769e9fb2d99ac13f6b44fdae38dd1b52ca298b7d5e488f36ff",
+  "jar": {
+   "ids": [
+    "ambientsounds"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.21)",
+     "BOTH"
+    ],
+    [
+     "creativecore",
+     true,
+     "[2.12.43,)",
+     "BOTH"
+    ]
+   ],
+   "license": "LGPL-3.0-only",
+   "displayTest": null,
+   "name": "AmbientSounds"
+  },
+  "modrinth": {
+   "project": "fM515JnW",
+   "slug": "ambientsounds",
+   "title": "AmbientSounds",
+   "version_id": "4sj0l48C",
+   "version": "6.4.1",
+   "client": "required",
+   "server": "unsupported",
+   "license": "LGPL-3.0-only",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "appleskin-forge-mc1.20.1-2.5.1.jar",
+  "size": 47428,
+  "sha1": "81919356f84eab14258db98924b66c3c38e372b1",
+  "sha512": "3176f928fb6c60d27f5edb610ca4ab0236175404eebf32797a1ec6cdd794bb294a260231579578536d03571377e43c6181adc75d8dd2c0733f17fce4f7e636b9",
+  "jar": {
+   "ids": [
+    "appleskin"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.0.12,)",
+     "CLIENT"
+    ]
+   ],
+   "license": "The Unlicense",
+   "displayTest": null,
+   "name": "AppleSkin"
+  },
+  "modrinth": {
+   "project": "EsAfCjCV",
+   "slug": "appleskin",
+   "title": "AppleSkin",
+   "version_id": "XdXDExVF",
+   "version": "2.5.1+mc1.20.1",
+   "client": "optional",
+   "server": "optional",
+   "license": "Unlicense",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "architectury-9.2.14-forge.jar",
+  "size": 580602,
+  "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4",
+  "sha512": "cf67f2050cafa00f0bee42e6d7bef77fdb808ac4f71742f7b4d6d5c1e6ffb49561a5a252f332d2b78a9767bdb5faa284611790dba303fbdc736ae36d794f61c7",
+  "jar": {
+   "ids": [
+    "architectury"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "minecraft",
+     true,
+     "[1.20,)",
+     "BOTH"
+    ],
+    [
+     "forge",
+     true,
+     "[46,)",
+     "BOTH"
+    ]
+   ],
+   "license": "GNU LGPLv3",
+   "displayTest": null,
+   "name": "Architectury"
+  },
+  "modrinth": {
+   "project": "lhGA9TYQ",
+   "slug": "architectury-api",
+   "title": "Architectury API",
+   "version_id": "1MKTLiiG",
+   "version": "9.2.14+forge",
+   "client": "required",
+   "server": "required",
+   "license": "LGPL-3.0-only",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "azurelib-neo-1.20.1-3.2.16.jar",
+  "size": 1632983,
+  "sha1": "ff320d0962d7de214678f154c350b99c7a26d9d7",
+  "sha512": "b6ff5f9abb2a0682ec678abd08e494c7c5fd0e8cbef337a32229114c33eed556c28adfac54b06667ecb111776f96205c401d6b77f42a7434b502ecff4ca56be0",
+  "jar": {
+   "ids": [
+    "azurelib"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.1,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1, 1.20.2)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "AzureLib"
+  },
+  "modrinth": {
+   "project": "7zlUOZvb",
+   "slug": "azurelib",
+   "title": "AzureLib",
+   "version_id": "e4ZiVdR5",
+   "version": "3.2.16",
+   "client": "required",
+   "server": "required",
+   "license": "MIT",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "balm-forge-1.20.1-7.3.44.jar",
+  "size": 561741,
+  "sha1": "b3f8a6a5823d3b4f2dce19c8aea9373e24bcb443",
+  "sha512": "7c308cd5379c65506832f262bf3d79f6d9efa05eeb0d537004be5e57d397509cbc9388b22385c2035bfa8f2937fd50c07fabd5664824e0bc0e2f41de71baa599",
+  "jar": {
+   "ids": [
+    "balm"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46.0.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "All rights reserved",
+   "displayTest": null,
+   "name": "Balm"
+  }
+ },
+ {
+  "file": "BetterCompatibilityChecker-forge-4.0.8+mc1.20.1.jar",
+  "size": 26540,
+  "sha1": "c5407cfd0b38d8db6d6f1c0088397f4c5616c7ae",
+  "sha512": "9bc033b764d50bf9563a11ebe3cceee6d071bd68b96715ddef23419103d09d1380276975e1e1ea981418bee281af89fadb250ec09a270ffa1c41c1788ce0028a",
+  "jar": {
+   "ids": [
+    "bcc"
+   ],
+   "side_only": null,
+   "deps": [],
+   "license": "All rights reserved",
+   "displayTest": null,
+   "name": "Better Compatibility Checker"
+  },
+  "modrinth": {
+   "project": "KJhXPbHQ",
+   "slug": "better-compatibility-checker",
+   "title": "Better Compatibility Checker",
+   "version_id": "YLJKBPTh",
+   "version": "4.0.8",
+   "client": "required",
+   "server": "required",
+   "license": "LicenseRef-All-Rights-Reserved",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "bookofdragons-1.4.2-1.20.1.jar",
+  "size": 13729098,
+  "sha1": "cb47451124f7be1bc60e0bfe07e8258fda553683",
+  "sha512": "47e1e70a084b21a2b25da1ae951b1edd5a4c7a977b97d42515f4373fd5b91bd65d72a9fdf77695c9e9cde4542ff909865328999f567a6b3c6ff5881bdd955301",
+  "jar": {
+   "ids": [
+    "bookofdragons"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.4.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,1.21)",
+     "BOTH"
+    ],
+    [
+     "faunaengine",
+     true,
+     "[1.3,)",
+     "BOTH"
+    ]
+   ],
+   "license": "ARR",
+   "displayTest": null,
+   "name": "Book of Dragons"
+  },
+  "modrinth": {
+   "project": "fJee0CPJ",
+   "slug": "book-of-dragons",
+   "title": "Book of Dragons",
+   "version_id": "uJpUGHKB",
+   "version": "1.4.2-1.20.1",
+   "client": "required",
+   "server": "required",
+   "license": "LicenseRef-All-Rights-Reserved",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "carryon-forge-1.20.1-2.1.6.jar",
+  "size": 555157,
+  "sha1": "f803f41158e8b577f9ed8364e1f4b45b2b4db555",
+  "sha512": "e588f24032dcc20d2f7068de152142142f8db27f8325d4822d3d6c03759eaa1e3d424528ea97a55cf47dd1f37eed52aa35d030ed11106c15481302daea8e6fc0",
+  "jar": {
+   "ids": [
+    "carryon"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46,47.1.3],[47.1.43,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "GNU LGPLv3",
+   "displayTest": null,
+   "name": "Carry On"
+  }
+ },
+ {
+  "file": "chat_heads-0.15.7-forge-1.20.jar",
+  "size": 724902,
+  "sha1": "80582e413216eb014d83252b05c731a4a151fe9b",
+  "sha512": "e5e063b25986c67d1c9493d767803efc31cb94f02adb70ff95942b49d740f30802099ab8a1998727903b2f34ff4f18e311d1b7af36d27b92c94d465dd8314c10",
+  "jar": {
+   "ids": [
+    "chat_heads"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[44.0.1,)",
+     "CLIENT"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.20.1]",
+     "CLIENT"
+    ]
+   ],
+   "license": "MPL-2.0",
+   "displayTest": "IGNORE_ALL_VERSION",
+   "name": "Chat Heads"
+  },
+  "modrinth": {
+   "project": "Wb5oqrBJ",
+   "slug": "chat-heads",
+   "title": "Chat Heads",
+   "version_id": "UJALMfLK",
+   "version": "0.15.7",
+   "client": "required",
+   "server": "unsupported",
+   "license": "MPL-2.0",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "chestdna-forge-1.20.1-1.05.jar",
+  "size": 96544,
+  "sha1": "676ede32474f6f510ee0c243d9c1e9a46375b0d9",
+  "sha512": "931605d8b7b9575e9f9b02e8d14c3c9c8e8e12ced755950e826bad6af81cc878225bbd9b4aac91db2fd35053e5cc6be8f21c5e5ee56a4df13c47626025181b1b",
+  "jar": {
+   "ids": [
+    "chestdna"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,1.20.2)",
+     "BOTH"
+    ],
+    [
+     "libliblib",
+     false,
+     "[1.1.0,)",
+     "BOTH"
+    ]
+   ],
+   "license": "CC0-1.0",
+   "displayTest": null,
+   "name": "Chest DNA"
+  }
+ },
+ {
+  "file": "citadel-2.6.3-1.20.1.jar",
+  "size": 3185275,
+  "sha1": "fb0b1fa96ce28e4be77b38ad95d83c3da7ec8316",
+  "sha512": "42e3fa0ddefb1ebdbba4242d81caede834cd0bbd96e4e90b12b2157a5b07c68b625f64046de1f9e1ad4d6056d3536e17207be5f4b24960582052d713b13f22c0",
+  "jar": {
+   "ids": [
+    "citadel"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.0.34,)",
+     "BOTH"
+    ]
+   ],
+   "license": "GNU LESSER GENERAL PUBLIC LICENSE",
+   "displayTest": null,
+   "name": "Citadel"
+  },
+  "modrinth": {
+   "project": "jJfV67b1",
+   "slug": "citadel",
+   "title": "Citadel",
+   "version_id": "lTAAe4sZ",
+   "version": "2.6.3",
+   "client": "required",
+   "server": "required",
+   "license": "LGPL-3.0-only",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "cleanswing-1.20-1.8.jar",
+  "size": 8305,
+  "sha1": "c128e24c47ab4a389b3868ff6913ee0631f254e8",
+  "sha512": "e52fa2c6283105061aaaa3dd833a3aaee354564f1f488b50072294136d38d5791c4c51c76c3d87d8c0e5909aa681725c048d60507e6bc42d0053365ae4186010",
+  "jar": {
+   "ids": [
+    "cleanswing"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[30,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20, 1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "GPL3",
+   "displayTest": null,
+   "name": "Clean Swing Through Grass"
+  }
+ },
+ {
+  "file": "cloth-config-11.1.165-forge.jar",
+  "size": 1182234,
+  "sha1": "9649282f21d2c8c5a9b7be819b42a68f16fb4194",
+  "sha512": "63b799f6a435851c623caabc9d5209716a81151e7f2f06ff5947dce7e74ffad9da9cf952c9256c23ec4e15e29dbd7d982cb0c8367b1e8ef319aeee496126ff9d",
+  "jar": {
+   "ids": [
+    "cloth_config"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[45,)",
+     "BOTH"
+    ]
+   ],
+   "license": "GNU LGPLv3",
+   "displayTest": null,
+   "name": "Cloth Config v10 API"
+  },
+  "modrinth": {
+   "project": "9s6osm5g",
+   "slug": "cloth-config",
+   "title": "Cloth Config API",
+   "version_id": "XDxq18VI",
+   "version": "11.1.165+forge",
+   "client": "optional",
+   "server": "optional",
+   "license": "LGPL-3.0-only",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "Clumps-forge-1.20.1-12.0.0.4.jar",
+  "size": 20299,
+  "sha1": "97cc669f68dbe812cb77cc3631339334fc28b877",
+  "sha512": "8519f95133e1bab4163b44d39fb5c7bf5968be340961df428d9b98ab92f6f75641d76c81f632e5f86e244b429321758957d6e8c5d0e0007f498259697bfc7018",
+  "jar": {
+   "ids": [
+    "clumps"
+   ],
+   "side_only": null,
+   "deps": [],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "Clumps"
+  }
+ },
+ {
+  "file": "collective-1.20.1-9.5.jar",
+  "size": 1240500,
+  "sha1": "39965820dfe355a46e0d0ef9fd59a1c6f7209c88",
+  "sha512": "cff5a7dcd9a16aa55a491dae66e654e3342597cd87b7005a3e0ce2f163224108617bcfd2d77c85a2e581e95c8518bb71d865e2996963a6dc732e087e7706abc9",
+  "jar": {
+   "ids": [
+    "collective"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "minecraft",
+     true,
+     "[1.20.1]",
+     "BOTH"
+    ]
+   ],
+   "license": "All Rights Reserved",
+   "displayTest": null,
+   "name": "Collective"
+  },
+  "modrinth": {
+   "project": "e0M1UDsY",
+   "slug": "collective",
+   "title": "Collective",
+   "version_id": "wkJs83sf",
+   "version": "1.20.1-9.5-fabric+forge+neo",
+   "client": "optional",
+   "server": "optional",
+   "license": "LicenseRef-All-Rights-Reserved",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "constructionwand-1.20.1-2.11.jar",
+  "size": 210312,
+  "sha1": "80bd5223cd8984dc1038cb9f2d1cb6b97f31998a",
+  "sha512": "a029f801dbcfacd230650fd018f7424535454fb2062d796cbe9cd622a9fe4ae80cb0d7883faa2775c27ed73a21dffbadb44ddc32ce1293ec098654393e7b1c95",
+  "jar": {
+   "ids": [
+    "constructionwand"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20, 1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT License",
+   "displayTest": null,
+   "name": "Construction Wand"
+  },
+  "modrinth": {
+   "project": "bV2crgLh",
+   "slug": "construction-wand",
+   "title": "Construction Wand",
+   "version_id": "XCgKj8gL",
+   "version": "1.20.1-2.11",
+   "client": "required",
+   "server": "required",
+   "license": "MIT",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "coroutil-forge-1.20.1-1.3.7.jar",
+  "size": 64187,
+  "sha1": "7f5f0b62a638b6053c95919cbe8c2bea2e0c93d0",
+  "sha512": "37a13eaa68579dd45204ebdfa43b2909123a2e5e875a2ca51da0d0882d4c524be1e95fce4bb26db21901b7d100ad9363968814e3566d44b5afce8fb8e8088057",
+  "jar": {
+   "ids": [
+    "coroutil"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "All Rights Reserved",
+   "displayTest": null,
+   "name": "CoroUtil"
+  },
+  "modrinth": {
+   "project": "rLLJ1OZM",
+   "slug": "coroutil",
+   "title": "CoroUtil",
+   "version_id": "6rPDKAT8",
+   "version": "1.20.1-1.3.7",
+   "client": "required",
+   "server": "required",
+   "license": "LicenseRef-All-Rights-Reserved",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "corpse-forge-1.20.1-1.0.23.jar",
+  "size": 245644,
+  "sha1": "843b16ca88bc5c390bb22a2a84437e6bffdd43dd",
+  "sha512": "68d746c6bca9042989109558623df2b51496ab39ce4b80a5da863a9144844e7276ddb22cb75af91d4f6a730fa6c3dc7c8cd549544fb6eb847356ed3a5dbcd524",
+  "jar": {
+   "ids": [
+    "corpse"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.0.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1]",
+     "BOTH"
+    ],
+    [
+     "jei",
+     false,
+     "*",
+     "BOTH"
+    ],
+    [
+     "jade",
+     false,
+     "*",
+     "BOTH"
+    ]
+   ],
+   "license": "All rights reserved",
+   "displayTest": null,
+   "name": "Corpse"
+  }
+ },
+ {
+  "file": "cosmeticarmorreworked-1.20.1-v1a.jar",
+  "size": 88752,
+  "sha1": "afd9fa3fe95e8c086e8d439df403ed1e5ea5cbea",
+  "sha512": "85bd5946cbbed8fa4cf2d98b3001ea578a2c312a5844553b01c78365de50f31961cb1f21be187fccec36bdb4947cea3b0b131836df0ee0cbdb0a5ac30d4155f6",
+  "jar": {
+   "ids": [
+    "cosmeticarmorreworked"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "BOTH"
+    ]
+   ],
+   "license": "Minecraft Mod Public License 1.0.1",
+   "displayTest": "MATCH_VERSION",
+   "name": "CosmeticArmorReworked"
+  }
+ },
+ {
+  "file": "Craftable Saddles [1.20 All]-1.4.jar",
+  "size": 4995,
+  "sha1": "d64effcb3d883b473a802814280b125971b83976",
+  "sha512": "c3f48a8995faea7abf34e37d36de43f06df1870558b882ee2fe03f4a82b7fe1ad901c6213fd723776e10fde7d1eca2809db088be7bc17182ef664616b9cf5554",
+  "jar": {
+   "ids": [
+    "craftable_saddles"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "unilicense",
+   "displayTest": null,
+   "name": "Craftable Saddles"
+  },
+  "modrinth": {
+   "project": "8DgZF23T",
+   "slug": "craftable-saddles",
+   "title": "Craftable Saddles",
+   "version_id": "P58WBovf",
+   "version": "1.12",
+   "client": "unsupported",
+   "server": "required",
+   "license": "Unlicense",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "create-1.20.1-6.0.8.jar",
+  "size": 19170905,
+  "sha1": "b13d912b9247a38d66d11598c121442585a1c1e9",
+  "sha512": "5b51f5d31437d9bfbf221b67459abd87260d284874e1e23b7ed1d522b23a48059a3b1d2c1c541428da35dc6be15561b4f3c7f36aac6df3a0e8db6a278f6b0316",
+  "jar": {
+   "ids": [
+    "create"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.1.3,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1]",
+     "BOTH"
+    ],
+    [
+     "flywheel",
+     true,
+     "[1.0.0,2.0)",
+     "CLIENT"
+    ],
+    [
+     "ponder",
+     true,
+     "[0.8,)",
+     "BOTH"
+    ],
+    [
+     "jei",
+     false,
+     "[15.19.0,)",
+     "CLIENT"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "Create"
+  },
+  "modrinth": {
+   "project": "LNytGWDc",
+   "slug": "create",
+   "title": "Create",
+   "version_id": "8amzvn9x",
+   "version": "mc1.20.1-6.0.8",
+   "client": "optional",
+   "server": "required",
+   "license": "LicenseRef-Create-Mod-License",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "CreativeCore_FORGE_v2.12.44_mc1.20.1.jar",
+  "size": 1145058,
+  "sha1": "a8f6599957530576aa1d36a259fa44bfec5ad932",
+  "sha512": "f87cd347d5669f35b103bc5a812332209df2c78b4ea2d808c865c9341c03967dd491b22f20d4357352599fe216b6fec83270454f556a1405625268d5f0b79d32",
+  "jar": {
+   "ids": [
+    "creativecore"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "LGPL-3.0-only",
+   "displayTest": null,
+   "name": "CreativeCore"
+  },
+  "modrinth": {
+   "project": "OsZiaDHq",
+   "slug": "creativecore",
+   "title": "CreativeCore",
+   "version_id": "9rOgHPOe",
+   "version": "2.12.44",
+   "client": "required",
+   "server": "optional",
+   "license": "LGPL-3.0-only",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "cristellib-1.1.6-forge.jar",
+  "size": 431318,
+  "sha1": "524ecf0f93f28be2f5db21d87dd81bdbc1a450e1",
+  "sha512": "8d5c8bb59be56c49ef0fcc3593862ad09862210e5099f39bf66c29c73f1b54b637ec6e6fa01b2e1409dafe4cc3e2f2e43d9c6113c78372f49d7c2ff71d056ca0",
+  "jar": {
+   "ids": [
+    "cristellib"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,1.20.2)",
+     "BOTH"
+    ]
+   ],
+   "license": "CC BY-NC-ND 4.0",
+   "displayTest": null,
+   "name": "Cristel Lib"
+  },
+  "modrinth": {
+   "project": "cl223EMc",
+   "slug": "cristel-lib",
+   "title": "Cristel Lib",
+   "version_id": "DOsSK4NK",
+   "version": "1.1.6-forge",
+   "client": "optional",
+   "server": "required",
+   "license": "CC-BY-NC-ND-4.0",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "curios-forge-5.14.1+1.20.1.jar",
+  "size": 398066,
+  "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
+  "sha512": "1373f95fd111c977db2f6adcef8e4eb486a2d926a3e17374692dee4ac3d65857de6446c16922b531aa5ace2c23c666a7fcc28c720b2917c1e04808d15648ba87",
+  "jar": {
+   "ids": [
+    "curios"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "LGPL-3.0-or-later",
+   "displayTest": null,
+   "name": "Curios API"
+  },
+  "modrinth": {
+   "project": "vvuO3ImH",
+   "slug": "curios",
+   "title": "Curios API",
+   "version_id": "IPQlZkz1",
+   "version": "5.14.1+1.20.1",
+   "client": "required",
+   "server": "required",
+   "license": "LGPL-3.0-or-later",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "Data_Anchor-forge-1.20.1-1.0.0.24.jar",
+  "size": 117737,
+  "sha1": "bb841e6ae8ff537f7a568adfd1a3411e190fd494",
+  "sha512": "cc3fbca7812047ff45508ed875ff437e73c871ceae534234122e31d0052ddef87fb5efa02289e35c8ad31a4e2f31621e51281c5d1be3d923b3aefd9922ddfe17",
+  "jar": {
+   "ids": [
+    "dataanchor"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.1,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1]",
+     "BOTH"
+    ]
+   ],
+   "license": "MPL 2.0",
+   "displayTest": null,
+   "name": "Data Anchor"
+  },
+  "modrinth": {
+   "project": "z2XEADmE",
+   "slug": "data-anchor",
+   "title": "Data Anchor",
+   "version_id": "UPPnQC1K",
+   "version": "1.0.0.24-forge",
+   "client": "required",
+   "server": "required",
+   "license": "MPL-2.0",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "DoggyTalentsNext-1.20.1-1.19.3.jar",
+  "size": 11267249,
+  "sha1": "77e2b8a0bb3f73b3927e89da462e45ffdb979a51",
+  "sha512": "ef8e180cc2afb5c103513a910ec2e277ac5d6e7746b71fe511c3dd5f424535747b1d3fe628838eb453e05db8719fc83fbc332c45e0b7b61335fdb26c2011a66f",
+  "jar": {
+   "ids": [
+    "doggytalents"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "${forge_version_range}",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "${minecraft_version_range}",
+     "BOTH"
+    ]
+   ],
+   "license": "GNU LGPLv3",
+   "displayTest": null,
+   "name": "Doggy Talents Next"
+  },
+  "modrinth": {
+   "project": "oXgmplvv",
+   "slug": "doggy-talents-next",
+   "title": "Doggy Talents Next",
+   "version_id": "J4yUhlEw",
+   "version": "1.19.3",
+   "client": "required",
+   "server": "required",
+   "license": "LGPL-3.0-only",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "durabilitytooltip-1.2.0-forge-mc1.20.jar",
+  "size": 23062,
+  "sha1": "e909cb910899e0ea38ec987e536345dc5c0822f9",
+  "sha512": "bc80a7eb3089c44f5d79f77561491b532b71a50b8f8715de8216e1017260bdf2272f3aa320bbe5859cdfc531388f53a67af1d1ef14e93e4c92e66d26ffc685d2",
+  "jar": {
+   "ids": [
+    "durabilitytooltip"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.20.5)",
+     "BOTH"
+    ],
+    [
+     "supermartijn642configlib",
+     true,
+     "[1.1.6,)",
+     "BOTH"
+    ]
+   ],
+   "license": "All rights reserved",
+   "displayTest": null,
+   "name": "Durability Tooltip"
+  },
+  "modrinth": {
+   "project": "smUP7V3r",
+   "slug": "durability-tooltip",
+   "title": "Durability Tooltip",
+   "version_id": "9fyihfLD",
+   "version": "1.2.0-forge-mc1.20",
+   "client": "required",
+   "server": "unsupported",
+   "license": "LicenseRef-All-Rights-Reserved",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1",
+    "1.20.2",
+    "1.20.3",
+    "1.20.4"
+   ]
+  }
+ },
+ {
+  "file": "DynamicTrees-1.20.1-1.4.11.jar",
+  "size": 3761924,
+  "sha1": "54b922ba139e914484b47ddfb21d83ab91c5f376",
+  "sha512": "27bc06a0d94d02dd4399e89cd4780fd2492a82feb53ee127686554d58bd8fe730d9af1fce5033b11602889769c1f66f6990f6847f222605959f1902026104326",
+  "jar": {
+   "ids": [
+    "dynamictrees"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "Dynamic Trees"
+  }
+ },
+ {
+  "file": "elevatorid-1.20.1-1.9.2-forge.jar",
+  "size": 187858,
+  "sha1": "5d7a852c1cd78ad1559c64137ac067961ebfa711",
+  "sha512": "26638422437c7e96ff3bacefed98aebba88971320f1c00c96b88921f6558b6d7fdda416257ea5a271ad219005f25f40e319aa6bb8b9deb290c213680513a5461",
+  "jar": {
+   "ids": [
+    "elevatorid"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "Elevator Mod"
+  },
+  "modrinth": {
+   "project": "hi2dSXTu",
+   "slug": "elevatormod",
+   "title": "ElevatorMod",
+   "version_id": "4cGzS2MW",
+   "version": "1.20.1-1.9.2-forge",
+   "client": "required",
+   "server": "required",
+   "license": "MIT",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "embeddium-0.3.31+mc1.20.1.jar",
+  "size": 1320675,
+  "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f",
+  "sha512": "ffbf2da4685260a4d5c14c621708bd20722563f084f042d3dfb0a7b87f048e39299648c854a93939129da0d23a15a91ec628560d601e76074b08e275f6e132e9",
+  "jar": {
+   "ids": [
+    "embeddium",
+    "rubidium"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "oculus",
+     false,
+     "(1.6.15,)",
+     "CLIENT"
+    ],
+    [
+     "textrues_embeddium_options",
+     false,
+     "[0.0.0-NOT-COMPATIBLE]",
+     "CLIENT"
+    ]
+   ],
+   "license": "LGPL-3.0-only",
+   "displayTest": null,
+   "name": "Rubidium (Embeddium)"
+  },
+  "modrinth": {
+   "project": "sk9rgfiA",
+   "slug": "embeddium",
+   "title": "Embeddium",
+   "version_id": "UTbfe5d1",
+   "version": "0.3.31+mc1.20.1",
+   "client": "required",
+   "server": "unsupported",
+   "license": "LGPL-3.0-only",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "entityculling-forge-1.12.3-mc1.20.1.jar",
+  "size": 1532642,
+  "sha1": "07642eb0a0ad168c1299bf33ca41a8f044d9f42e",
+  "sha512": "064a3b6f7bc625fe3dfe467eae4533cc7c53df4eacba53d81d945881900d906d1491875038cd1971806295d4150e0f44cfb70c7d982f3a86cb744771c0839ac3",
+  "jar": {
+   "ids": [
+    "entityculling"
+   ],
+   "side_only": true,
+   "deps": [
+    [
+     "minecraft",
+     true,
+     "1.20.1",
+     "BOTH"
+    ]
+   ],
+   "license": "tr7zw Protective License",
+   "displayTest": null,
+   "name": "EntityCulling"
+  },
+  "modrinth": {
+   "project": "NNAgCjsB",
+   "slug": "entityculling",
+   "title": "Entity Culling",
+   "version_id": "cpYS7AdN",
+   "version": "1.12.3",
+   "client": "required",
+   "server": "unsupported",
+   "license": "LicenseRef-tr7zw-Protective-License",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "faunaengine-1.3-1.20.1-forge.jar",
+  "size": 3831061,
+  "sha1": "521f16287a099bb1b314501c4dfc835c4fdaf496",
+  "sha512": "6fa7826867aa4b116a8fea9cf22d0116675f9a27e04ad99600c4b21c3b7b7b3cdc72b00779daa5ad047fee293f5d065fd2382ca04bb9f01025974b46dbcc8063",
+  "jar": {
+   "ids": [
+    "faunaengine"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.4.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "ARR",
+   "displayTest": null,
+   "name": "FAUNA Engine"
+  },
+  "modrinth": {
+   "project": "94WRYNtT",
+   "slug": "fauna-engine",
+   "title": "FAUNA Engine",
+   "version_id": "98U2IeKC",
+   "version": "1.3",
+   "client": "required",
+   "server": "required",
+   "license": "LicenseRef-All-Rights-Reserved",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "ferritecore-6.0.1-forge.jar",
+  "size": 123034,
+  "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
+  "sha512": "a1960a7c03dc32d4ccaccaf28afdd9b078758bbd62d15a91d4039a83fa9397a098e89b69591f6bd5190254d9ee97e502504154b9aec764adb8c65f000b75ba2c",
+  "jar": {
+   "ids": [
+    "ferritecore"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46.0.1,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "Ferrite Core"
+  },
+  "modrinth": {
+   "project": "uXXizFIs",
+   "slug": "ferrite-core",
+   "title": "FerriteCore",
+   "version_id": "DG5Fn9Sz",
+   "version": "6.0.1",
+   "client": "optional",
+   "server": "optional",
+   "license": "MIT",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "framework-forge-1.20.1-0.8.0.jar",
+  "size": 383868,
+  "sha1": "27347879f8760a7bc0b4bd71977abc50e498811c",
+  "sha512": "489320e5e5496a569b5c05e5b0b37c6a688f7d2166f42f88588fe433664a035d2ea8a6d270b32aa26a1018302c9066b88b39104507919800954b58d20ff850d7",
+  "jar": {
+   "ids": [
+    "framework"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.1.47,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,)",
+     "BOTH"
+    ]
+   ],
+   "license": "LGPLv2.1",
+   "displayTest": null,
+   "name": "Framework"
+  }
+ },
+ {
+  "file": "freecam-forge-1.2.1+1.20.jar",
+  "size": 75389,
+  "sha1": "e4224b56750a1fe3956ae73a65f4470be3e0df3b",
+  "sha512": "14d5194c02d6281094efdc857e608b412cdb84ffbf94a06401c8509daa74914273e18224f05d9fe9bcea23fa70d5350c6edaf8bf657e58787f08a4553169c0d2",
+  "jar": {
+   "ids": [
+    "freecam"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "Freecam"
+  },
+  "modrinth": {
+   "project": "XeEZ3fK2",
+   "slug": "freecam",
+   "title": "Freecam",
+   "version_id": "bvoDmWip",
+   "version": "1.2.1+mc1.20.1",
+   "client": "required",
+   "server": "unsupported",
+   "license": "MIT",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "geckolib-forge-1.20.1-4.8.6.jar",
+  "size": 1045192,
+  "sha1": "ca68c29d37e658d25e4281194b2b94d980268d89",
+  "sha512": "48492c749e3ef4ed12ee4211430e51b67c4aa05ac022fe18b498686769b430b2de925966b6739d6f277fa8c25dc92028892e4e4259d90f1816ce1415cd37113e",
+  "jar": {
+   "ids": [
+    "geckolib"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.1,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,)",
+     "BOTH"
+    ],
+    [
+     "geckoanimfix",
+     false,
+     "[9.removeoculusgeckolibcompat,)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "GeckoLib 4"
+  },
+  "modrinth": {
+   "project": "8BmcQJ2H",
+   "slug": "geckolib",
+   "title": "Geckolib",
+   "version_id": "l8N3pwg6",
+   "version": "4.8.6",
+   "client": "required",
+   "server": "optional",
+   "license": "MIT",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "Highlighter-1.20.1-forge-1.1.9.jar",
+  "size": 29438,
+  "sha1": "644dc33b1745ad100f513b4d169ace86fff3b2bf",
+  "sha512": "a8b9e114281c1390ecded38a6114516dc0b3ae0e4cb0f041162d54b6cabfacf077c7394075c43c1565a01362cdbf37e45c3bdeac2aa5b8dede93970bafd44c65",
+  "jar": {
+   "ids": [
+    "highlighter"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.0,1.20.1]",
+     "BOTH"
+    ],
+    [
+     "iceberg",
+     true,
+     "[1.1.13,)",
+     "BOTH"
+    ]
+   ],
+   "license": "CC BY-NC-ND 4.0",
+   "displayTest": null,
+   "name": "Highlighter"
+  },
+  "modrinth": {
+   "project": "cVNW5lr6",
+   "slug": "item-highlighter",
+   "title": "Item Highlighter",
+   "version_id": "rcQOLnyI",
+   "version": "1.1.9",
+   "client": "required",
+   "server": "unsupported",
+   "license": "CC-BY-NC-ND-4.0",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "Iceberg-1.20.1-forge-1.1.25.jar",
+  "size": 134551,
+  "sha1": "d551ff55814cfb01403b812459ee5a02b020d87b",
+  "sha512": "8612097a014fcd6343a092cfeddb0e9d57c5a665b9ac61603a7760d156abd048ac548db55e750b369700b0475661e554f4b92b44677edf07574d4f9ffa42558c",
+  "jar": {
+   "ids": [
+    "iceberg"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.2,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,)",
+     "BOTH"
+    ]
+   ],
+   "license": "CC BY-NC-ND 4.0",
+   "displayTest": null,
+   "name": "Iceberg"
+  },
+  "modrinth": {
+   "project": "5faXoLqX",
+   "slug": "iceberg",
+   "title": "Iceberg",
+   "version_id": "BQ8rJPXV",
+   "version": "1.1.25",
+   "client": "required",
+   "server": "required",
+   "license": "CC-BY-NC-ND-4.0",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "ImmediatelyFast-Forge-1.5.6-1.20.4.jar",
+  "size": 532088,
+  "sha1": "a26bba8e847880a7cfb11aafbd81b0aabd85f19d",
+  "sha512": "7fe3a5a42c72c220e4aad0f7e525d491fbc3efd90365c69dee45fe3bd68c84d3f12293200850aa919b599faf780d811c72b11b329aef1c1e9a6808bcf789a1a9",
+  "jar": {
+   "ids": [
+    "immediatelyfast"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "minecraft",
+     true,
+     "[1.20,1.20.4]",
+     "CLIENT"
+    ],
+    [
+     "forge",
+     true,
+     "[46,)",
+     "CLIENT"
+    ]
+   ],
+   "license": "LGPL-3.0-or-later",
+   "displayTest": "IGNORE_ALL_VERSION",
+   "name": "ImmediatelyFast"
+  },
+  "modrinth": {
+   "project": "5ZwdcRci",
+   "slug": "immediatelyfast",
+   "title": "ImmediatelyFast",
+   "version_id": "6XSg01MA",
+   "version": "1.5.6+1.20.4-forge",
+   "client": "required",
+   "server": "unsupported",
+   "license": "LGPL-3.0-or-later",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1",
+    "1.20.2",
+    "1.20.3",
+    "1.20.4"
+   ]
+  }
+ },
+ {
+  "file": "Jade-1.20.1-Forge-11.13.4.jar",
+  "size": 553523,
+  "sha1": "bc2a19b911ac6c7c13db8454cd58e92639ec2bb5",
+  "sha512": "61411362ec1d9881bcc5ce23f69752c7531a41a34c5897e4859e6e1314057c93016d10c965c43a125980ac9c777234cbe2ffe8c1d437531dbc1b485983a98567",
+  "jar": {
+   "ids": [
+    "jade"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46, )",
+     "BOTH"
+    ]
+   ],
+   "license": "CC BY-NC-SA 4.0",
+   "displayTest": null,
+   "name": "Jade"
+  },
+  "modrinth": {
+   "project": "nvQzSEkH",
+   "slug": "jade",
+   "title": "Jade 🔍",
+   "version_id": "Fsg63VLw",
+   "version": "11.13.4+forge",
+   "client": "optional",
+   "server": "optional",
+   "license": "CC-BY-NC-SA-4.0",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "JadeAddons-1.20.1-Forge-5.5.1.jar",
+  "size": 91754,
+  "sha1": "c4339eb3ef0c4728cb511efe60726653a35c7a0d",
+  "sha512": "24eb1ca5c13003487b959199dfc70422c373c65aaf12f2dfaab17adbad25303cb735203b43faa353597568615f31f867e7c33d8b213f4bec447df62c6be828f7",
+  "jar": {
+   "ids": [
+    "jadeaddons"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "jade",
+     true,
+     "[11.13.1, )",
+     "BOTH"
+    ],
+    [
+     "create",
+     false,
+     "[6.0.2, )",
+     "BOTH"
+    ]
+   ],
+   "license": "ARR",
+   "displayTest": null,
+   "name": "Jade Addons"
+  },
+  "modrinth": {
+   "project": "xuDOzCLy",
+   "slug": "jade-addons-forge",
+   "title": "Jade Addons (Neo/Forge)",
+   "version_id": "l9IrZYLt",
+   "version": "5.5.1+forge",
+   "client": "optional",
+   "server": "optional",
+   "license": "LicenseRef-All-Rights-Reserved",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "jamlib-forge-1.3.6+1.20.1-patch.1.jar",
+  "size": 191607,
+  "sha1": "1d376bf7e9e516869fac7f58ec5ac1dd48830f0c",
+  "sha512": "0ff2c1871cf5bf66ae92c0a02fd8c800e22361f1c150db3d07905cfa5f884e1114579e9f9cd8cfd793bc71e6b49983d23af3862ffa9a5a2099939f9552a0896b",
+  "jar": {
+   "ids": [
+    "jamlib"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.4.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,)",
+     "BOTH"
+    ],
+    [
+     "architectury",
+     true,
+     "[9.2.14,)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "JamLib"
+  },
+  "modrinth": {
+   "project": "IYY9Siz8",
+   "slug": "jamlib",
+   "title": "JamLib",
+   "version_id": "PDIowNff",
+   "version": "1.3.6+1.20.1-patch.1",
+   "client": "required",
+   "server": "required",
+   "license": "MIT",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "jei-1.20.1-forge-15.75.0.244.jar",
+  "size": 6629966,
+  "sha1": "b937806f542099faf1b8df9b88ab425158a55183",
+  "sha512": "dcb04b804b8bda623708f7740714ddec55d5e6bc5a657f79268c2880216f4cf2911141f61d998bb78ca5d121646a9fb5c122c686f64f2a1084ed751c3bf33910",
+  "jar": {
+   "ids": [
+    "jei"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "mezz_config",
+     true,
+     "[0.6.10,1.0.0)",
+     "BOTH"
+    ],
+    [
+     "mezz_config_gui",
+     false,
+     "[0.7.2,0.8)",
+     "CLIENT"
+    ],
+    [
+     "forge",
+     true,
+     "[47.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1, 1.20.2)",
+     "BOTH"
+    ]
+   ],
+   "license": "The MIT License (MIT)",
+   "displayTest": null,
+   "name": "Just Enough Items"
+  },
+  "modrinth": {
+   "project": "u6dRKJwZ",
+   "slug": "jei",
+   "title": "Just Enough Items (JEI)",
+   "version_id": "8v3RFqan",
+   "version": "15.75.0.244",
+   "client": "optional",
+   "server": "optional",
+   "license": "MIT",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "JustEnoughResources-1.20.1-1.4.0.247.jar",
+  "size": 276231,
+  "sha1": "2747c58f439c37a01139d35cab59ca1a54114009",
+  "sha512": "4e26378531cab5b96440106c26ba28811fc309e91067dbead0e2929f5f7aad0ee0a7c9293efa7425f86417d718a282906e8c7e477f97e4e94135fd33fb59fcb0",
+  "jar": {
+   "ids": [
+    "jeresources"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "jei",
+     true,
+     "[15.2.0,)",
+     "BOTH"
+    ]
+   ],
+   "license": "'Don't Be a Jerk' non-commercial care-free license",
+   "displayTest": null,
+   "name": "Just Enough Resources"
+  }
+ },
+ {
+  "file": "kotlinforforge-4.13.0-all.jar",
+  "size": 8131545,
+  "sha1": "f751c96d858698ddf944cdf45badd0065ddf7e8d",
+  "sha512": "1a49bac34deb37bb21f8238deb121ab0bcd3dd03c4232da7fb49d7f9e14823c622f70c782d32069b85528371c534ae81dbdc17be5a578a8fcc635709e1792f90",
+  "jar": {
+   "ids": [],
+   "side_only": null,
+   "deps": [],
+   "license": null,
+   "error": "KeyError(\"There is no item named 'META-INF/mods.toml' in the archive\")"
+  },
+  "modrinth": {
+   "project": "ordsPcFz",
+   "slug": "kotlin-for-forge",
+   "title": "Kotlin for Forge",
+   "version_id": "mgARHmaN",
+   "version": "4.13.0",
+   "client": "optional",
+   "server": "optional",
+   "license": "LGPL-2.1-only",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1",
+    "1.20.2",
+    "1.20.3",
+    "1.20.4",
+    "1.19.3",
+    "1.19.4"
+   ]
+  }
+ },
+ {
+  "file": "libliblib-universal-1.2.0.jar",
+  "size": 41720,
+  "sha1": "ed4f0bceb19190aed2689bae8986c68fcd0fdd87",
+  "sha512": "3cac1a5884bbf81a40f96370dca8abdfb819b5ab44f0b3f6d9f35d10cf9fa35e03a7c66357fc9fe99137471cc736d018904b1d6d82efe23f27f3d8b6a5c69f74",
+  "jar": {
+   "ids": [
+    "libliblib"
+   ],
+   "side_only": null,
+   "deps": [],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "LibLibLib"
+  },
+  "modrinth": {
+   "project": "MAdWstuu",
+   "slug": "libliblib",
+   "title": "LibLibLib",
+   "version_id": "7BHzugHc",
+   "version": "1.2.0",
+   "client": "required",
+   "server": "unsupported",
+   "license": "Apache-2.0",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "mc": [
+    "26.4.1",
+    "26.4",
+    "26.3",
+    "26.2",
+    "26.1.2",
+    "26.1.1",
+    "26.1",
+    "1.21.11",
+    "1.21.10",
+    "1.21.9",
+    "1.21.8",
+    "1.21.7",
+    "1.21.6",
+    "1.21.5",
+    "1.21.4",
+    "1.21.3",
+    "1.21.2",
+    "1.21.1",
+    "1.21",
+    "1.20.6",
+    "1.20.5",
+    "1.20.4",
+    "1.20.3",
+    "1.20.2",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "lootr-forge-1.20-0.7.36.95.jar",
+  "size": 466912,
+  "sha1": "027865c6f6dd203dcdf60db92fda9668f6be08e7",
+  "sha512": "8635252af2cf6456620d261436af2af1f8f5ba83876c4bab22a044eb7b56894e7bbc599d64cb471ec377ce6334d09f9bc0f42d2e3638d77626a845ed55f93edf",
+  "jar": {
+   "ids": [
+    "lootr"
+   ],
+   "side_only": null,
+   "deps": [],
+   "license": "https://github.com/noobanidus/Lootr/blob/1.16/LICENSE",
+   "displayTest": null,
+   "name": "Lootr"
+  }
+ },
+ {
+  "file": "mebsmines-1.2.0-forge-1.20.1.jar",
+  "size": 139219,
+  "sha1": "fd8d154ac6b0e97c9df24f8e799976e8f27c0aa7",
+  "sha512": "9b9cbb2562da18f493d0ec4ee886956110584f703c0fb595ac447fa98434a973b44dbee3331de5cd8ac6ce3f4d51070862d692a5d55c9dc8453a5292f9c80d6d",
+  "jar": {
+   "ids": [
+    "mebsmines"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "minecraft",
+     true,
+     "[1.20.1]",
+     "BOTH"
+    ]
+   ],
+   "license": "Not specified",
+   "displayTest": null,
+   "name": "mebsmines"
+  }
+ },
+ {
+  "file": "mezz_config-1.20.1-forge-0.7.6.jar",
+  "size": 386918,
+  "sha1": "e41e9c7399c6ea24e3766f7c9f33f6e0711e2783",
+  "sha512": "332d2fc549a7a67bfa7a358f755e815fe9e4e7bfa52c905ba3f174c2a1f551d7854ce4222f0f47e7c1cf373915b859f6a78bf9e7c5295b1cbba458230db03769",
+  "jar": {
+   "ids": [
+    "mezz_config"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1]",
+     "BOTH"
+    ]
+   ],
+   "license": "The MIT License (MIT)",
+   "displayTest": "IGNORE_SERVER_VERSION",
+   "name": "MezzConfig"
+  },
+  "modrinth": {
+   "project": "7tEfOcA7",
+   "slug": "mezzconfig",
+   "title": "MezzConfig",
+   "version_id": "Jwr2EwNV",
+   "version": "0.7.6",
+   "client": "optional",
+   "server": "optional",
+   "license": "MIT",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "midnightlib-forge-1.9.2+1.20.1.jar",
+  "size": 61987,
+  "sha1": "ff01aa718b71249012c41d9926d3fd2982809fdb",
+  "sha512": "a4f50d46ad30de0f5622fd6aa8415a949889d114a1dc051b2d8d15ff505273aff80f8b40d61193ca71112567a3be396899e96d0ff1c26af31e77a9c68f70e896",
+  "jar": {
+   "ids": [
+    "midnightlib"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[43,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20, 1.20.1]",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT License",
+   "displayTest": null,
+   "name": "MidnightLib"
+  },
+  "modrinth": {
+   "project": "codAaoxh",
+   "slug": "midnightlib",
+   "title": "MidnightLib",
+   "version_id": "EVVb5nP3",
+   "version": "1.9.2+1.20.1-forge",
+   "client": "optional",
+   "server": "optional",
+   "license": "MIT",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "modernfix-forge-5.28.14-mc1.20.1.jar",
+  "size": 1060906,
+  "sha1": "569a4145486bb76048b1035cafadda3ef13a05a6",
+  "sha512": "51c57543363f00d1d43c30fceda216f654b27e29cc1237b762d15cb144947aec85d2d58114f44a42f096b99ff8214a93306ebc6d33d73c59fadc23036eb15d59",
+  "jar": {
+   "ids": [
+    "modernfix"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46.0.1,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20, 1.21)",
+     "BOTH"
+    ],
+    [
+     "jei",
+     false,
+     "[15.8.0.11,)",
+     "CLIENT"
+    ]
+   ],
+   "license": "GNU LGPL 3.0",
+   "displayTest": null,
+   "name": "ModernFix"
+  },
+  "modrinth": {
+   "project": "nmDcB62a",
+   "slug": "modernfix",
+   "title": "ModernFix",
+   "version_id": "LIS9Aj7N",
+   "version": "5.28.14+mc1.20.1",
+   "client": "optional",
+   "server": "optional",
+   "license": "LGPL-3.0-only",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "modonomicon-1.20.1-forge-1.79.3.jar",
+  "size": 2239688,
+  "sha1": "bf2254dfd0d92345b7c7ed9082afb3e6b542ac2a",
+  "sha512": "c316dc1e00943f6916410fe43756d7198f87d699ec5c859f35f4f5b1755d7b62b1877a36a30be15c09fe9c00173fa1b396ac4124e1d47e3e0088d1838464e03e",
+  "jar": {
+   "ids": [
+    "modonomicon"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "BOTH"
+    ],
+    [
+     "jei",
+     false,
+     "[15.2.0.0,)",
+     "BOTH"
+    ],
+    [
+     "patchouli",
+     false,
+     "[1.20.1-80-FORGE,)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT AND CC-BY-4.0",
+   "displayTest": null,
+   "name": "Modonomicon"
+  },
+  "modrinth": {
+   "project": "692GClaE",
+   "slug": "modonomicon",
+   "title": "Modonomicon",
+   "version_id": "J0YtwRxM",
+   "version": "1.20.1-1.79.3",
+   "client": "required",
+   "server": "required",
+   "license": "MIT AND CC-BY-4.0",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "moonlight-1.20-2.16.40-forge.jar",
+  "size": 1426982,
+  "sha1": "4d136d57ce5f7903eba6b4d8e7cd21bf20e00962",
+  "sha512": "467ef31bd43cd8c497c5aa6c2029b4a8c65fee8ed6a476c1c134fb77c416323b00ecaa16b73a178bb680ad27cb6637d284bd0cb537ca5ee9b1362b36981363f7",
+  "jar": {
+   "ids": [
+    "moonlight"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[43.0.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.20.2)",
+     "BOTH"
+    ]
+   ],
+   "license": "Supplementaries Team License v1.6",
+   "displayTest": null,
+   "name": "Moonlight Library"
+  },
+  "modrinth": {
+   "project": "twkfQtEc",
+   "slug": "moonlight",
+   "title": "Moonlight Lib",
+   "version_id": "1564o9VP",
+   "version": "1.20-2.16.40-forge",
+   "client": "required",
+   "server": "required",
+   "license": "LicenseRef-LGPL-with-additional-dependency-clause",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "MossyLib-2.2.0-1.20.1-forge.jar",
+  "size": 428932,
+  "sha1": "1aedcae22e3f27126bb87d1d2b0b39c7c3c76c0e",
+  "sha512": "b3c70d4306eba0b099b186fd6e20b4b5db2b37b6cc3b3c320633f784158289ef3bd3d83f9338d5564a4f873a1bf8eb960d4ae8e560c333f936333d4d9b244390",
+  "jar": {
+   "ids": [
+    "mossylib"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "1.20.1-47.4.0",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "1.20.1",
+     "BOTH"
+    ]
+   ],
+   "license": "CC-BY-ND 4.0",
+   "displayTest": null,
+   "name": "MossyLib"
+  },
+  "modrinth": {
+   "project": "ffLDUGbm",
+   "slug": "mossylib",
+   "title": "MossyLib",
+   "version_id": "ZFUl7yvc",
+   "version": "2.2.0+1.20.1+forge",
+   "client": "required",
+   "server": "unsupported",
+   "license": "CC-BY-ND-4.0",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+  "size": 76237,
+  "sha1": "d751153e722a4e014691c83f39f5b07c6ec5333c",
+  "sha512": "a3bb0272c0a1a3be9250dfee030bb8f86217fa6a32bd534be8c940fdd8c466c800c2df85874877983ced36ecfc28c8ced6c0d42107c1ab621385b4be9a7c65eb",
+  "jar": {
+   "ids": [
+    "mousetweaks"
+   ],
+   "side_only": null,
+   "deps": [],
+   "license": "BSD-3-Clause",
+   "displayTest": null,
+   "name": "Mouse Tweaks"
+  },
+  "modrinth": {
+   "project": "aC3cM3Vq",
+   "slug": "mouse-tweaks",
+   "title": "Mouse Tweaks",
+   "version_id": "7JVXOe3K",
+   "version": "1.20.1-2.25.1-forge",
+   "client": "required",
+   "server": "unsupported",
+   "license": "BSD-3-Clause",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "NaturesCompass-1.20.1-1.12.0-forge.jar",
+  "size": 227495,
+  "sha1": "a8589de59cdd8fed9c29610e624063a2990e422b",
+  "sha512": "885671553f322c3125557343a66260b0723e6ad474d6786b1f252712162fee6175666f6ec640969dd9e0e09a26e95a69c3ab3626d78341644d3c0c86a244939c",
+  "jar": {
+   "ids": [
+    "naturescompass"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,)",
+     "BOTH"
+    ]
+   ],
+   "license": "CC BY-NC-SA 4.0",
+   "displayTest": null,
+   "name": "Nature's Compass"
+  },
+  "modrinth": {
+   "project": "fPetb5Kh",
+   "slug": "natures-compass",
+   "title": "Nature's Compass",
+   "version_id": "eRSDvCjN",
+   "version": "1.20.1-1.12.0-forge",
+   "client": "required",
+   "server": "required",
+   "license": "CC-BY-NC-SA-4.0",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "newchat-forge-1.20.1-0.2.8.jar",
+  "size": 1856941,
+  "sha1": "88294e0636c567d9de0fb28da1a3d5f1261e2194",
+  "sha512": "ed7c4e4af3896ae50455e8bde6a0e12647347be14909903bce14c7f47440e3f812359ac4d687fd428291a2d325ab28775376380f6116aad9bea52829f2802b4e",
+  "jar": {
+   "ids": [
+    "newchat"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,1.20.2)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": "NONE",
+   "name": "NewChat"
+  }
+ },
+ {
+  "file": "notenoughanimations-forge-1.12.8-mc1.20.1.jar",
+  "size": 1877968,
+  "sha1": "2fbb5816449fa3762d9e0f47801f6e147201d257",
+  "sha512": "6019b5040b9dbd477d769f79a29d4a793d1c2d1e00a7efd804b252ef94294f1dbd434c0252cee5d50fecb265f1a9dfc7636da7eaab084083f7c3c0b005e67b9e",
+  "jar": {
+   "ids": [
+    "notenoughanimations"
+   ],
+   "side_only": true,
+   "deps": [
+    [
+     "minecraft",
+     true,
+     "1.20.1",
+     "BOTH"
+    ]
+   ],
+   "license": "tr7zw Protective License",
+   "displayTest": null,
+   "name": "NotEnoughAnimations"
+  },
+  "modrinth": {
+   "project": "MPCX6s5C",
+   "slug": "not-enough-animations",
+   "title": "Not Enough Animations",
+   "version_id": "ZexkJKYT",
+   "version": "1.12.8",
+   "client": "required",
+   "server": "unsupported",
+   "license": "LicenseRef-tr7zw-Protective-License",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "obvious_bookshelves-1.0.0-forge-1.20.1.jar",
+  "size": 223727,
+  "sha1": "0a790e99146fbdccc5d66ee2edf70b3982fd48a8",
+  "sha512": "63b82e69c722ace4c08ce170a203a20bad7aecbbea612c4d0dc8cd227e6012f371119e0948ee66ff170dfc8a2deb4c9cf004b2c6254eb5706ca045ef8b86c63f",
+  "jar": {
+   "ids": [
+    "obvious_bookshelves"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "minecraft",
+     true,
+     "[1.20.1]",
+     "BOTH"
+    ]
+   ],
+   "license": "Not specified",
+   "displayTest": null,
+   "name": "Obvious Bookshelves"
+  }
+ },
+ {
+  "file": "oculus-flywheel-compat-Forge-2.0.3.jar",
+  "size": 117226,
+  "sha1": "a11227479ddcddcb0eed3f9c3717c53fd5a47222",
+  "sha512": "efa8b7fbc5b37b4ec3542d1594d69970adc48fc18e6d84c956265e2a0f63428c566f0864199404863d20edcc41ac4042a40225388de959ff93f35820c6f5b878",
+  "jar": {
+   "ids": [
+    "irisflw"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "CLIENT"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,)",
+     "CLIENT"
+    ],
+    [
+     "oculus",
+     true,
+     "[1.7.0,)",
+     "CLIENT"
+    ],
+    [
+     "flywheel",
+     true,
+     "[1.0.0,)",
+     "CLIENT"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "Oculus Flywheel Compat"
+  },
+  "modrinth": {
+   "project": "ndHYMY2K",
+   "slug": "iris-flw-compat",
+   "title": "Iris & Oculus Flywheel Compat",
+   "version_id": "dE1A45cG",
+   "version": "2.0.3",
+   "client": "required",
+   "server": "unsupported",
+   "license": "CC0-1.0",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "oculus-mc1.20.1-1.8.0.jar",
+  "size": 2851119,
+  "sha1": "984f774e71790deaec674c7587bd24e0711871b2",
+  "sha512": "1bb4ac77400d6684347988ed298a692c2cb15cf7923693607eb8739b171a20fef7412259e9e157111d9ce21779badab386029956f7d2283a9e611722a373e9d5",
+  "jar": {
+   "ids": [
+    "oculus"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "minecraft",
+     true,
+     "[1.20.1]",
+     "BOTH"
+    ],
+    [
+     "embeddium",
+     false,
+     "[0.3.1,)",
+     "CLIENT"
+    ]
+   ],
+   "license": "LGPL-3.0-only",
+   "displayTest": null,
+   "name": "Oculus"
+  },
+  "modrinth": {
+   "project": "GchcoXML",
+   "slug": "oculus",
+   "title": "Oculus",
+   "version_id": "iQ1SwGc3",
+   "version": "1.20.1-1.8.0",
+   "client": "required",
+   "server": "unsupported",
+   "license": "LGPL-3.0-only",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "open-parties-and-claims-forge-1.20.1-0.34.1.jar",
+  "size": 2054971,
+  "sha1": "f4282730ca767fa75a865964df7656913e120400",
+  "sha512": "18d31c97aa8cbc42f422fed4e7eae519dbd4dde21fde8e9d0faa3584b3fd64d4192db2be59fda62936692f7e724b4977093911da334aaa28dfbcfa70bbea0077",
+  "jar": {
+   "ids": [
+    "openpartiesandclaims"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.0.28,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20, 1.20.1]",
+     "BOTH"
+    ],
+    [
+     "create",
+     false,
+     "[6.0.0,)",
+     "BOTH"
+    ]
+   ],
+   "license": "GNU Lesser General Public License v3.0 (LGPL-3.0-only)",
+   "displayTest": null,
+   "name": "Open Parties and Claims"
+  },
+  "modrinth": {
+   "project": "gF3BGWvG",
+   "slug": "open-parties-and-claims",
+   "title": "Open Parties and Claims",
+   "version_id": "guurXl3W",
+   "version": "forge-1.20.1-0.34.1",
+   "client": "optional",
+   "server": "required",
+   "license": "LGPL-3.0-only",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1",
+    "1.20"
+   ]
+  }
+ },
+ {
+  "file": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+  "size": 188661,
+  "sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0",
+  "sha512": "916501acefab2a33f7b5438375dec0c3d523975d82c807c98496227c107c1efd57c95d9e1501d657513324a9ad617eb8ef7e963921263389af896da55dc707a9",
+  "jar": {
+   "ids": [
+    "packetfixer"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     false,
+     "[0,)",
+     "BOTH"
+    ],
+    [
+     "neoforge",
+     false,
+     "[0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.18,1.20.4]",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "PacketFixer"
+  },
+  "modrinth": {
+   "project": "c7m1mi73",
+   "slug": "packet-fixer",
+   "title": "Packet Fixer",
+   "version_id": "9F4NGhGR",
+   "version": "3.3.2",
+   "client": "optional",
+   "server": "optional",
+   "license": "MIT",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "mc": [
+    "1.18",
+    "1.18.1",
+    "1.18.2",
+    "1.19",
+    "1.19.1",
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.2",
+    "1.20.3",
+    "1.20.4"
+   ]
+  }
+ },
+ {
+  "file": "Paraglider-forge-20.1.3.jar",
+  "size": 589055,
+  "sha1": "51fdf94686fc847515e6de8a6c9fd4dab3466ea5",
+  "sha512": "81212fb4b3a0cf7af4ce8df2f9bab0c0f05527bd7c022ae65dbe97032e06083401d81bc03c3b41f04651140a0261196e2cb14a0431b9b8d096e18de8129340a1",
+  "jar": {
+   "ids": [
+    "paraglider"
+   ],
+   "side_only": null,
+   "deps": [],
+   "license": "GNU General Public License version 3 (GPLv3)",
+   "displayTest": null,
+   "name": "Paraglider"
+  },
+  "modrinth": {
+   "project": "esqWA0aQ",
+   "slug": "paragliders",
+   "title": "Paragliders",
+   "version_id": "nudKlXXT",
+   "version": "20.1.3",
+   "client": "required",
+   "server": "required",
+   "license": "GPL-3.0-or-later",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "Patchouli-1.20.1-85-FORGE.jar",
+  "size": 642732,
+  "sha1": "d4614507d6e4c7cb464bba5eca891978272062ef",
+  "sha512": "15aedda4efcc553d5e3c83aa867b62554bc2fab298b43f55ed324e10507a3605f0ec2c59c01476e6d80b2a49275ef080142e43a6e663f9463b62f520960fc203",
+  "jar": {
+   "ids": [
+    "patchouli"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.1.3,)",
+     null
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,1.21)",
+     null
+    ]
+   ],
+   "license": "CC BY-NC-SA 3.0",
+   "displayTest": null,
+   "name": "Patchouli"
+  },
+  "modrinth": {
+   "project": "nU0bVIaL",
+   "slug": "patchouli",
+   "title": "Patchouli",
+   "version_id": "94dtOLgZ",
+   "version": "1.20.1-85-forge",
+   "client": "required",
+   "server": "required",
+   "license": "CC-BY-NC-SA-3.0",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "PatPat-1.3.1+1.20.1+forge.jar",
+  "size": 1406098,
+  "sha1": "4ecf18a491a439379146daa88081c3fafca578d8",
+  "sha512": "ec5a4fcb18f09f230108e8b2350f52a1728dcfb620699c84ce6fc0db64d03551dc963c5db195ac0453f2f5e3433859d9e26e7999d8ea27c0b48c37291cae5be8",
+  "jar": {
+   "ids": [
+    "patpat"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[1,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "1.20.1",
+     "BOTH"
+    ]
+   ],
+   "license": "LGPL-3.0-only",
+   "displayTest": null,
+   "name": "PatPat"
+  },
+  "modrinth": {
+   "project": "dw7LChq9",
+   "slug": "patpat",
+   "title": "PatPat [Mod & Plugin]",
+   "version_id": "ukIOwIhP",
+   "version": "1.3.1+1.20.1+forge",
+   "client": "required",
+   "server": "optional",
+   "license": "LGPL-3.0-only",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "PickUpNotifier-v8.0.0-1.20.1-Forge.jar",
+  "size": 102164,
+  "sha1": "378cc9730d1f11cd4c50add96263baccacdb4942",
+  "sha512": "3cddd0e7cd2527bf9483c2a4a40eb1d1e650c806fdfd3bcdf55cffdcc0575ca71d56a50d8d09cca63793e3da6b22436b636702755e0644beb4b0051f039a2dda",
+  "jar": {
+   "ids": [
+    "pickupnotifier"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.0.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1]",
+     "BOTH"
+    ],
+    [
+     "puzzleslib",
+     true,
+     "[8.0.0,)",
+     "BOTH"
+    ]
+   ],
+   "license": "MPL-2.0",
+   "displayTest": "IGNORE_ALL_VERSION",
+   "name": "Pick Up Notifier"
+  },
+  "modrinth": {
+   "project": "ZX66K16c",
+   "slug": "pick-up-notifier",
+   "title": "Pick Up Notifier",
+   "version_id": "LojgSWbd",
+   "version": "v8.0.0-1.20.1-Forge",
+   "client": "required",
+   "server": "optional",
+   "license": "MPL-2.0",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "picturemode-forge-1.1.9-1.20.1.jar",
+  "size": 1022847,
+  "sha1": "88e3005ffed31fc68859fba13dacb4ffd1483671",
+  "sha512": "6e4333583d8e9e350a594862c432fa761785e888bf5cc5a0a0e6a0f7e6c5c75c71d35786edce6c02e60df3fdf9cf738ceaa8d869b359cecb20e43ab10ece94dd",
+  "jar": {
+   "ids": [
+    "picturemode"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,48)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20, 1.20.1]",
+     "BOTH"
+    ],
+    [
+     "yet_another_config_lib_v3",
+     false,
+     "*",
+     "CLIENT"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "Picture Mode"
+  },
+  "modrinth": {
+   "project": "kFU5UCQz",
+   "slug": "picture-mode",
+   "title": "Picture Mode",
+   "version_id": "NvwHMalP",
+   "version": "1.1.9+1.20.1-forge",
+   "client": "required",
+   "server": "unsupported",
+   "license": "LGPL-3.0-only",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "ping-to-map-xaero-1.1.2+forge-1.20.1.jar",
+  "size": 22986,
+  "sha1": "b0fb9260c4a31cd35c68120c81c9f45452529904",
+  "sha512": "3cf9dfbe252a930f28b5ef695a498611824f261bb58402ced7e14a16219172aa4db1286bb7514c7438d49b78340a708853f3c75725101ed67f1ddabb389f1983",
+  "jar": {
+   "ids": [
+    "pingtomapxaeros"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,1.21)",
+     "BOTH"
+    ],
+    [
+     "pingwheel",
+     true,
+     "[0,)",
+     "CLIENT"
+    ]
+   ],
+   "license": "All Rights Reserved",
+   "displayTest": null,
+   "name": "Ping to Map: Xaero's Minimap & Ping Wheel Addon"
+  }
+ },
+ {
+  "file": "Ping-Wheel-1.13.0-forge-1.20.1.jar",
+  "size": 168256,
+  "sha1": "f20242fdb90572555bffd518a6da011c92dad84e",
+  "sha512": "ead657aae6824daeaf5712faba1fc3c35b06c3cb5afd04dc61ca3c25969a750e36e5ef2df26ce22551ac05e5243bc7ef76a1d9c3ec49a13b5cdcffb41c7f8cfc",
+  "jar": {
+   "ids": [
+    "pingwheel"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.20.1]",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": "IGNORE_SERVER_VERSION",
+   "name": "Ping Wheel"
+  },
+  "modrinth": {
+   "project": "QQXAdCzh",
+   "slug": "ping-wheel",
+   "title": "Ping Wheel",
+   "version_id": "lEqcllDN",
+   "version": "1.13.0",
+   "client": "required",
+   "server": "required",
+   "license": "MIT",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
+  "size": 7080698,
+  "sha1": "6ccb76043763f929a11f1857a57b41bb70ab7512",
+  "sha512": "1aa952c8a3545ac2dcdc9802018cfcf9a20fd76cedcc62f82529051e0873537f8cd401f91c95c5a910e6f2a3083a8a260ee6b2b758710740fe9e74d1cee98200",
+  "jar": {
+   "ids": [
+    "presencefootsteps"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.2.19,)",
+     "CLIENT"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1]",
+     "CLIENT"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": "IGNORE_ALL_VERSION",
+   "name": "Presence Footsteps (Forge)"
+  }
+ },
+ {
+  "file": "PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+  "size": 1790007,
+  "sha1": "d2e79bc84f0f2e75e3212ab236af08528117b213",
+  "sha512": "232c7c052c32d07bbb9daa02e16eab3ff45d41cf91488dca79e099965cb33983b09554c758c7e0df0516c33a9327880068ceb167ed3f0df60d590588aad55d99",
+  "jar": {
+   "ids": [
+    "puzzleslib"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.1.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1]",
+     "BOTH"
+    ],
+    [
+     "puzzlesaccessapi",
+     true,
+     "*",
+     "BOTH"
+    ]
+   ],
+   "license": "MPL-2.0",
+   "displayTest": "MATCH_VERSION",
+   "name": "Puzzles Lib"
+  },
+  "modrinth": {
+   "project": "QAGBst4M",
+   "slug": "puzzles-lib",
+   "title": "Puzzles Lib",
+   "version_id": "hOfDHA4g",
+   "version": "8.1.36",
+   "client": "optional",
+   "server": "optional",
+   "license": "MPL-2.0",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "RenderScale-forge-1.20.1-1.0.jar",
+  "size": 82692,
+  "sha1": "818391dd2b5ac89f5af7d16a8634df7f85837580",
+  "sha512": "665524b033d2deb3f4d06f83c96cf1531099d2ec26474dd5a0b472c7051ae7ea32c294668fcd11a5b46567709d2f3506cbbc93726b24acb10dfeacca122dd09f",
+  "jar": {
+   "ids": [
+    "renderscale"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.3.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1, 1.20.2)",
+     "BOTH"
+    ],
+    [
+     "cloth_config",
+     true,
+     "[11.0.99,)",
+     "CLIENT"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "RenderScale"
+  },
+  "modrinth": {
+   "project": "Va8PJBFX",
+   "slug": "renderscale",
+   "title": "RenderScale",
+   "version_id": "wzrQQ6Z9",
+   "version": "1.0",
+   "client": "required",
+   "server": "unsupported",
+   "license": "MIT",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "rightclickharvest-forge-4.7.2-1.20.1.jar",
+  "size": 288846,
+  "sha1": "df3a22916b37a8c641f39cc1d778d67f18ea8359",
+  "sha512": "c0361edd848d633a7b6bc3d26c4f6b2b4c69dea400e12c69fda28577c24c22780ffd2bc70ff60e88e822298cf0f5c4337a6cb081592984a21ef66aa133145ff4",
+  "jar": {
+   "ids": [
+    "rightclickharvest"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.4.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,)",
+     "BOTH"
+    ],
+    [
+     "architectury",
+     true,
+     "[9.2.14,)",
+     "BOTH"
+    ],
+    [
+     "jamlib",
+     true,
+     "[1.3.2+1.20.1,)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "Right Click Harvest"
+  },
+  "modrinth": {
+   "project": "Cnejf5xM",
+   "slug": "rightclickharvest",
+   "title": "RightClickHarvest",
+   "version_id": "TEHCKvbp",
+   "version": "4.7.2+1.20.1",
+   "client": "unsupported",
+   "server": "required",
+   "license": "MIT",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "Scribble-1.5.1+mc1.20.1-forge.jar",
+  "size": 270676,
+  "sha1": "27c1cf656d8817e489a778a562b7f06711e13a09",
+  "sha512": "8253a8185f1321474c51def8a8b43cd6a2c2adfa183a4f4ea83bb9ce0e9d10fac80686be945996644627f6bfa1a770090aee74bc8474920b038129f0e385f6a0",
+  "jar": {
+   "ids": [
+    "scribble"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "minecraft",
+     true,
+     "[1.20, 1.20.1]",
+     null
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "Scribble"
+  },
+  "modrinth": {
+   "project": "yXAvIk0x",
+   "slug": "scribble",
+   "title": "Scribble",
+   "version_id": "aiNs4ig8",
+   "version": "1.5.1+mc1.20.1-forge",
+   "client": "required",
+   "server": "unsupported",
+   "license": "MIT",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "seamless-loading-screen-2.0.3+1.20.1-forge.jar",
+  "size": 1015562,
+  "sha1": "fb03054d727573029b2dbf5e78bd187491b8931d",
+  "sha512": "58a7a8ce6bc2f9a5a1403200e46681705e256c4384ffd9043dfc9c5223c0e90b22c280163e913a69a7bf41c63830a4b9c11109b14c62d3e9fe87d32949676903",
+  "jar": {
+   "ids": [
+    "seamless_loading_screen"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "Seamless Loading Screen"
+  },
+  "modrinth": {
+   "project": "TyTPFOiF",
+   "slug": "seamless-loading-screen",
+   "title": "Seamless Loading Screen ",
+   "version_id": "iguviUFl",
+   "version": "2.0.3+1.20.1",
+   "client": "required",
+   "server": "unsupported",
+   "license": "MIT",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "securetrade-forge-1.4.0-1.20.1.jar",
+  "size": 409373,
+  "sha1": "5d58a7f4ff856c28a237fe31b9d938ce27e406f6",
+  "sha512": "3cc18e1acb3cf45d37e421ca08c07feff67311171a2ae9b4a2a2c12d13b01c99bec36f99d283900e61d2652aa06b1e96092646b2ba097c24d8336841e5c20d8d",
+  "jar": {
+   "ids": [
+    "securetrade"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1]",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "Secure Trade"
+  },
+  "modrinth": {
+   "project": "ptgA3PQG",
+   "slug": "secure-trade",
+   "title": "Secure Trade",
+   "version_id": "K5Cm6TjJ",
+   "version": "1.4.0-1.20.1",
+   "client": "required",
+   "server": "required",
+   "license": "MIT",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "sit-1.20.1-1.3.5.jar",
+  "size": 14510,
+  "sha1": "228fa17d1bbacbc3e49c20e6d9b91050011f6ee2",
+  "sha512": "2b8ea51fa62a2f2c529f18fc0d3d3640bbdfdf6362498e4ab001f95193667a3e8380692e3347d936ecacbc9b6697df8b93ab690d6d2693774a3d42cf50281a75",
+  "jar": {
+   "ids": [
+    "sit"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT https://github.com/bl4ckscor3/Sit/blob/1.20/LICENSE",
+   "displayTest": null,
+   "name": "Sit"
+  },
+  "modrinth": {
+   "project": "VKXzIykF",
+   "slug": "bl4cks-sit",
+   "title": "Sit",
+   "version_id": "VWROLSl8",
+   "version": "v1.3.5",
+   "client": "required",
+   "server": "required",
+   "license": "MIT",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+  "size": 206984,
+  "sha1": "aef2c02392624f0a12475ada809366b12ac9ec52",
+  "sha512": "f6759a7049947b4e114f754a49dcdab7d7b5f194b5bd531182ac30a2cdddb58576cd56ad65b5688f03aa42d7f24d342ee3a9b7f5474b9e0463f986d5fd62d555",
+  "jar": {
+   "ids": [
+    "sound_physics_remastered"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.0.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1]",
+     "BOTH"
+    ],
+    [
+     "cloth_config",
+     false,
+     "[11.0.99,)",
+     "BOTH"
+    ],
+    [
+     "voicechat",
+     false,
+     "[1.20.1-2.3.0,)",
+     "BOTH"
+    ]
+   ],
+   "license": "GPL",
+   "displayTest": "IGNORE_ALL_VERSION",
+   "name": "Sound Physics Remastered"
+  }
+ },
+ {
+  "file": "stevesrealisticsleep-forge-1.11.2+mc1.20-1.20.1.jar",
+  "size": 357891,
+  "sha1": "1af87505101ea2b7403df1d33123b7159e298303",
+  "sha512": "788db2191a0cf15bfb21bf8128cad8b4cb0c8cf4a8684839afeabb83bf5e69e838ee86bab5390e4aa59de8126885e2a51f808a1792a544aa4414efe84d5f1faf",
+  "jar": {
+   "ids": [
+    "stevesrealisticsleep"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "minecraft",
+     true,
+     ">=1.20 <=1.20.1",
+     "BOTH"
+    ],
+    [
+     "forge",
+     true,
+     ">=47.1.100",
+     "BOTH"
+    ],
+    [
+     "architectury",
+     true,
+     ">=9.2.14",
+     "BOTH"
+    ],
+    [
+     "cloth_config",
+     true,
+     ">=11.1.118",
+     "BOTH"
+    ],
+    [
+     "sodium",
+     false,
+     "*",
+     "CLIENT"
+    ],
+    [
+     "better-clouds",
+     false,
+     "*",
+     "CLIENT"
+    ]
+   ],
+   "license": "LGPL-3.0",
+   "displayTest": null,
+   "name": "Steve's Realistic Sleep"
+  },
+  "modrinth": {
+   "project": "ZPywkPEo",
+   "slug": "stevesrealisticsleep",
+   "title": "Steve's Realistic Sleep",
+   "version_id": "KZPBwKJd",
+   "version": "1.11.2+mc1.20-1.20.1",
+   "client": "optional",
+   "server": "required",
+   "license": "LGPL-2.1-only",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+  "size": 206584,
+  "sha1": "f80f9eed728966adcfbcc848633e789645057281",
+  "sha512": "476595aacc7c66a0cf7bcd56143975122ea54ae4c5b61a232d3b0b9b1e3c013575efcc05de31a5d2c4e129542bfd8ae255a25d1486a4e08961cc4a303940fd19",
+  "jar": {
+   "ids": [
+    "supermartijn642configlib"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "All rights reserved",
+   "displayTest": null,
+   "name": "SuperMartijn642's Config Library"
+  },
+  "modrinth": {
+   "project": "LN9BxssP",
+   "slug": "supermartijn642s-config-lib",
+   "title": "SuperMartijn642's Config Lib",
+   "version_id": "ZKor79dR",
+   "version": "1.1.8-forge-mc1.20",
+   "client": "optional",
+   "server": "optional",
+   "license": "LicenseRef-All-Rights-Reserved",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "toms_storage-1.20-1.7.1.jar",
+  "size": 520148,
+  "sha1": "8b70aed9e35ad78fdc2f9fcb94a29dc64ba8d757",
+  "sha512": "ac5a057a9fdafa851fca05be77ba68548082119e0b7ac19f2197e418da703bf60f341e65ec76ddc73003682b89159850f6b9dff65147df3c0c9b8e6f58460ce0",
+  "jar": {
+   "ids": [
+    "toms_storage"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46.0.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT License https://github.com/tom5454/Toms-Storage/blob/master/LICENSE",
+   "displayTest": null,
+   "name": "Tom's Simple Storage Mod"
+  },
+  "modrinth": {
+   "project": "XZNI4Cpy",
+   "slug": "toms-storage",
+   "title": "Tom's Simple Storage Mod",
+   "version_id": "XELeoPjZ",
+   "version": "1.20-1.7.1",
+   "client": "required",
+   "server": "required",
+   "license": "MIT",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "Towns-and-Towers-1.12-Fabric+Forge.jar",
+  "size": 2864275,
+  "sha1": "5a28ec56457cf1bf154e993cf73dba0428a7921b",
+  "sha512": "ed734046c356bb996b628c2e0c47e64ba598c87016591fd77533069de68f27b8bfdcd2173d7d3db97f1981ebb806133c3d1751c330d539ade3d6c37ed2d5598f",
+  "jar": {
+   "ids": [
+    "t_and_t"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[43,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.19.3,)",
+     "BOTH"
+    ],
+    [
+     "cristellib",
+     true,
+     "[1.0.0,)",
+     "BOTH"
+    ]
+   ],
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "displayTest": null,
+   "name": "Towns and Towers"
+  },
+  "modrinth": {
+   "project": "DjLobEOy",
+   "slug": "towns-and-towers",
+   "title": "Towns and Towers",
+   "version_id": "7ZwnSrVW",
+   "version": "1.12",
+   "client": "optional",
+   "server": "required",
+   "license": "CC-BY-NC-SA-4.0",
+   "loaders": [
+    "fabric",
+    "forge"
+   ],
+   "mc": [
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.2",
+    "1.20.4"
+   ]
+  }
+ },
+ {
+  "file": "trade_hub-forge-1.20.1-1.1.2.jar",
+  "size": 96852,
+  "sha1": "71ff12a933b3a96d4ca0ab9dda0e7cef2eef1772",
+  "sha512": "6d9a5cef833b774745d04b500fad5f822b59f60c29ba516673586e4b5fefdfa3b214b489a026a66edec389c4b28673383387f34bbbeeb7f0d7411f0ec856e3ba",
+  "jar": {
+   "ids": [
+    "trade_hub"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,1.20.2)",
+     "BOTH"
+    ]
+   ],
+   "license": "All Rights Reserved",
+   "displayTest": null,
+   "name": "Trade Hub"
+  }
+ },
+ {
+  "file": "trashslot-forge-1.20.1-15.1.5.jar",
+  "size": 117983,
+  "sha1": "80cb7633f57f485ccf10b4e9248ee6ce02d0e69e",
+  "sha512": "f5662fbac9e2fb7a6c3d5d06ba869b7469bb765cbfba059d6aa059046eb8e081dda86c3ecfeab186a8aa4e49939a316d0063be70cfbeb63e3efac06c77a744b5",
+  "jar": {
+   "ids": [
+    "trashslot"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46.0.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,1.21)",
+     "BOTH"
+    ],
+    [
+     "balm",
+     true,
+     "[7.3.0,)",
+     "BOTH"
+    ]
+   ],
+   "license": "All rights reserved",
+   "displayTest": null,
+   "name": "TrashSlot"
+  }
+ },
+ {
+  "file": "travelersbackpack-forge-1.20.1-9.1.61.jar",
+  "size": 1490708,
+  "sha1": "53c3e4dc398af6c59892d374db29b87f7e01e41b",
+  "sha512": "cf665f6128eb0157de470eb987e854ecacd05c9f5f52ae6d83f3206e6bf2c8032c99deb9d5e7ea44e8fb25d87890b3abb41fd84074adb7f17602923373101d13",
+  "jar": {
+   "ids": [
+    "travelersbackpack"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.21)",
+     "BOTH"
+    ]
+   ],
+   "license": "GNU LESSER GENERAL PUBLIC LICENSE",
+   "displayTest": null,
+   "name": "Traveler's Backpack"
+  },
+  "modrinth": {
+   "project": "rlloIFEV",
+   "slug": "travelersbackpack",
+   "title": "Traveler's Backpack",
+   "version_id": "GqbjKYf6",
+   "version": "1.20.1-9.1.61",
+   "client": "required",
+   "server": "required",
+   "license": "LGPL-3.0-only",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "twilightforest-1.20.1-4.3.2508-universal.jar",
+  "size": 23332091,
+  "sha1": "fa3b506a45d3e9c465551cd533fd50c899496e9f",
+  "sha512": "340b42ca27cac8c011a97eff5999b675e5f7e13f9d5b035ca94767ce3868d2168dd3ad81448a2d5e7bdf06cf08ed6b4bcf90edf8df68e452d222448868aa6a7c",
+  "jar": {
+   "ids": [
+    "twilightforest"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.1.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,)",
+     "BOTH"
+    ]
+   ],
+   "license": "GNU LESSER GENERAL PUBLIC LICENSE Version 2.1",
+   "displayTest": null,
+   "name": "The Twilight Forest"
+  }
+ },
+ {
+  "file": "twilightteleport-2.0.0+forge1.20.1.jar",
+  "size": 1391047,
+  "sha1": "cd43ff05e5f586c113a555ba6d61fcd14b529df1",
+  "sha512": "8f6902fad5ddc9232f497eccc1da3022b5754e7ea98d775e10c6cbcc17f8e986d5d7af3ca325e460ee7fd8b6f1b4790d1d97e8a1560ffc1b8b6b22762e194b81",
+  "jar": {
+   "ids": [
+    "twilightteleport"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.4.0,48)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,1.20.2)",
+     "BOTH"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": null,
+   "name": "TwilightTeleport"
+  }
+ },
+ {
+  "file": "via_romana-2.2.3+1.20.1-forge.jar",
+  "size": 1258277,
+  "sha1": "7a86fc66d23668a896e12468cae4a19c96e66291",
+  "sha512": "fe495c54efd40c09ebda10a889f7c677cc367f4330576e658e1a0993f68e94f3a2ffd9771e06a8d55373b08728dc87a3bb98a57318dea5513c8ef7f32a904ab9",
+  "jar": {
+   "ids": [
+    "via_romana"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.4.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1]",
+     "BOTH"
+    ],
+    [
+     "moonlight",
+     true,
+     "*",
+     "BOTH"
+    ],
+    [
+     "midnightlib",
+     true,
+     "[1.9.0,)",
+     "BOTH"
+    ],
+    [
+     "dataanchor",
+     true,
+     "[1.0.0.22,)",
+     "BOTH"
+    ]
+   ],
+   "license": "RSL-1.0",
+   "displayTest": null,
+   "name": "Via Romana"
+  },
+  "modrinth": {
+   "project": "FVToiKwr",
+   "slug": "via-romana",
+   "title": "Via Romana: Infrastructure-Driven Fast Travel",
+   "version_id": "vIdX4XS9",
+   "version": "2.2.3+1.20.1-forge",
+   "client": "required",
+   "server": "required",
+   "license": "LicenseRef-Responsive-Source-License",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "voicechat-forge-1.20.1-2.6.22.jar",
+  "size": 4923439,
+  "sha1": "cc94c3eecc325ea3066ee3cd8bf57142d1b11762",
+  "sha512": "e3c262c90114c4a7a6d76f384a3a935cfea8ecb3a71d5ef563de8739ba866769fcfe52bb9078a6149d7a55b0041c7426f8332bda8acc73ae99f7795bffeef191",
+  "jar": {
+   "ids": [
+    "voicechat",
+    "voicechat_api"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47.0.1,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.20.1]",
+     "BOTH"
+    ],
+    [
+     "cloth_config",
+     false,
+     "[11.0.99,)",
+     "BOTH"
+    ]
+   ],
+   "license": "All rights reserved",
+   "displayTest": "NONE",
+   "name": "Simple Voice Chat API"
+  }
+ },
+ {
+  "file": "watut-forge-1.20.1-1.2.3.jar",
+  "size": 435496,
+  "sha1": "d376debf1f96f37dbedf56919baeb7da2dcef9ab",
+  "sha512": "80be5011a6f3a933bf87cc1815febde79e915a9fb3d2ff304bfda199ad8a09e5acb32b91dc6a56db4765209c83ca977870b11bc7dbfeb7c4efa0fda6cc370386",
+  "jar": {
+   "ids": [
+    "watut"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,1.21)",
+     "BOTH"
+    ],
+    [
+     "coroutil",
+     true,
+     "[1.20.1-1.3.6,)",
+     "BOTH"
+    ]
+   ],
+   "license": "All Rights Reserved",
+   "displayTest": null,
+   "name": "What Are They Up To"
+  },
+  "modrinth": {
+   "project": "AtB5mHky",
+   "slug": "what-are-they-up-to",
+   "title": "What Are They Up To (Watut)",
+   "version_id": "GpiXMxvP",
+   "version": "1.20.1-1.2.3",
+   "client": "required",
+   "server": "required",
+   "license": "LicenseRef-All-Rights-Reserved",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "waystones-forge-1.20.1-14.1.21.jar",
+  "size": 536782,
+  "sha1": "61952fb248a9689fe46d5ffb223fcc41e31fef1a",
+  "sha512": "3798eef2f81c2f6066d9dc2dc22bbe9d1c4b62d5aa494c592ffe67ee7f4fb8021361505b3c0b1358d4f9af27e50b1f12d29afb3b4b0b362b5ab227e8be171047",
+  "jar": {
+   "ids": [
+    "waystones"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46.0.0,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,1.21)",
+     "BOTH"
+    ],
+    [
+     "balm",
+     true,
+     "[7.3.28,)",
+     "BOTH"
+    ]
+   ],
+   "license": "All rights reserved",
+   "displayTest": null,
+   "name": "Waystones"
+  },
+  "modrinth": {
+   "project": "LOpKHB2A",
+   "slug": "waystones",
+   "title": "Waystones",
+   "version_id": "Y0IgdaoP",
+   "version": "14.1.21+forge-1.20.1",
+   "client": "required",
+   "server": "required",
+   "license": "LicenseRef-All-Rights-Reserved",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "whats-that-slot-forge-1.3.4+1.20.1.jar",
+  "size": 74586,
+  "sha1": "aeecf54aa93f17a73709c7ea2ca6f4c4ea1caadc",
+  "sha512": "cf7fe2aa953803c82f3fc1f464309f27774cacba80393b8444074f691c330ad3fe41dcf6edf7f612271a1bc92c376d2e6eed819a78f9f6f6b9099c0d11cf948f",
+  "jar": {
+   "ids": [
+    "whats_that_slot"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20.1,)",
+     "BOTH"
+    ]
+   ],
+   "license": "LGPLv3",
+   "displayTest": null,
+   "name": "What's That Slot"
+  },
+  "modrinth": {
+   "project": "7b5VoITI",
+   "slug": "whats-that-slot",
+   "title": "What's That Slot?",
+   "version_id": "V99UBEzI",
+   "version": "1.3.4",
+   "client": "required",
+   "server": "unsupported",
+   "license": "LGPL-3.0-only",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "xaerominimap-forge-1.20.1-26.6.0.jar",
+  "size": 2196194,
+  "sha1": "ee73886f2f5f27bf28cffa7cc8f2b9b4540df2aa",
+  "sha512": "9c566a2b9537c37b438a38a060cc251187e6643e96522466c50c90c7fa747a4e4edc3a5fff0f31fb042e1eeefd047df2a57d1bbe6a3d741837cef8cdb6426a25",
+  "jar": {
+   "ids": [
+    "xaerominimap"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46, 48)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20, 1.20.1]",
+     "BOTH"
+    ],
+    [
+     "openpartiesandclaims",
+     false,
+     "[0.32.4,)",
+     "BOTH"
+    ],
+    [
+     "xaeroworldmap",
+     false,
+     "[1.44.0,)",
+     "BOTH"
+    ]
+   ],
+   "license": "All Rights Reserved",
+   "displayTest": null,
+   "name": "Xaero's Minimap"
+  },
+  "modrinth": {
+   "project": "1bokaNcj",
+   "slug": "xaeros-minimap",
+   "title": "Xaero's Minimap",
+   "version_id": "dB6E0CY9",
+   "version": "forge-1.20.1-26.6.0",
+   "client": "required",
+   "server": "optional",
+   "license": "LicenseRef-All-Rights-Reserved",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "XaeroPlus-2.37.4-forge-1.20.1-WM1.47.0-MM26.6.0.jar",
+  "size": 8963258,
+  "sha1": "8f3ea2b4b920818c33f793ccaf784330bd2936e9",
+  "sha512": "e20519cc27964e6e75c457b86b6ffa085f7391afb844915dcd980e544d92123e5a9a8bbda2c6e3512aa7befb38c7cf9b346cc8cf8c3681d871e11eb4faee22de",
+  "jar": {
+   "ids": [
+    "xaeroplus"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[47,)",
+     "CLIENT"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20,)",
+     "CLIENT"
+    ],
+    [
+     "xaerominimap",
+     false,
+     "[26.6.0]",
+     "CLIENT"
+    ],
+    [
+     "xaerobetterpvp",
+     false,
+     "[26.6.0]",
+     "CLIENT"
+    ],
+    [
+     "xaeroworldmap",
+     true,
+     "[1.47.0]",
+     "CLIENT"
+    ],
+    [
+     "worldtools",
+     false,
+     "[1.2.0,)",
+     "CLIENT"
+    ]
+   ],
+   "license": "MIT",
+   "displayTest": "IGNORE_ALL_VERSION",
+   "name": "XaeroPlus"
+  },
+  "modrinth": {
+   "project": "EnPUzSTg",
+   "slug": "xaeroplus",
+   "title": "XaeroPlus",
+   "version_id": "y2WK1mze",
+   "version": "2.37.4+forge-1.20.1",
+   "client": "required",
+   "server": "unsupported",
+   "license": "MIT",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "mc": [
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "xaeroworldmap-forge-1.20.1-1.47.0.jar",
+  "size": 1429424,
+  "sha1": "6715c1d3758a3805589d82c41dc581537fe185cd",
+  "sha512": "a8c775ad1645cd3dc922072955fff65f7874bd6a1c99e6a61d370e7a9a5880e450ba61dafa6c719ad8f719fcff3b17ec6124b7f47288009547b4b136d81e5657",
+  "jar": {
+   "ids": [
+    "xaeroworldmap"
+   ],
+   "side_only": null,
+   "deps": [
+    [
+     "forge",
+     true,
+     "[46, 48)",
+     "BOTH"
+    ],
+    [
+     "minecraft",
+     true,
+     "[1.20, 1.20.1]",
+     "BOTH"
+    ],
+    [
+     "openpartiesandclaims",
+     false,
+     "[0.32.4,)",
+     "BOTH"
+    ],
+    [
+     "xaerominimap",
+     false,
+     "[26.4.0,)",
+     "BOTH"
+    ],
+    [
+     "xaerobetterpvp",
+     false,
+     "[26.4.0,)",
+     "BOTH"
+    ],
+    [
+     "xaerolib",
+     true,
+     "[1.0,)",
+     "BOTH"
+    ]
+   ],
+   "license": "All Rights Reserved",
+   "displayTest": null,
+   "name": "Xaero's World Map"
+  },
+  "modrinth": {
+   "project": "NcUtCpym",
+   "slug": "xaeros-world-map",
+   "title": "Xaero's World Map",
+   "version_id": "KtEupJvB",
+   "version": "forge-1.20.1-1.47.0",
+   "client": "required",
+   "server": "optional",
+   "license": "LicenseRef-All-Rights-Reserved",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ },
+ {
+  "file": "yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+  "size": 1105891,
+  "sha1": "644731e321c53a35a0b3177a3cc6347fe38002f4",
+  "sha512": "7fdd923ae94c1ada9bf0524f21cdfbb4f870ea93b26d02f369829585892fc5a2f61e60f43a6686ee611ff11bde8f123f178279e2de453c8fb320264153a0e8d9",
+  "jar": {
+   "ids": [
+    "yet_another_config_lib_v3"
+   ],
+   "side_only": null,
+   "deps": [],
+   "license": "LGPL-3.0-or-later",
+   "displayTest": null,
+   "name": "YetAnotherConfigLib"
+  },
+  "modrinth": {
+   "project": "1eAoo2KR",
+   "slug": "yacl",
+   "title": "YetAnotherConfigLib (YACL)",
+   "version_id": "sCWgXDYQ",
+   "version": "3.6.6+1.20.1-forge",
+   "client": "optional",
+   "server": "optional",
+   "license": "LGPL-3.0-or-later",
+   "loaders": [
+    "forge"
+   ],
+   "mc": [
+    "1.20",
+    "1.20.1"
+   ]
+  }
+ }
+]
