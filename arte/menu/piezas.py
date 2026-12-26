@@ -135,7 +135,12 @@ gr.alpha_composite(Image.fromarray(np.dstack([np.full_like(trozo, 1) * np.array(
 posiciones["gracias"] = (x0, y0, x1, y1)
 v = Image.new("RGBA", (220, 48)); cristal(v); escribir(v, 19, 33, f"Quesitos v{version}", 24); v.save(sal / "version.png")
 posiciones["version"] = (74, 1014, 294, 1062)
-# piedra sobre el poste de la valla, donde se pone el personaje del jugador
-losa = Image.fromarray(grande(B)[906:962, 150:374, ::-1]).convert("RGBA").resize((168, 42), Image.LANCZOS); m = Image.new("L", (672, 168)); ImageDraw.Draw(m).rounded_rectangle((4, 4, 667, 163), 20, fill=255)
-losa.putalpha(m.resize(losa.size, Image.LANCZOS)); losa.save(sal / "losa.png"); posiciones["losa"] = (1090, 932, 1258, 974)
+# pilar de piedra que sale del agua, donde se pone el personaje del jugador: ladrillos del muro del dragón con el pie metido en el lago
+AN, AL, AGUA = 212, 104, 78      # AGUA = altura a la que empieza a hundirse
+muro = np.asarray(Image.fromarray(grande(B)[904:1058, 62:376, ::-1]).resize((AN, AL), Image.LANCZOS)).astype(np.float32); Y, X = np.mgrid[0:AL, 0:AN].astype(np.float32)
+muro = muro * (1 - .35 * np.clip(Y / AL, 0, 1))[..., None]
+moja = np.clip((Y - AGUA + 3 * np.sin(X / 9)) / (AL - AGUA), 0, 1); al = np.where(moja > 0, .55 * (1 - moja), 1.0)
+onda = np.exp(-((Y - AGUA + 3 * np.sin(X / 9)) / 1.6) ** 2) * .75; muro = muro * (1 - onda[..., None]) + np.array([196, 190, 236]) * onda[..., None]
+m = Image.new("L", (AN * 4, AL * 4)); ImageDraw.Draw(m).rounded_rectangle((8, 4, AN * 4 - 9, AL * 4 + 40), 22, fill=255); m = np.asarray(m.resize((AN, AL), Image.LANCZOS)) / 255
+Image.fromarray(np.dstack([muro, al * m * 255]).clip(0, 255).astype(np.uint8), "RGBA").save(sal / "losa.png"); posiciones["losa"] = (1330, 914, 1330 + AN, 914 + AL)
 (raiz / "arte/menu/posiciones.json").write_text(json.dumps(posiciones, indent=1), encoding="utf-8")

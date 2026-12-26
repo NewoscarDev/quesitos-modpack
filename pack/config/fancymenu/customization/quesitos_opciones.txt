@@ -39,3 +39,22 @@ element {
   should_be_affected_by_decoration_overlays = false
   source = [source:local]/config/fancymenu/assets/quesitos/ui/adorno-der.png
 }
+
+element {
+  element_type = custom_button
+  instance_identifier = mis-mods
+  anchor_point = top-right
+  sticky_anchor = false
+  x = -108
+  y = 8
+  width = 100
+  height = 20
+  stay_on_screen = false
+  should_be_affected_by_decoration_overlays = false
+  label = Mis mods extra
+  navigatable = true
+  description = Abre la carpeta de mods. Deja ahí los tuyos (.jar de Forge 1.20.1)%n%y vuelve a abrir el juego. No borres los que ya hay.
+  button_element_executable_block_identifier = mis-mods-bloque
+  [executable_block:mis-mods-bloque][type:generic] = [executables:mis-mods-accion;]
+  [executable_action_instance:mis-mods-accion][action_type:open_file_folder_in_game_dir] = /mods
+}

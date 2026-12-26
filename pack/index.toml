@@ -38,7 +38,7 @@ hash = "ceaa326080cff80f7edab9d33546781d569bb9c6f910122afb577a4620610a2a"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/losa.png"
-hash = "c02a35f8b54e492036c092f7a2103819f6a85c4e9003698e2ea41baf79dffb0c"
+hash = "3f59fdcb7307bb588afa71ceb432ecbe9ab8c6779d31b2680d969526bd38d1a7"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/m/0.png"
@@ -358,7 +358,7 @@ hash = "3fa5c920e092895e28d50d219868eedafc46c196ba5fd5332bb43f030a827914"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/version.png"
-hash = "667ed860005650df544adad2497dd07c1889d62288aedf44aff07a4ea65fcb1f"
+hash = "16af318b4b605138cb05da6c07c2b58ce83a1dae6d27205a5130f7a1cbae601b"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/vida/barco.apng"
@@ -390,11 +390,11 @@ hash = "664f3d56c67f56de3bcdebc5e145a33aad001cf7af5ee3c5eb937b26d499e77a"
 
 [[files]]
 file = "config/fancymenu/customization/quesitos_menu.txt"
-hash = "302f93b956ed28cc8e2ae460ad35998e2c408bdf093682abce69d7273a79f39e"
+hash = "737d0b03c7fb885c395e932f7b5bdfecb3ba16af23dac12f314b16c989709ff4"
 
 [[files]]
 file = "config/fancymenu/customization/quesitos_opciones.txt"
-hash = "98f588a8f69793814141ef99a55f26767d0ba4cf8d91547f8f66d1454e0dbb8c"
+hash = "b4ef9d9a56761eeda9c51a54905ba082918f7b9259f808f5e562d3524eab6c78"
 
 [[files]]
 file = "config/fancymenu/options.txt"

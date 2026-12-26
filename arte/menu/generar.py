@@ -16,7 +16,7 @@ dato = lambda n: '{"placeholder":"%s"}' % n
 def bloque(tipo, **p):
     partes.append(tipo + " {\n" + "".join(f"  {k} = {v}\n" for k, v in p.items()) + "}\n")
 
-ORIGEN = {"top-centered": (960, 0), "mid-centered": (960, 540), "mid-left": (0, 540), "bottom-left": (0, 1080), "bottom-right": (1920, 1080)}
+ORIGEN = {"top-right": (1920, 0), "top-centered": (960, 0), "mid-centered": (960, 540), "mid-left": (0, 540), "bottom-left": (0, 1080), "bottom-right": (1920, 1080)}
 def elemento(tipo, ident, x0, y0, w, h, condicion=None, ancla="mid-left", **extra):
     """x0, y0: esquina superior izquierda. FancyMenu guarda su distancia al ancla
     (sin sticky_anchor no descuenta el tamaño de la pieza)."""
@@ -74,7 +74,7 @@ def en_paisaje(tipo, ident, x0, y0, x1, y1, **k):
 VIDA = json.loads((raiz / "arte/menu/vida.json").read_text(encoding="utf-8"))
 for n, sitio_vida in VIDA.items(): en_paisaje("image", n, *sitio_vida, source=f"{IMG}vida/{n}.apng")
 en_paisaje("image", "losa", *POS["losa"], source=IMG + "losa.png")
-en_paisaje("player_entity_v2", "vikingo", 1074, 556, 1274, 946, copy_client_player="true", showname="true", head_follows_mouse="true", body_follows_mouse="true", player_pose="standing")
+en_paisaje("player_entity_v2", "vikingo", 1336, 534, 1536, 924, copy_client_player="true", showname="true", head_follows_mouse="true", body_follows_mouse="true", player_pose="standing")
 bloque("decoration_overlay", overlay_type="fireflies", instance_identifier="luciernagas", show_decoration_overlay="true", decoration_overlay_layers="only_background",
        firefly_landing="false", firefly_follow_mouse="true")
 
@@ -117,6 +117,11 @@ guardar("quesitos_carga")
 pantalla(AJUSTES)
 elemento("image", "adorno-izq", 960 - 2 * 96, 2 * 15, 2 * 60, 2 * 9, ancla="top-centered", source=IMG + "ui/adorno-izq.png")
 elemento("image", "adorno-der", 960 + 2 * 36, 2 * 15, 2 * 60, 2 * 9, ancla="top-centered", source=IMG + "ui/adorno-der.png")
+# Botón para que cada jugador añada sus propios mods: abre su carpeta. Usa la madera general de los demás botones
+elemento("custom_button", "mis-mods", 1920 - 2 * 108, 2 * 8, 2 * 100, 2 * 20, ancla="top-right", label="Mis mods extra", navigatable="true",
+         description="Abre la carpeta de mods. Deja ahí los tuyos (.jar de Forge 1.20.1)%n%y vuelve a abrir el juego. No borres los que ya hay.",
+         button_element_executable_block_identifier="mis-mods-bloque", **{"[executable_block:mis-mods-bloque][type:generic]": "[executables:mis-mods-accion;]",
+         "[executable_action_instance:mis-mods-accion][action_type:open_file_folder_in_game_dir]": "/mods"})
 guardar("quesitos_opciones")
 
 # --- Error de conexión: una sombra para que el mensaje se lea ---

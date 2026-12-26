@@ -95,16 +95,16 @@ element {
   instance_identifier = losa
   anchor_point = mid-left
   sticky_anchor = false
-  x = 545
-  y = 196
-  width = 84
-  height = 21
+  x = 665
+  y = 187
+  width = 106
+  height = 52
   stay_on_screen = false
   should_be_affected_by_decoration_overlays = false
-  advanced_posx = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"}/2+(65.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
-  advanced_posy = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"}/2+(196.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
-  advanced_width = {"placeholder":"calc","values":{"expression":"84.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
-  advanced_height = {"placeholder":"calc","values":{"expression":"21.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_posx = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"}/2+(185.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"}/2+(187.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_width = {"placeholder":"calc","values":{"expression":"106.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"52.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
   source = [source:local]/config/fancymenu/assets/quesitos/losa.png
 }
 
@@ -113,14 +113,14 @@ element {
   instance_identifier = vikingo
   anchor_point = mid-left
   sticky_anchor = false
-  x = 537
-  y = 8
+  x = 668
+  y = -3
   width = 100
   height = 195
   stay_on_screen = false
   should_be_affected_by_decoration_overlays = false
-  advanced_posx = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"}/2+(57.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
-  advanced_posy = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"}/2+(8.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_posx = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"}/2+(188.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"}/2+(-3.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
   advanced_width = {"placeholder":"calc","values":{"expression":"100.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
   advanced_height = {"placeholder":"calc","values":{"expression":"195.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
   copy_client_player = true

@@ -10,7 +10,17 @@ Necesitas Windows 10 u 11, una cuenta de Microsoft con **Minecraft Java comprado
 
 **Las próximas veces:** doble clic en el icono **Quesitos** del escritorio. Los mods se actualizan solos.
 
+## Añadir tus propios mods
+
+1. En el juego, entra en **Opciones** y pulsa **Mis mods extra**. Se abre tu carpeta de mods.
+2. Copia ahí tus archivos `.jar`. Tienen que ser para **Forge 1.20.1**. No borres los que ya hay.
+3. Cierra el juego y ábrelo otra vez.
+
+Las actualizaciones no borran los que añadas. Usa mods que solo cambien cosas en tu pantalla (minimapas, rendimiento, sonidos): los que añaden bloques, objetos o criaturas no funcionan si el servidor no los tiene. No añadas OptiFine: choca con Embeddium y Oculus. Los shaders van en la carpeta `shaderpacks`, que está al lado.
+
 ## Si algo falla
+
+- **El juego no abre desde que añadiste un mod:** quita ese mod de `%LOCALAPPDATA%\Quesitos\prism\instances\Quesitos\.minecraft\mods`.
 
 - **No se puede conectar o «Unknown host»:** el servidor está apagado. Pregunta en Discord.
 - **Se abrió con la cuenta equivocada:** abre `%LOCALAPPDATA%\Quesitos\prism\prismlauncher.exe` y cámbiala arriba a la derecha.
