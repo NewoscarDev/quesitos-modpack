@@ -35,22 +35,14 @@ customization {
   keepaspectratio = true
 }
 
-decoration_overlay {
-  overlay_type = embers
-  instance_identifier = ascuas
-  show_decoration_overlay = true
-  ash_on_floor = false
-  ash_on_elements = false
-}
-
 element {
   element_type = image
   instance_identifier = logo
   anchor_point = mid-left
-  x = 53
-  y = -79
-  width = 390
-  height = 104
+  x = 58
+  y = -169
+  width = 444
+  height = 182
   stay_on_screen = false
   should_be_affected_by_decoration_overlays = false
   source = [source:local]/config/fancymenu/assets/quesitos/logo.png
@@ -58,88 +50,89 @@ element {
 
 element {
   element_type = image
-  instance_identifier = encendido
+  instance_identifier = cadenas
   anchor_point = mid-left
-  x = 59
-  y = -6
-  width = 20
-  height = 20
+  x = 142
+  y = 45
+  width = 296
+  height = 14
   stay_on_screen = false
   should_be_affected_by_decoration_overlays = false
-  element_loading_requirement_container_identifier = encendido-cond
-  [loading_requirement_container_meta:encendido-cond] = [groups:][instances:encendido-req;]
-  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:encendido-req] = quesitos.seedloaf.gg
-  source = [source:local]/config/fancymenu/assets/quesitos/encendido.png
+  source = [source:local]/config/fancymenu/assets/quesitos/cadenas.png
 }
 
 element {
   element_type = image
-  instance_identifier = apagado
+  instance_identifier = estado
   anchor_point = mid-left
-  x = 59
-  y = -6
-  width = 20
-  height = 20
+  x = 148
+  y = -69
+  width = 274
+  height = 38
   stay_on_screen = false
   should_be_affected_by_decoration_overlays = false
-  element_loading_requirement_container_identifier = apagado-cond
-  [loading_requirement_container_meta:apagado-cond] = [groups:][instances:apagado-req;]
-  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if_not][req_id:apagado-req] = quesitos.seedloaf.gg
-  source = [source:local]/config/fancymenu/assets/quesitos/apagado.png
+  element_loading_requirement_container_identifier = estado-cond
+  [loading_requirement_container_meta:estado-cond] = [groups:][instances:estado-req;]
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:estado-req] = quesitos.seedloaf.gg
+  source = [source:local]/config/fancymenu/assets/quesitos/estado.png
 }
 
 element {
-  element_type = text_v2
-  instance_identifier = texto-encendido
+  element_type = image
+  instance_identifier = conectados
   anchor_point = mid-left
-  x = 82
-  y = -6
-  width = 320
+  x = 311
+  y = -68
+  width = 14
   height = 20
   stay_on_screen = false
   should_be_affected_by_decoration_overlays = false
-  element_loading_requirement_container_identifier = texto-encendido-cond
-  [loading_requirement_container_meta:texto-encendido-cond] = [groups:][instances:texto-encendido-req;]
-  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:texto-encendido-req] = quesitos.seedloaf.gg
-  source_mode = direct
-  source = Servidor encendido: {"placeholder":"serverplayercount","values":{"ip":"quesitos.seedloaf.gg"}} vikingos
-  scale = 1.5
-  interactable = false
-  parse_markdown = false
-  auto_line_wrapping = false
-  user_scrolling = false
+  element_loading_requirement_container_identifier = conectados-cond
+  [loading_requirement_container_meta:conectados-cond] = [groups:][instances:conectados-req;]
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:conectados-req] = quesitos.seedloaf.gg
+  source = [source:local]/config/fancymenu/assets/quesitos/n/{"placeholder":"split_text","values":{"input":"{"placeholder":"serverplayercount","values":{"ip":"quesitos.seedloaf.gg"}}","regex":"/","max_parts":"2","split_index":"0"}}.png
 }
 
 element {
-  element_type = text_v2
-  instance_identifier = texto-apagado
+  element_type = image
+  instance_identifier = maximo
   anchor_point = mid-left
-  x = 82
-  y = -6
-  width = 320
+  x = 322
+  y = -68
+  width = 22
   height = 20
   stay_on_screen = false
   should_be_affected_by_decoration_overlays = false
-  element_loading_requirement_container_identifier = texto-apagado-cond
-  [loading_requirement_container_meta:texto-apagado-cond] = [groups:][instances:texto-apagado-req;]
-  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if_not][req_id:texto-apagado-req] = quesitos.seedloaf.gg
-  source_mode = direct
-  source = Servidor apagado o durmiendo
-  scale = 1.5
-  interactable = false
-  parse_markdown = false
-  auto_line_wrapping = false
-  user_scrolling = false
+  element_loading_requirement_container_identifier = maximo-cond
+  [loading_requirement_container_meta:maximo-cond] = [groups:][instances:maximo-req;]
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:maximo-req] = quesitos.seedloaf.gg
+  source = [source:local]/config/fancymenu/assets/quesitos/m/{"placeholder":"split_text","values":{"input":"{"placeholder":"serverplayercount","values":{"ip":"quesitos.seedloaf.gg"}}","regex":"/","max_parts":"2","split_index":"1"}}.png
+}
+
+element {
+  element_type = image
+  instance_identifier = estado-apagado
+  anchor_point = mid-left
+  x = 148
+  y = -69
+  width = 274
+  height = 38
+  stay_on_screen = false
+  should_be_affected_by_decoration_overlays = false
+  element_loading_requirement_container_identifier = estado-apagado-cond
+  [loading_requirement_container_meta:estado-apagado-cond] = [groups:][instances:estado-apagado-req;]
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if_not][req_id:estado-apagado-req] = quesitos.seedloaf.gg
+  source = [source:local]/config/fancymenu/assets/quesitos/estado-apagado.png
 }
 
 element {
   element_type = custom_button
   instance_identifier = entrar
   anchor_point = mid-left
-  x = 52
-  y = 48
-  width = 351
-  height = 82
+  x = 98
+  y = 0
+  width = 388
+  height = 96
   stay_on_screen = false
   should_be_affected_by_decoration_overlays = false
   label = 
@@ -155,10 +148,10 @@ element {
   element_type = custom_button
   instance_identifier = opciones
   anchor_point = mid-left
-  x = 60
-  y = 111
-  width = 163
-  height = 41
+  x = 116
+  y = 75
+  width = 184
+  height = 62
   stay_on_screen = false
   should_be_affected_by_decoration_overlays = false
   label = 
@@ -174,10 +167,10 @@ element {
   element_type = custom_button
   instance_identifier = salir
   anchor_point = mid-left
-  x = 232
-  y = 111
-  width = 163
-  height = 41
+  x = 302
+  y = 75
+  width = 162
+  height = 62
   stay_on_screen = false
   should_be_affected_by_decoration_overlays = false
   label = 
@@ -190,22 +183,29 @@ element {
 }
 
 element {
-  element_type = text_v2
+  element_type = image
   instance_identifier = version
   anchor_point = bottom-left
-  x = 63
-  y = -8
-  width = 200
-  height = 16
+  x = 37
+  y = -9
+  width = 110
+  height = 24
   stay_on_screen = false
   should_be_affected_by_decoration_overlays = false
-  source_mode = direct
-  source = Quesitos 0.2.0
-  scale = 1
-  interactable = false
-  parse_markdown = false
-  auto_line_wrapping = false
-  user_scrolling = false
+  source = [source:local]/config/fancymenu/assets/quesitos/version.png
+}
+
+element {
+  element_type = image
+  instance_identifier = gracias
+  anchor_point = bottom-right
+  x = -24
+  y = -6
+  width = 212
+  height = 32
+  stay_on_screen = false
+  should_be_affected_by_decoration_overlays = false
+  source = [source:local]/config/fancymenu/assets/quesitos/gracias.png
 }
 
 element {
@@ -213,14 +213,14 @@ element {
   instance_identifier = copyright
   anchor_point = bottom-right
   x = -4
-  y = -8
-  width = 210
-  height = 16
+  y = -1
+  width = 165
+  height = 8
   stay_on_screen = false
   should_be_affected_by_decoration_overlays = false
   source_mode = direct
   source = Copyright Mojang AB. Do not distribute!
-  scale = 1
+  scale = 0.75
   interactable = false
   parse_markdown = false
   auto_line_wrapping = false
