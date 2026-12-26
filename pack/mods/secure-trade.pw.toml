@@ -1,0 +1,13 @@
+name = "Secure Trade"
+filename = "securetrade-forge-1.4.0-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ptgA3PQG/versions/K5Cm6TjJ/securetrade-forge-1.4.0-1.20.1.jar"
+hash-format = "sha512"
+hash = "3cc18e1acb3cf45d37e421ca08c07feff67311171a2ae9b4a2a2c12d13b01c99bec36f99d283900e61d2652aa06b1e96092646b2ba097c24d8336841e5c20d8d"
+
+[update]
+[update.modrinth]
+mod-id = "ptgA3PQG"
+version = "K5Cm6TjJ"

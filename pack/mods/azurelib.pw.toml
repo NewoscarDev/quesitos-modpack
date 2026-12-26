@@ -1,0 +1,13 @@
+name = "AzureLib"
+filename = "azurelib-neo-1.20.1-3.2.16.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7zlUOZvb/versions/e4ZiVdR5/azurelib-neo-1.20.1-3.2.16.jar"
+hash-format = "sha512"
+hash = "b6ff5f9abb2a0682ec678abd08e494c7c5fd0e8cbef337a32229114c33eed556c28adfac54b06667ecb111776f96205c401d6b77f42a7434b502ecff4ca56be0"
+
+[update]
+[update.modrinth]
+mod-id = "7zlUOZvb"
+version = "e4ZiVdR5"

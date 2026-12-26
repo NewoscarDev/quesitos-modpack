@@ -1,0 +1,13 @@
+name = "MossyLib"
+filename = "MossyLib-2.2.0+1.20.1+forge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ffLDUGbm/versions/ZFUl7yvc/MossyLib-2.2.0%2B1.20.1%2Bforge.jar"
+hash-format = "sha512"
+hash = "b3c70d4306eba0b099b186fd6e20b4b5db2b37b6cc3b3c320633f784158289ef3bd3d83f9338d5564a4f873a1bf8eb960d4ae8e560c333f936333d4d9b244390"
+
+[update]
+[update.modrinth]
+mod-id = "ffLDUGbm"
+version = "ZFUl7yvc"

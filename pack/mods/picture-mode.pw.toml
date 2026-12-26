@@ -1,0 +1,13 @@
+name = "Picture Mode"
+filename = "picturemode-forge-1.1.9+1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kFU5UCQz/versions/NvwHMalP/picturemode-forge-1.1.9%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "6e4333583d8e9e350a594862c432fa761785e888bf5cc5a0a0e6a0f7e6c5c75c71d35786edce6c02e60df3fdf9cf738ceaa8d869b359cecb20e43ab10ece94dd"
+
+[update]
+[update.modrinth]
+mod-id = "kFU5UCQz"
+version = "NvwHMalP"

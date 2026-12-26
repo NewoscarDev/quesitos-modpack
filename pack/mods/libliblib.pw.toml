@@ -1,0 +1,13 @@
+name = "LibLibLib"
+filename = "libliblib-universal-1.2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/MAdWstuu/versions/7BHzugHc/libliblib-universal-1.2.0.jar"
+hash-format = "sha512"
+hash = "3cac1a5884bbf81a40f96370dca8abdfb819b5ab44f0b3f6d9f35d10cf9fa35e03a7c66357fc9fe99137471cc736d018904b1d6d82efe23f27f3d8b6a5c69f74"
+
+[update]
+[update.modrinth]
+mod-id = "MAdWstuu"
+version = "7BHzugHc"
