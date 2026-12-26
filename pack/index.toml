@@ -1,16 +1,20 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/drippyloadingscreen/options.txt"
+hash = "439ee25d950d7ec1437c9f88fdc150abf5ed204ef95e68b508b1496e76e4d94d"
+
+[[files]]
 file = "config/fancymenu/assets/quesitos/cadenas.png"
 hash = "d13daa3eca2f65a091ec3cb96d7191e6784a380e5848fe83f76fd12a93cdcc1b"
 
 [[files]]
-file = "config/fancymenu/assets/quesitos/entrar-luz.png"
-hash = "32c652fbde3bcbe36ea262b59940524f8fa41358b68dc047dc5eb7da67297825"
+file = "config/fancymenu/assets/quesitos/entrar-luz.apng"
+hash = "6beb4412feecad5b4524686e894f061c4d695f74013394d9a57ce68c66787edf"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/entrar.png"
-hash = "16adcd56e6086ccab9b0adc5e7f9e13f959d0075d61baa2184ced3022e7b573a"
+hash = "b458bd4369659c1fca5291d7a344e1af26480f8db1c8339393241e5969dbb6a8"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/estado-apagado.png"
@@ -277,36 +281,56 @@ file = "config/fancymenu/assets/quesitos/n/9.png"
 hash = "e8990b2520eec589b2196a43c8fa1820c04f18f61d14e84ebf90f6b3e45f4e19"
 
 [[files]]
-file = "config/fancymenu/assets/quesitos/opciones-luz.png"
-hash = "b8ddf4f690c4416cd352844b001860d839f7beb089e73295f1fed032246cd47e"
+file = "config/fancymenu/assets/quesitos/opciones-luz.apng"
+hash = "076670ab157e5867db65708b4ecb262f9454d0d937dfddbdceeb47f45e3d45f9"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/opciones.png"
-hash = "0c9166000e5209be654decbb05c010546816bff3d0f7555a2ab8d047f02cc0ee"
+hash = "4fb8d365797f4a295ffe772cec711197b64e1737e5cd3d8e37e58fd371bb2554"
 
 [[files]]
-file = "config/fancymenu/assets/quesitos/salir-luz.png"
-hash = "1c1ce6c5f763947e7b20186be2d1b8e322dd97e049ae6392844776d42ff4313f"
+file = "config/fancymenu/assets/quesitos/paisaje.jpg"
+hash = "fbf2c1446ca31e25816eab1f14755bafe208a73ca49c5410080ad534ecb332e3"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/salir-luz.apng"
+hash = "99f3030ca2513433be2f0cf76165b0c787ed697c210b571760d4b2242be4b94c"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/salir.png"
-hash = "4a55fc019a553705b5558d5c1cda4bf2741c9ab7758cf54c6983ee6dc7ed6a6b"
+hash = "6ba344d29c23a719d1256870905d0baeab6559a281d58ae641205e38dc318081"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/version.png"
-hash = "69e09db3b03d82da78b8aaaf0463226914b315b67e65a3286a66d4bc150fca4e"
+hash = "0f6f6e7ec446e863936091e51af80932d90dc9c2fc95ece95fe11e9072ec30b9"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
 hash = "732c590a7bdf49b74c250bc1ce7611caa72c57f4037f565fd341a506cdd36168"
 
 [[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "b30ef0a19d8ed3d101f5a2731d596234392fa990700cb20f94b84634bf3a653b"
+
+[[files]]
+file = "config/fancymenu/customization/quesitos_carga.txt"
+hash = "34e5214d05d7a4e1ea5331d33450a9548833545c9bb3b75a6e71db9dd48dac6f"
+
+[[files]]
+file = "config/fancymenu/customization/quesitos_error.txt"
+hash = "5718d3541c634e40e7f2e4844b11c2aa8f3b82a574790143fb7d1ca7eb890cdf"
+
+[[files]]
 file = "config/fancymenu/customization/quesitos_menu.txt"
-hash = "f0f5194db921d2530033d5fb0580bbe952668323bc24f02cec9ff02c2f0ee3de"
+hash = "205185caee092dc5da32e216b63c07bce0a99bfa2a16f567b5f6b3f6b3ffe266"
+
+[[files]]
+file = "config/fancymenu/customization/quesitos_opciones.txt"
+hash = "7d7adbc8dd235364df634541a99e741eeb740e2ae89e8ecd7dfd2f3eaa136761"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "b1c0f9ca5daabb1ff2c43892f52607e1676db6b7fe1801b6f4eeb2903d2d1f4f"
+hash = "345fde0b5393f99662c083dc3193b7833056110ff58e1ca6b3dfe94bcb763419"
 
 [[files]]
 file = "mods/a-good-place.pw.toml"
@@ -461,6 +485,11 @@ metafile = true
 [[files]]
 file = "mods/doggy-talents-next.pw.toml"
 hash = "bebe6cb30f27278b1b71ea3eeedf5f1aa26ed0c1f6c51330b7c71f38ae1d0d10"
+metafile = true
+
+[[files]]
+file = "mods/drippy-early-loading-module.pw.toml"
+hash = "2ff32af633a8049139cc0dfff0d74494a926f6c3a0b18659c2cad1608c1bda3f"
 metafile = true
 
 [[files]]

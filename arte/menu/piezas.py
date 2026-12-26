@@ -65,6 +65,7 @@ for pieza, x0, y0, x1, y1 in (("logo",294,300,312,328), ("logo",679,300,697,328)
 CAJAS = {"gracias": (1266, 880, 1626, 926)}
 shutil.rmtree(sal, ignore_errors=True); (sal / "n").mkdir(parents=True); (sal / "m").mkdir()
 grande = lambda im, inter=cv2.INTER_LANCZOS4: cv2.resize(im, (1920, 1080), interpolation=inter)
+Image.open(raiz / "arte/fondo-conexion.png").resize((2070, 1080), Image.LANCZOS).save(sal / "paisaje.jpg", quality=93, subsampling=0)
 Image.fromarray(grande(B)[..., ::-1]).save(sal / "fondo.jpg", quality=93, subsampling=0)
 
 posiciones = {}; GA = grande(A)
@@ -78,12 +79,25 @@ def pieza(nombre, color, alfa, margen=2):
 GAl = {k: cv2.GaussianBlur(grande(a, cv2.INTER_CUBIC), (0, 0), .7) for k, a in alfas.items()}
 for k in ("logo", "cadenas"): pieza(k, GA, GAl[k]).save(sal / f"{k}.png")
 
-for k in ("entrar", "opciones", "salir"):
-    normal = pieza(k, GA, GAl[k], 8); normal.save(sal / f"{k}.png")
-    a = np.asarray(normal).astype(np.float32); halo = cv2.GaussianBlur(a[..., 3], (0, 0), 5) / 255 * 1.15
-    luz = np.clip(a[..., :3] * np.array([1.28, 1.2, 1.08]) + 8, 0, 255); al = a[..., 3] / 255
-    total = al + halo * (1 - al); rgb = (luz * al[..., None] + np.array([255, 186, 70]) * (halo * (1 - al))[..., None]) / np.maximum(total, 1e-3)[..., None]
-    Image.fromarray(np.dstack([rgb, total * 255]).clip(0, 255).astype(np.uint8), "RGBA").save(sal / f"{k}-luz.png")
+# Botones: al pasar el ratón crecen y se encienden. El juego reproduce la animación (tiene que llamarse .apng) una vez y se queda en el último fotograma.
+CRECE, CUADROS = 1.045, 10
+def boton(k, mx, my=12):
+    x0, y0, x1, y1 = caja(GAl[k], 0); x0, y0, x1, y1 = x0 - mx, y0 - my, x1 + mx, y1 + my; posiciones[k] = x0, y0, x1, y1
+    base = np.dstack([GA[y0:y1, x0:x1, ::-1], GAl[k][y0:y1, x0:x1]]).astype(np.float32); h, w = base.shape[:2]
+    Image.fromarray(base.astype(np.uint8), "RGBA").save(sal / f"{k}.png")
+    pre = base.copy(); pre[..., :3] *= base[..., 3:] / 255; cuadros = []
+    for i in range(1, CUADROS + 1):
+        p = i / CUADROS; t = 1 + 2.2 * (p - 1) ** 3 + 1.2 * (p - 1) ** 2      # frena al final con un rebote mínimo
+        e = 1 + (CRECE - 1) * t; M = np.float32([[e, 0, w / 2 * (1 - e)], [0, e, h / 2 * (1 - e)]])
+        g = np.clip(cv2.warpAffine(pre, M, (w, h), flags=cv2.INTER_CUBIC), 0, 255); al = g[..., 3] / 255; c = min(t, 1)
+        rgb = np.clip(g[..., :3] * (1 + np.array([.2, .14, .05]) * c) + 5 * c * al[..., None], 0, 255)
+        halo = np.clip(cv2.GaussianBlur(al, (0, 0), 5) * 1.1, 0, 1) * c * (1 - al); total = al + halo
+        borde = np.minimum(np.minimum(np.arange(w), np.arange(w)[::-1])[None, :], np.minimum(np.arange(h), np.arange(h)[::-1])[:, None])
+        total = np.where(al > .5, total, total * np.clip(borde / 4, 0, 1))       # el brillo se apaga antes del borde
+        color = (rgb + np.array([255, 186, 70]) * halo[..., None]) / np.maximum(al + halo, 1e-3)[..., None]
+        cuadros.append(Image.fromarray(np.dstack([color, total * 255]).clip(0, 255).astype(np.uint8), "RGBA"))
+    cuadros[0].save(sal / f"{k}-luz.apng", format="PNG", save_all=True, append_images=cuadros[1:], duration=20, loop=1, disposal=0, blend=0)
+boton("entrar", 28); boton("opciones", 16); boton("salir", 16)
 
 # --- cartel de estado, sin el número (o entero vacío) para que el juego ponga lo real
 def borrar(x0, x1):

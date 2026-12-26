@@ -1,0 +1,151 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = de.keksuccino.drippyloadingscreen.customization.DrippyOverlayScreen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 0
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  custom_menu_title = 
+  widget_identifier_revision = 2
+}
+
+customization {
+  action = setscale
+  scale = 2.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 1920
+  baseheight = 1080
+}
+
+menu_background {
+  background_type = image
+  instance_identifier = fondo
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/quesitos/paisaje.jpg
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mojang_logo
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 0
+  height = 0
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = progress_bar
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 0
+  height = 0
+  is_hidden = true
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = memoria
+  anchor_point = top-centered
+  sticky_anchor = false
+  x = -224
+  y = 20
+  width = 448
+  height = 20
+  stay_on_screen = false
+  should_be_affected_by_decoration_overlays = false
+  bar_texture = [source:local]/config/fancymenu/assets/quesitos/ui/barra-memoria.png
+  background_texture = [source:local]/config/fancymenu/assets/quesitos/ui/barra.png
+  direction = right
+  value_mode = percentage
+  progress_source = {"placeholder":"percentram"}
+  smooth_filling_animation = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = memoria-texto
+  anchor_point = top-centered
+  sticky_anchor = false
+  x = -224
+  y = 42
+  width = 448
+  height = 30
+  stay_on_screen = false
+  should_be_affected_by_decoration_overlays = false
+  source_mode = direct
+  source = ^^^%n%Memoria: {"placeholder":"usedram"}/{"placeholder":"maxram"} MB ({"placeholder":"percentram"}%)%n%^^^
+  scale = 2.0
+  interactable = false
+  parse_markdown = true
+  auto_line_wrapping = false
+  user_scrolling = false
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = carga
+  anchor_point = top-centered
+  sticky_anchor = false
+  x = -224
+  y = 390
+  width = 448
+  height = 20
+  stay_on_screen = false
+  should_be_affected_by_decoration_overlays = false
+  bar_texture = [source:local]/config/fancymenu/assets/quesitos/ui/barra-queso.png
+  background_texture = [source:local]/config/fancymenu/assets/quesitos/ui/barra.png
+  direction = right
+  value_mode = percentage
+  progress_source = {"placeholder":"game_loading_progress"}
+  smooth_filling_animation = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = carga-texto
+  anchor_point = top-centered
+  sticky_anchor = false
+  x = -224
+  y = 412
+  width = 448
+  height = 30
+  stay_on_screen = false
+  should_be_affected_by_decoration_overlays = false
+  source_mode = direct
+  source = ^^^%n%Abriendo Quesitos... {"placeholder":"game_loading_progress"}%%n%^^^
+  scale = 2.0
+  interactable = false
+  parse_markdown = true
+  auto_line_wrapping = false
+  user_scrolling = false
+}
+
+element {
+  element_type = image
+  instance_identifier = forge
+  anchor_point = bottom-right
+  sticky_anchor = false
+  x = -178
+  y = -28
+  width = 170
+  height = 22
+  stay_on_screen = false
+  should_be_affected_by_decoration_overlays = false
+  source = [source:local]/config/fancymenu/assets/quesitos/ui/forge.png
+}

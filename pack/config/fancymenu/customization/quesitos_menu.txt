@@ -10,6 +10,7 @@ layout-meta {
   randomonlyfirsttime = false
   layout_index = 0
   custom_menu_title = 
+  widget_identifier_revision = 2
 }
 
 customization {
@@ -136,15 +137,15 @@ element {
   instance_identifier = entrar
   anchor_point = mid-left
   sticky_anchor = false
-  x = 98
-  y = -48
-  width = 388
-  height = 96
+  x = 88
+  y = -50
+  width = 408
+  height = 100
   stay_on_screen = false
   should_be_affected_by_decoration_overlays = false
   label = 
   backgroundnormal = [source:local]/config/fancymenu/assets/quesitos/entrar.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/quesitos/entrar-luz.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/quesitos/entrar-luz.apng
   button_element_executable_block_identifier = entrar-bloque
   navigatable = true
   [executable_block:entrar-bloque][type:generic] = [executables:entrar-accion;]
@@ -156,15 +157,15 @@ element {
   instance_identifier = opciones
   anchor_point = mid-left
   sticky_anchor = false
-  x = 116
-  y = 44
-  width = 184
-  height = 62
+  x = 112
+  y = 42
+  width = 192
+  height = 66
   stay_on_screen = false
   should_be_affected_by_decoration_overlays = false
   label = 
   backgroundnormal = [source:local]/config/fancymenu/assets/quesitos/opciones.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/quesitos/opciones-luz.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/quesitos/opciones-luz.apng
   button_element_executable_block_identifier = opciones-bloque
   navigatable = true
   [executable_block:opciones-bloque][type:generic] = [executables:opciones-accion;]
@@ -176,15 +177,15 @@ element {
   instance_identifier = salir
   anchor_point = mid-left
   sticky_anchor = false
-  x = 302
-  y = 44
-  width = 162
-  height = 62
+  x = 298
+  y = 42
+  width = 170
+  height = 66
   stay_on_screen = false
   should_be_affected_by_decoration_overlays = false
   label = 
   backgroundnormal = [source:local]/config/fancymenu/assets/quesitos/salir.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/quesitos/salir-luz.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/quesitos/salir-luz.apng
   button_element_executable_block_identifier = salir-bloque
   navigatable = true
   [executable_block:salir-bloque][type:generic] = [executables:salir-accion;]
