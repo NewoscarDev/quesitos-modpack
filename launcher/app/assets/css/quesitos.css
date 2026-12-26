@@ -97,5 +97,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--queso) !imp
 .loginOptionActions, .loginOptionButtonContainer { width: 100%; display: flex; justify-content: center; margin-left: 0; margin-right: 0; padding: 0; }
 .loginOptionButtonContainer[style*="none"] { display: none !important; }
 #welcomeButton { position: static; padding: 0; letter-spacing: 0; } #welcomeDescription, #welcomeDescCTA { text-shadow: 0 1px 4px #000; }
-#launch_details { width: 440px; } #launch_details_right { flex: 1; width: auto; }
+/* uicore.js fija un max-width en línea para el diseño original de Helios. */
+#launch_details { width: 440px; max-width: none !important; }
+#launch_details_right { flex: 1; max-width: none !important; }
 .settingsTabHeaderDesc { max-width: 620px; } #settingsMemoryDesc, .settingsFieldDesc, .settingsModDetails, .serverListingDescription { font-size: 14px !important; line-height: 1.35; } .settingsAboutButton, .settingsModVersion, .settingsChangelogButton { font-size: 13px !important; }
