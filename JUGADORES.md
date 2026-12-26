@@ -10,6 +10,35 @@ Necesitas Windows 10 u 11, una cuenta de Microsoft con **Minecraft Java comprado
 
 **Las próximas veces:** doble clic en el icono **Quesitos** del escritorio. Los mods se actualizan solos.
 
+## Teclas
+
+La primera vez que abres el juego, Quesitos reparte las teclas de todos los mods para que no se pisen. Si ya habías cambiado alguna, se respeta. Puedes cambiarlas cuando quieras en **Opciones → Controles**: las actualizaciones no te las tocan.
+
+Lo de siempre no cambia: WASD, Espacio, Mayús, Ctrl, E, Q, F, T, Tab y del 1 al 9.
+
+| Tecla | Para qué |
+|---|---|
+| **V** (mantener) / **N** | Hablar / silenciar el micrófono |
+| **M** | Mapa grande |
+| **B** | Mochila |
+| **G** | Accesorios (Curios) |
+| **I** | Accesorios del Aether |
+| **H** | Comercio (Trade Hub) |
+| **P** | Tu grupo y tus terrenos |
+| **R** / **U** | En los menús: receta y usos del objeto señalado |
+| **K** / **O** | Activar shaders / elegirlos |
+| **C**, **X**, **Z** | Sobre el dragón: segunda habilidad, agarrar y fijar objetivo |
+| **Y** / **J** (dos veces) | Inventario del dragón / bajarte |
+| **Flechas** | Arriba: ampliar el minimapa. Abajo: lista de puntos. Derecha: punto nuevo. Izquierda: herramienta de la mochila |
+| **Coma** | Ordenar inventario (también con la rueda del ratón) |
+| **Botón lateral del ratón** | Señalar un sitio a los demás |
+| **F6** / **F7** | Modo foto / compartir captura |
+| **F8** / **F9** | Ajustes del chat de voz / apagarlo |
+| **Inicio** / **Fin** | Historial de muertes / ajustes de la paravela |
+| **6 a 9 del teclado numérico** | Silbidos para tus perros |
+
+En Controles verás algunas en rojo, como el clic izquierdo o Mayús. Es normal: el juego marca cualquier tecla repetida aunque las dos acciones no puedan coincidir, como atacar a pie y atacar montado en el dragón.
+
 ## Añadir tus propios mods
 
 1. En el juego, entra en **Opciones** y pulsa **Mis mods extra**. Se abre tu carpeta de mods.

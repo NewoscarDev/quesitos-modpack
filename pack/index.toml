@@ -366,7 +366,7 @@ hash = "3fa5c920e092895e28d50d219868eedafc46c196ba5fd5332bb43f030a827914"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/version.png"
-hash = "3f706fba9cada8d5813176cef2f45b8c6e03ad3c425fd218dd171c8ff95869a3"
+hash = "b36bd316f4a56fb1ac5761d1e6c9300bbe3c00c5c79d499bccb4282ec2cfead1"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/vida/barco.apng"
@@ -407,6 +407,10 @@ hash = "b4ef9d9a56761eeda9c51a54905ba082918f7b9259f808f5e562d3524eab6c78"
 [[files]]
 file = "config/fancymenu/options.txt"
 hash = "4c4c623aee50af22fa5a6b549fb5f8af3aa0661cce1369818cc77bd19c0254bd"
+
+[[files]]
+file = "config/sound_physics_remastered/soundphysics.properties"
+hash = "53d83677a4802ae16db53a80eea275e77d0c3a36c577afb5d8bdf2c19d971df1"
 
 [[files]]
 file = "mods/a-good-place.pw.toml"
@@ -839,8 +843,8 @@ hash = "26569e19bf9fb02bf38c8870b65158912d2bc024a6d78af3647257c7f8fe50d1"
 metafile = true
 
 [[files]]
-file = "mods/quesitos-interfaz-1.0.0.jar"
-hash = "b268db68e7fda100f71147a2d6b0a9eff631f7095dcdf8a3b891dfb80f563a60"
+file = "mods/quesitos-interfaz-1.1.0.jar"
+hash = "ed2a729226c124cec653830e97bb73f314ebd809d504b416c5aa06175c29785c"
 
 [[files]]
 file = "mods/renderscale.pw.toml"

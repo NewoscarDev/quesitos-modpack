@@ -9,7 +9,7 @@ Modpack del servidor Quesitos: Minecraft Java 1.20.1 con Forge 47.4.32.
 | `pack/` | Lista de mods (packwiz). Los `.jar` se descargan de Modrinth y CurseForge |
 | `manuales.json` | Mods que cada jugador descarga a mano porque su autor lo pide |
 | `instalador/` | Código de `Quesitos.exe` (se compila con `instalador/compilar.sh`) |
-| `interfaz/` | Mod propio (MIT) que viste el inventario, los cofres y el menú del juego. Solo cambia el aspecto: `python arte/interfaz/interfaz.py` dibuja y `interfaz/compilar.sh` compila |
+| `interfaz/` | Mod propio (MIT) que viste el inventario, los cofres y el menú del juego. También reparte las teclas (`teclas.txt`). `python arte/interfaz/interfaz.py` dibuja y `interfaz/compilar.sh` compila |
 | `launcher/` | Launcher propio basado en [Helios](https://github.com/dscalzi/HeliosLauncher) (MIT), en pausa |
 | `arte/` | Logo, texturas y fuentes |
 | `docs/` | Inventario de mods y capturas |

@@ -1,0 +1,48 @@
+# Teclas de Quesitos: acción y tecla (unknown = sin tecla). Se aplican una vez y solo a quien no las haya cambiado.
+# Siguen compartiendo tecla a propósito, porque no coinciden nunca o son el mismo gesto: las del dragón (solo montado),
+# las de JEI (solo en sus menús), Ponder (W sobre un objeto), Create (Alt), agacharse con Carry On y Jade, y el salto del Aether.
+# Hablar
+key.push_to_talk v
+key.mute_microphone n
+key.voice_chat f8
+key.disable_voice_chat f9
+key.voice_chat_group period
+key.hide_icons equal
+# Mapa y equipo
+gui.xaero_open_map m
+gui.xaero_enlarge_map up
+gui.xaero_waypoints_key down
+gui.xaero_new_waypoint right
+gui.xaero_minimap_settings backslash
+gui.xaero_quick_confirm keypad.multiply
+gui.xaero_pac_key_open_party_screen p
+key.socialInteractions minus
+# Inventarios
+key.travelersbackpack.inventory b
+key.travelersbackpack.cycle_tool left
+key.curios.open.desc g
+key.aether.open_accessories.desc i
+key.trade_hub.open h
+key.toms_storage.open_terminal left.bracket
+key.sortog.sort comma
+key.trashslot.toggle insert
+# Dragones
+key.bookofdragons.secondary_ability c
+key.bookofdragons.grab x
+key.bookofdragons.target_lock z
+key.bookofdragons.open_inventory y
+key.bookofdragons.dismount j
+# Perros
+key.doggytalents.whistle.1 keypad.6
+key.doggytalents.whistle.2 keypad.7
+key.doggytalents.whistle.3 keypad.8
+key.doggytalents.whistle.4 keypad.9
+# Otras
+key.aether.invisibility_toggle.desc semicolon
+key.picturemode.open f6
+key.newchat.quick_share f7
+key.corpse.death_history home
+key.paraglider.paragliderSettings end
+key.saveToolbarActivator unknown
+key.loadToolbarActivator unknown
+iris.keybind.reload unknown

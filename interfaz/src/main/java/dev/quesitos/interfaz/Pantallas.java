@@ -31,6 +31,7 @@ import java.util.*;
 
 /** Solo pinta: no toca objetos, casillas ni lo que hacen los botones. */
 final class Pantallas {
+    private static boolean repartidas;
     private static final int CREMA = 0xFFFFF6E0, ORO = 0xFFFFE9A8, GRIS = 0xFFA0A0A0, FUERA = -9999;
     private static final Component FABRICAR = Component.translatable("container.crafting");
     @SuppressWarnings({"unchecked", "rawtypes"})
@@ -62,6 +63,7 @@ final class Pantallas {
 
     /** El juego escribe los letreros en gris oscuro, que no se lee sobre madera: se apartan y los escribe este mod. */
     private static void alAbrir(ScreenEvent.Init.Post e) {
+        if (!repartidas) { repartidas = true; Teclas.aplicar(); }
         if (e.getScreen().getClass() == PauseScreen.class) juntar(e.getScreen());
         if (!inventario(e.getScreen()) && !cofre(e.getScreen())) return;
         var s = (AbstractContainerScreen<?>) e.getScreen();

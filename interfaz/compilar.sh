@@ -3,7 +3,7 @@
 # Uso: JAVA_HOME=ruta_de_java_17 bash interfaz/compilar.sh CARPETA_DE_TRABAJO
 # La primera vez descarga el kit oficial de Forge en esa carpeta y tarda unos minutos.
 set -e
-V=1.0.0; F=1.20.1-47.4.32; aqui="$(cd "$(dirname "$0")" && pwd)"; k="${1:?falta la carpeta de trabajo}/mdk"
+V=1.1.0; F=1.20.1-47.4.32; aqui="$(cd "$(dirname "$0")" && pwd)"; k="${1:?falta la carpeta de trabajo}/mdk"
 if [ ! -f "$k/build.gradle" ]; then
   mkdir -p "$k"; u=https://maven.minecraftforge.net/net/minecraftforge/forge/$F/forge-$F-mdk.zip
   curl -sfo "$k/mdk.zip" $u; [ "$(curl -sf $u.sha1)" = "$(sha1sum < "$k/mdk.zip" | cut -c1-40)" ] || { echo "La descarga del kit no es correcta"; exit 1; }
