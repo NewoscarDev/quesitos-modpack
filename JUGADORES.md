@@ -2,7 +2,7 @@
 
 Necesitas Windows 10 u 11, una cuenta de Microsoft con **Minecraft Java comprado**, 8 GB de memoria (mejor 16) y unos 3 GB libres.
 
-1. Descarga **Quesitos.exe** y ábrelo. Si Windows dice que protegió tu PC, pulsa **Más información → Ejecutar de todas formas**. Sale porque el programa no está firmado; descárgalo solo del enlace que te pasemos nosotros.
+1. Descarga [**Quesitos.exe**](https://github.com/NewoscarDev/quesitos-modpack/releases/latest/download/Quesitos.exe) y ábrelo. Si Windows dice que protegió tu PC, pulsa **Más información → Ejecutar de todas formas**. Sale porque el programa no está firmado; descárgalo solo del enlace que te pasemos nosotros.
 2. Pulsa **Instalar**.
 3. Cuando salga **«Falta un trozo de queso»**, pulsa **Abrir la página** y descarga el mod. Si el navegador pregunta, elige **Conservar**. No hay que abrirlo ni moverlo.
 4. Inicia sesión con tu cuenta de Microsoft. Si tu navegador ya tenía una sesión abierta, puede entrar solo con esa cuenta.
