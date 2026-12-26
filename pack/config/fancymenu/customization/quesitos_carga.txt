@@ -9,8 +9,8 @@ layout-meta {
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  custom_menu_title = 
   widget_identifier_revision = 2
+  custom_menu_title = 
 }
 
 customization {

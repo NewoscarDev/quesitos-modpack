@@ -9,8 +9,8 @@ layout-meta {
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  custom_menu_title = 
   widget_identifier_revision = 2
+  custom_menu_title = 
 }
 
 customization {
@@ -34,6 +34,109 @@ menu_background {
 customization {
   action = backgroundoptions
   keepaspectratio = true
+}
+
+element {
+  element_type = image
+  instance_identifier = dragon-volador
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 520
+  y = -270
+  width = 340
+  height = 170
+  stay_on_screen = false
+  should_be_affected_by_decoration_overlays = false
+  advanced_posx = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"}/2+(40.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"}/2+(-270.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_width = {"placeholder":"calc","values":{"expression":"340.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"170.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  source = [source:local]/config/fancymenu/assets/quesitos/vida/dragon-volador.apng
+}
+
+element {
+  element_type = image
+  instance_identifier = dragon-tumbado
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 0
+  y = 50
+  width = 220
+  height = 160
+  stay_on_screen = false
+  should_be_affected_by_decoration_overlays = false
+  advanced_posx = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"}/2+(-480.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"}/2+(50.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_width = {"placeholder":"calc","values":{"expression":"220.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"160.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  source = [source:local]/config/fancymenu/assets/quesitos/vida/dragon-tumbado.apng
+}
+
+element {
+  element_type = image
+  instance_identifier = barco
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 755
+  y = 65
+  width = 145
+  height = 140
+  stay_on_screen = false
+  should_be_affected_by_decoration_overlays = false
+  advanced_posx = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"}/2+(275.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"}/2+(65.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_width = {"placeholder":"calc","values":{"expression":"145.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"140.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  source = [source:local]/config/fancymenu/assets/quesitos/vida/barco.apng
+}
+
+element {
+  element_type = image
+  instance_identifier = losa
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 545
+  y = 196
+  width = 84
+  height = 21
+  stay_on_screen = false
+  should_be_affected_by_decoration_overlays = false
+  advanced_posx = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"}/2+(65.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"}/2+(196.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_width = {"placeholder":"calc","values":{"expression":"84.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"21.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  source = [source:local]/config/fancymenu/assets/quesitos/losa.png
+}
+
+element {
+  element_type = player_entity_v2
+  instance_identifier = vikingo
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 537
+  y = 8
+  width = 100
+  height = 195
+  stay_on_screen = false
+  should_be_affected_by_decoration_overlays = false
+  advanced_posx = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"}/2+(57.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"}/2+(8.0)*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_width = {"placeholder":"calc","values":{"expression":"100.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"195.0*(({"placeholder":"guiwidth"}/960+{"placeholder":"guiheight"}/540+abs({"placeholder":"guiwidth"}/960-{"placeholder":"guiheight"}/540))/2)","decimal":"false"}}
+  copy_client_player = true
+  showname = true
+  head_follows_mouse = true
+  body_follows_mouse = true
+  player_pose = standing
+}
+
+decoration_overlay {
+  overlay_type = fireflies
+  instance_identifier = luciernagas
+  show_decoration_overlay = true
+  decoration_overlay_layers = only_background
+  firefly_landing = false
+  firefly_follow_mouse = true
 }
 
 element {
@@ -146,6 +249,7 @@ element {
   label = 
   backgroundnormal = [source:local]/config/fancymenu/assets/quesitos/entrar.png
   backgroundhovered = [source:local]/config/fancymenu/assets/quesitos/entrar-luz.apng
+  background_texture_inactive = [source:local]/config/fancymenu/assets/quesitos/entrar.png
   button_element_executable_block_identifier = entrar-bloque
   navigatable = true
   [executable_block:entrar-bloque][type:generic] = [executables:entrar-accion;]
@@ -166,6 +270,7 @@ element {
   label = 
   backgroundnormal = [source:local]/config/fancymenu/assets/quesitos/opciones.png
   backgroundhovered = [source:local]/config/fancymenu/assets/quesitos/opciones-luz.apng
+  background_texture_inactive = [source:local]/config/fancymenu/assets/quesitos/opciones.png
   button_element_executable_block_identifier = opciones-bloque
   navigatable = true
   [executable_block:opciones-bloque][type:generic] = [executables:opciones-accion;]
@@ -186,6 +291,7 @@ element {
   label = 
   backgroundnormal = [source:local]/config/fancymenu/assets/quesitos/salir.png
   backgroundhovered = [source:local]/config/fancymenu/assets/quesitos/salir-luz.apng
+  background_texture_inactive = [source:local]/config/fancymenu/assets/quesitos/salir.png
   button_element_executable_block_identifier = salir-bloque
   navigatable = true
   [executable_block:salir-bloque][type:generic] = [executables:salir-accion;]

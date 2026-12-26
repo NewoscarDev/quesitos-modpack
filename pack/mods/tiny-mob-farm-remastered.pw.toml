@@ -1,0 +1,13 @@
+name = "Tiny Mob Farm Remastered"
+filename = "tinymobfarm-forge-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fhAM8VCH/versions/Sfs5Fq57/tinymobfarm-forge-2.0.0.jar"
+hash-format = "sha512"
+hash = "28333d3a76cd59eb0734f989a00ea9dadf07f017c1d85fd262c703f29d6315bca4efb48e694ecc5f4a0a551dc0537af75bfcabd3d9e34d46173028dd828f1918"
+
+[update]
+[update.modrinth]
+mod-id = "fhAM8VCH"
+version = "Sfs5Fq57"

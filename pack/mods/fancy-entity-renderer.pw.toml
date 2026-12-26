@@ -1,0 +1,13 @@
+name = "Fancy Entity Renderer"
+filename = "fancy-entity-renderer-forge-1.20.1-0.4.6.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/RQ6INv2n/versions/nC3OBHwC/fancy-entity-renderer-forge-1.20.1-0.4.6.jar"
+hash-format = "sha512"
+hash = "c0004aea4c95773bf106a222b9b80631f2c10068632024e5ec188a0c90f0bcdf3f82bc6a3d53ef6432f1729a250cc557f484e559bd7b5c283eeac8ddb6f34f1d"
+
+[update]
+[update.modrinth]
+mod-id = "RQ6INv2n"
+version = "nC3OBHwC"

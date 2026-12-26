@@ -11,6 +11,7 @@ destino = raiz / "pack/config/fancymenu"
 SERVIDOR = "quesitos.seedloaf.gg"
 IMG = "[source:local]/config/fancymenu/assets/quesitos/"
 partes = ["type = fancymenu_layout\n"]
+dato = lambda n: '{"placeholder":"%s"}' % n
 
 def bloque(tipo, **p):
     partes.append(tipo + " {\n" + "".join(f"  {k} = {v}\n" for k, v in p.items()) + "}\n")
@@ -32,6 +33,7 @@ def elemento(tipo, ident, x0, y0, w, h, condicion=None, ancla="mid-left", **extr
 def boton(ident, x, y, w, h, accion, valor=""):
     b, a = ident + "-bloque", ident + "-accion"
     elemento("custom_button", ident, x, y, w, h, label="", backgroundnormal=f"{IMG}{ident}.png", backgroundhovered=f"{IMG}{ident}-luz.apng",
+             background_texture_inactive=f"{IMG}{ident}.png",      # sin ella usa la general de los ajustes y estira mal el botón
              button_element_executable_block_identifier=b, navigatable="true",
              **{f"[executable_block:{b}][type:generic]": f"[executables:{a};]", f"[executable_action_instance:{a}][action_type:{accion}]": valor})
 
@@ -43,7 +45,8 @@ def pantalla(ident, fondo=None, detras="false"):
     """Empieza el diseño de una pantalla. Con fondo, sus medidas son de 1920 x 1080; sin él, sigue la escala que elija el jugador."""
     partes[:] = ["type = fancymenu_layout\n"]
     bloque("layout-meta", identifier=ident, render_custom_elements_behind_vanilla=detras, last_edited_time=0, is_enabled="true",
-           randommode="false", randomgroup=1, randomonlyfirsttime="false", layout_index=0, custom_menu_title="", widget_identifier_revision=2)
+           randommode="false", randomgroup=1, randomonlyfirsttime="false", layout_index=0, widget_identifier_revision=2,
+           **({"custom_menu_title": ""} if fondo else {}))      # vacío = sin título; en las pantallas del juego hay que dejar el suyo
     if not fondo: return
     bloque("customization", action="setscale", scale="2.0")
     bloque("customization", action="autoscale", basewidth=1920, baseheight=1080)
@@ -60,6 +63,20 @@ def imagen(ident, archivo, donde, condicion=None, ancla="mid-left"):
 def jugadores(parte):  # el servidor responde "3/20"; 0 = conectados, 1 = máximo
     total = '{"placeholder":"serverplayercount","values":{"ip":"%s"}}' % SERVIDOR
     return '{"placeholder":"split_text","values":{"input":"%s","regex":"/","max_parts":"2","split_index":"%d"}}' % (total, parte)
+
+# Lo que va pegado al paisaje: FancyMenu lo amplía hasta llenar la ventana, así que estas piezas hacen la misma cuenta
+def cuenta(expresion): return '{"placeholder":"calc","values":{"expression":"%s","decimal":"false"}}' % expresion
+GW, GH = dato("guiwidth"), dato("guiheight")
+AMPLIA = f"(({GW}/960+{GH}/540+abs({GW}/960-{GH}/540))/2)"      # la mayor de las dos
+def en_paisaje(tipo, ident, x0, y0, x1, y1, **k):
+    elemento(tipo, ident, x0, y0, x1 - x0, y1 - y0, advanced_posx=cuenta(f"{GW}/2+({(x0 - 960) / 2})*{AMPLIA}"), advanced_posy=cuenta(f"{GH}/2+({(y0 - 540) / 2})*{AMPLIA}"),
+             advanced_width=cuenta(f"{(x1 - x0) / 2}*{AMPLIA}"), advanced_height=cuenta(f"{(y1 - y0) / 2}*{AMPLIA}"), **k)
+VIDA = json.loads((raiz / "arte/menu/vida.json").read_text(encoding="utf-8"))
+for n, sitio_vida in VIDA.items(): en_paisaje("image", n, *sitio_vida, source=f"{IMG}vida/{n}.apng")
+en_paisaje("image", "losa", *POS["losa"], source=IMG + "losa.png")
+en_paisaje("player_entity_v2", "vikingo", 1074, 556, 1274, 946, copy_client_player="true", showname="true", head_follows_mouse="true", body_follows_mouse="true", player_pose="standing")
+bloque("decoration_overlay", overlay_type="fireflies", instance_identifier="luciernagas", show_decoration_overlay="true", decoration_overlay_layers="only_background",
+       firefly_landing="false", firefly_follow_mouse="true")
 
 imagen("logo", "logo.png", "logo")
 imagen("cadenas", "cadenas.png", "cadenas")
@@ -82,7 +99,6 @@ guardar("quesitos_menu")
 # --- Pantalla de carga: segunda mitad (la primera la dibuja el módulo de Drippy con las opciones de abajo) ---
 CARGA = "de.keksuccino.drippyloadingscreen.customization.DrippyOverlayScreen"
 AJUSTES = "net.minecraft.client.gui.screens.OptionsScreen"
-dato = lambda n: '{"placeholder":"%s"}' % n
 ANCHO, ALTO, MEMORIA, BARRA = 896, 40, 40, 780          # píxeles de 1920 x 1080; en el juego se dividen entre 4
 pantalla(CARGA, "paisaje.jpg")
 for vieja in ("mojang_logo", "progress_bar"):
@@ -136,7 +152,7 @@ def opciones(origen, ruta, cambios):
 
 ui = lambda n: f"{IMG}ui/{n}.png"
 bordes = lambda pieza, n: {f"{pieza}_nine_slice": "true"} | {f"{pieza}_nine_slice_border_{l}": n for l in ("top", "right", "bottom", "left")}
-antes = [IMG + n for n in ("paisaje.jpg", "entrar-luz.apng", "opciones-luz.apng", "salir-luz.apng")] + [ui(n) for n in ("barra", "barra-queso", "barra-memoria", "forge")]
+antes = [IMG + n for n in ("paisaje.jpg", "entrar-luz.apng", "opciones-luz.apng", "salir-luz.apng", *(f"vida/{n}.apng" for n in VIDA))] + [ui(n) for n in ("barra", "barra-queso", "barra-memoria", "forge")]
 opciones(sys.argv[1], destino / "options.txt", {
     "modpack_mode": "true", "show_customization_overlay": "false", "custom_window_title": "Quesitos", "play_vanilla_menu_music": "false",
     "preload_resources": "".join(r + "%!source_end!%" for r in antes),

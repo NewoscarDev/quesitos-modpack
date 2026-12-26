@@ -37,6 +37,10 @@ file = "config/fancymenu/assets/quesitos/logo.png"
 hash = "ceaa326080cff80f7edab9d33546781d569bb9c6f910122afb577a4620610a2a"
 
 [[files]]
+file = "config/fancymenu/assets/quesitos/losa.png"
+hash = "c02a35f8b54e492036c092f7a2103819f6a85c4e9003698e2ea41baf79dffb0c"
+
+[[files]]
 file = "config/fancymenu/assets/quesitos/m/0.png"
 hash = "09f1177a4f2dfb4cee471092bed1c508c6d85df452ff40801ef0018f463d83f0"
 
@@ -301,8 +305,72 @@ file = "config/fancymenu/assets/quesitos/salir.png"
 hash = "6ba344d29c23a719d1256870905d0baeab6559a281d58ae641205e38dc318081"
 
 [[files]]
+file = "config/fancymenu/assets/quesitos/ui/adorno-der.png"
+hash = "be02bf58c344bbd828837b585a8170ff42100be5a4cb524841d61a3b9473bf40"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/ui/adorno-izq.png"
+hash = "41cc10f73163691d149b19277a2f24016e9479f04dc26d3b8759d9b0595f603d"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/ui/barra-memoria.png"
+hash = "22c23df45c25123de3fed4fc76f547abee2f453fdd799eae447a8fe8f5cf9cd2"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/ui/barra-queso.png"
+hash = "94cc0df4260a6d342e771920261a027fdb155cb6fb4b6330e88383ebc4770c78"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/ui/barra.png"
+hash = "a7e532694da850aaf73c22e5f7b0119a32fc6e1a06789c1b921ea90a95299e8d"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/ui/boton-apagado.png"
+hash = "43cc050fd29a27f636b3244744e04cee3cf8500a657e2ad266417edc76520c57"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/ui/boton-luz.png"
+hash = "e2bea8faf7edb4e95e3498992f2eca6c7718b557b37389094e1e99529d117749"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/ui/boton.png"
+hash = "694c60976c6f0b323533236ac260d07af2da8f0fa86f504292af9d74768db408"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/ui/deslizador.png"
+hash = "0dec26a26bbef43c0c1fc68612e4bcb2411b18121ac62c124bdfb53cd0ee8330"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/ui/forge.png"
+hash = "f07117af15f6e8b81c1fb7023ec63196ad4924c716d5f314855759f0f286f391"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/ui/sombra.png"
+hash = "76ad70182192a942e96ddf2faee9a1302c5167ffa1ed5dc963712d34033233cf"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/ui/tirador-luz.png"
+hash = "547d512f9a0112e0c6b00339ec50bc2622b024f2f22621a3b8f93604373941f2"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/ui/tirador.png"
+hash = "3fa5c920e092895e28d50d219868eedafc46c196ba5fd5332bb43f030a827914"
+
+[[files]]
 file = "config/fancymenu/assets/quesitos/version.png"
-hash = "0f6f6e7ec446e863936091e51af80932d90dc9c2fc95ece95fe11e9072ec30b9"
+hash = "667ed860005650df544adad2497dd07c1889d62288aedf44aff07a4ea65fcb1f"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/vida/barco.apng"
+hash = "9458d818674a852b24b077dee1b611e8f2e7912b4ebeb6790e91d215d32e6398"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/vida/dragon-tumbado.apng"
+hash = "af6a0f9dc1fac38913fc8597c1666493e27ebfb6f4573f86f50e0d6ea2315ebd"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/vida/dragon-volador.apng"
+hash = "a997be398243f78f0d4932157aaa254e4e826aa4f432d4eb0e406722ce275f2f"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -314,23 +382,23 @@ hash = "b30ef0a19d8ed3d101f5a2731d596234392fa990700cb20f94b84634bf3a653b"
 
 [[files]]
 file = "config/fancymenu/customization/quesitos_carga.txt"
-hash = "34e5214d05d7a4e1ea5331d33450a9548833545c9bb3b75a6e71db9dd48dac6f"
+hash = "216f3cd7101e632e233d167d8641629c3fff6844cb8e4a7d73f259fa563cfde3"
 
 [[files]]
 file = "config/fancymenu/customization/quesitos_error.txt"
-hash = "5718d3541c634e40e7f2e4844b11c2aa8f3b82a574790143fb7d1ca7eb890cdf"
+hash = "664f3d56c67f56de3bcdebc5e145a33aad001cf7af5ee3c5eb937b26d499e77a"
 
 [[files]]
 file = "config/fancymenu/customization/quesitos_menu.txt"
-hash = "205185caee092dc5da32e216b63c07bce0a99bfa2a16f567b5f6b3f6b3ffe266"
+hash = "302f93b956ed28cc8e2ae460ad35998e2c408bdf093682abce69d7273a79f39e"
 
 [[files]]
 file = "config/fancymenu/customization/quesitos_opciones.txt"
-hash = "7d7adbc8dd235364df634541a99e741eeb740e2ae89e8ecd7dfd2f3eaa136761"
+hash = "98f588a8f69793814141ef99a55f26767d0ba4cf8d91547f8f66d1454e0dbb8c"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "345fde0b5393f99662c083dc3193b7833056110ff58e1ca6b3dfe94bcb763419"
+hash = "e75c28e6079d1538f4787f0cf6486b11eb6a1cc0866b7238011220ef0bb964d2"
 
 [[files]]
 file = "mods/a-good-place.pw.toml"
@@ -523,6 +591,11 @@ hash = "0b1fe390c21461432aa4fbd4a7f861b6d7c9c53d5f1797aec3b6ed31c9c58472"
 metafile = true
 
 [[files]]
+file = "mods/fancy-entity-renderer.pw.toml"
+hash = "591f4eec71734ebbedab6821d3cb6cb01c985851fcf1c5d500785509a114850b"
+metafile = true
+
+[[files]]
 file = "mods/fancymenu.pw.toml"
 hash = "0ee4342939f02953c74b1b1756b64412299ab46a29d1cbe81c28be4dfe6f0ec1"
 metafile = true
@@ -595,6 +668,11 @@ metafile = true
 [[files]]
 file = "mods/just-enough-resources-jer.pw.toml"
 hash = "2f4dd47f2ac99a55c332638116596bbdc38a06ac86336bb662e42c604c3a96e6"
+metafile = true
+
+[[files]]
+file = "mods/knot.pw.toml"
+hash = "5770151e1084d2201bf9b81d50fa83e942e778beac05770eb3ba0b249eb51d4f"
 metafile = true
 
 [[files]]
@@ -793,6 +871,11 @@ hash = "d1f859de9867b7433305aef1631aa22a436a4c3924474a21c0a22ab5f2093c04"
 metafile = true
 
 [[files]]
+file = "mods/tiny-mob-farm-remastered.pw.toml"
+hash = "019cb5cf8e10cfaff9d3c2d89a33fbc589527d0d18594fc2a1ab7df51bed3370"
+metafile = true
+
+[[files]]
 file = "mods/toms-storage.pw.toml"
 hash = "131c818cca79586fdca0535062a63581e7c438efd108be4403ab8faea92e6368"
 metafile = true
@@ -820,6 +903,11 @@ metafile = true
 [[files]]
 file = "mods/twilightteleport.pw.toml"
 hash = "04806f02da778252063492fbec3213b5c3f85e54fd6741e867cdfd25b7629f33"
+metafile = true
+
+[[files]]
+file = "mods/ui-lib.pw.toml"
+hash = "8519fca61a49b8bbbe9f0a2f487673f30285db3e060117d6832a192c92a9c137"
 metafile = true
 
 [[files]]
@@ -860,6 +948,11 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "f3b3d035b89519faccc4ddd8b0b4407ce96c0eb49068fe50a445d43a3baa8bea"
+metafile = true
+
+[[files]]
+file = "mods/yaml-config.pw.toml"
+hash = "96b52c766c7f4fbaae488d335799be7e662c5e987f9bd9d6196f16be4ebe1b5a"
 metafile = true
 
 [[files]]

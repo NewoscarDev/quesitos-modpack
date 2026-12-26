@@ -1,0 +1,13 @@
+name = "UI Lib"
+filename = "uilib-forge-2.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/AOEDs9Al/versions/KDtjQQ7V/uilib-forge-2.0.0.jar"
+hash-format = "sha512"
+hash = "b3a344762c9c8ef71880b8f9701b47102f8571ee567a25af47704fa488b035835ab4f74d112a4db084aa9a2f502c2db195e28a446199dabf42a3518d85eecba3"
+
+[update]
+[update.modrinth]
+mod-id = "AOEDs9Al"
+version = "KDtjQQ7V"

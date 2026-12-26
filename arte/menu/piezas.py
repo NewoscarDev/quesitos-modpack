@@ -63,7 +63,7 @@ for pieza, x0, y0, x1, y1 in (("logo",294,300,312,328), ("logo",679,300,697,328)
     z = np.zeros((H, W), np.uint8); z[y0:y1, x0:x1] = 1; alfas[pieza][(z & oscuro) > 0] = 255
 
 CAJAS = {"gracias": (1266, 880, 1626, 926)}
-shutil.rmtree(sal, ignore_errors=True); (sal / "n").mkdir(parents=True); (sal / "m").mkdir()
+for d in ("n", "m"): shutil.rmtree(sal / d, ignore_errors=True); (sal / d).mkdir(parents=True)      # solo lo suyo: ui/ y vida/ son de otros programas
 grande = lambda im, inter=cv2.INTER_LANCZOS4: cv2.resize(im, (1920, 1080), interpolation=inter)
 Image.open(raiz / "arte/fondo-conexion.png").resize((2070, 1080), Image.LANCZOS).save(sal / "paisaje.jpg", quality=93, subsampling=0)
 Image.fromarray(grande(B)[..., ::-1]).save(sal / "fondo.jpg", quality=93, subsampling=0)
@@ -135,4 +135,7 @@ gr.alpha_composite(Image.fromarray(np.dstack([np.full_like(trozo, 1) * np.array(
 posiciones["gracias"] = (x0, y0, x1, y1)
 v = Image.new("RGBA", (220, 48)); cristal(v); escribir(v, 19, 33, f"Quesitos v{version}", 24); v.save(sal / "version.png")
 posiciones["version"] = (74, 1014, 294, 1062)
+# piedra sobre el poste de la valla, donde se pone el personaje del jugador
+losa = Image.fromarray(grande(B)[906:962, 150:374, ::-1]).convert("RGBA").resize((168, 42), Image.LANCZOS); m = Image.new("L", (672, 168)); ImageDraw.Draw(m).rounded_rectangle((4, 4, 667, 163), 20, fill=255)
+losa.putalpha(m.resize(losa.size, Image.LANCZOS)); losa.save(sal / "losa.png"); posiciones["losa"] = (1090, 932, 1258, 974)
 (raiz / "arte/menu/posiciones.json").write_text(json.dumps(posiciones, indent=1), encoding="utf-8")

@@ -1,0 +1,13 @@
+name = "YAML Config"
+filename = "yamlconfig-forge-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/L1FFB418/versions/mV1J9sfl/yamlconfig-forge-2.0.0.jar"
+hash-format = "sha512"
+hash = "63b4bf610510a8142ab6fedd658d3272d4af6947c952f42ea8976a8988542a352904689a2e91bf4dc5b09c5da4aa93f04ef9c0915e5ba7f5fb87f404578d2889"
+
+[update]
+[update.modrinth]
+mod-id = "L1FFB418"
+version = "mV1J9sfl"
