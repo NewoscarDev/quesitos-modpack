@@ -35,7 +35,7 @@ class Ventana : Form
         fTitulo = new Font(fuentes.Families[0], 21, GraphicsUnit.Pixel); fBoton = new Font(fuentes.Families[0], 22, GraphicsUnit.Pixel);
         fTexto = new Font("Segoe UI", 16, GraphicsUnit.Pixel);
         Text = "Quesitos"; FormBorderStyle = FormBorderStyle.None; StartPosition = FormStartPosition.CenterScreen; DoubleBuffered = true; KeyPreview = true;
-        Icon = new Icon(Instalacion.Recurso("escudo.ico"));
+        Icon = new Icon(Instalacion.Recurso("quesitos.ico"));
         using (var g = CreateGraphics()) esc = g.DpiX / 96f;
         ClientSize = new Size((int)(700 * esc), (int)(440 * esc));
         reloj.Interval = 50; reloj.Tick += delegate { tic++; if (modo == Modo.Trabajando) Invalidate(); }; reloj.Start();

@@ -1,0 +1,13 @@
+name = "Sort OG - Inventory Sorting & Chest Sorter"
+filename = "sortog-forge-1.20.1-1.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9ba29d0885c3f16d484ca52d630644a2ea537dc5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10363957
+project-id = 1776666

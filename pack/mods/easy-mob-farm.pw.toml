@@ -1,0 +1,13 @@
+name = "Easy Mob Farm"
+filename = "easy_mob_farm-forge-1.20.1-11.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/crxsDbEo/versions/wI9cBX7g/easy_mob_farm-forge-1.20.1-11.2.0.jar"
+hash-format = "sha512"
+hash = "0cf16c682a19d35939b243cbf4eefa0aa7a8225a68179725479db289065416ed49e6cc619c40c61eeda17e040637eaeb285d50497839d90c3b0e75f2c2f350b6"
+
+[update]
+[update.modrinth]
+mod-id = "crxsDbEo"
+version = "wI9cBX7g"

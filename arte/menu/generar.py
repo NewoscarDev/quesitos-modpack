@@ -160,6 +160,7 @@ bordes = lambda pieza, n: {f"{pieza}_nine_slice": "true"} | {f"{pieza}_nine_slic
 antes = [IMG + n for n in ("paisaje.jpg", "entrar-luz.apng", "opciones-luz.apng", "salir-luz.apng", *(f"vida/{n}.apng" for n in VIDA))] + [ui(n) for n in ("barra", "barra-queso", "barra-memoria", "forge")]
 opciones(sys.argv[1], destino / "options.txt", {
     "modpack_mode": "true", "show_customization_overlay": "false", "custom_window_title": "Quesitos", "play_vanilla_menu_music": "false",
+    "show_custom_window_icon": "true", "custom_window_icon_16": "/config/fancymenu/assets/quesitos/icono/16.png", "custom_window_icon_32": "/config/fancymenu/assets/quesitos/icono/32.png",
     "preload_resources": "".join(r + "%!source_end!%" for r in antes),
     "global_menu_background_texture": IMG + "paisaje.jpg", "global_menu_background_preserve_aspect_ratio": "true",
     "global_button_background_normal": ui("boton"), "global_button_background_hover": ui("boton-luz"), "global_button_background_inactive": ui("boton-apagado"),

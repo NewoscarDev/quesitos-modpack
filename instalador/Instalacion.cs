@@ -42,6 +42,7 @@ class Instalacion
         bool primera = !File.Exists(Programa);
         Directory.CreateDirectory(Carpeta);
         File.WriteAllBytes(Programa, File.ReadAllBytes(yo));
+        SHChangeNotify(0x08000000, 0, IntPtr.Zero, IntPtr.Zero); // Windows guarda los iconos; así enseña el nuevo.
         if (!primera || Environment.GetEnvironmentVariable("QUESITOS_DIR") != null) return;
         AccesoDirecto(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory));
         AccesoDirecto(Environment.GetFolderPath(Environment.SpecialFolder.Programs));
@@ -95,7 +96,9 @@ class Instalacion
             "{\"uid\":\"net.minecraftforge\",\"version\":\"" + Forge + "\"}]}");
 
         Extraer("packwiz-installer-bootstrap.jar", Path.Combine(Minecraft_, "packwiz-installer-bootstrap.jar"));
-        Extraer("escudo.png", Path.Combine(Prism, "icons", "quesitos.png"));
+        string icono = Path.Combine(Prism, "icons", "quesitos.png");
+        if (File.Exists(icono)) File.Delete(icono); // Puede ser el de una versión anterior.
+        Extraer("icono.png", icono);
     }
 
     /// <summary>6 GB, o la mitad de la memoria del ordenador si tiene poca.</summary>
@@ -177,5 +180,6 @@ class Instalacion
     [StructLayout(LayoutKind.Sequential)]
     struct MEMORYSTATUSEX { public uint dwLength, dwMemoryLoad; public ulong ullTotalPhys, a, b, c, d, e, f; }
     [DllImport("kernel32.dll")] static extern bool GlobalMemoryStatusEx(ref MEMORYSTATUSEX m);
+    [DllImport("shell32.dll")] static extern void SHChangeNotify(int evento, uint tipo, IntPtr a, IntPtr b);
     [DllImport("shell32.dll")] static extern int SHGetKnownFolderPath([MarshalAs(UnmanagedType.LPStruct)] Guid id, uint flags, IntPtr token, out IntPtr path);
 }

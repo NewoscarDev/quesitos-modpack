@@ -33,6 +33,14 @@ file = "config/fancymenu/assets/quesitos/gracias.png"
 hash = "2781a304cd9c738faef0f282f044eb46a06ffec7d8763aa31c9c34f99733afb9"
 
 [[files]]
+file = "config/fancymenu/assets/quesitos/icono/16.png"
+hash = "abf6a35f99f4a23a35c4d1b052ca0338006bfbb41b5e28394357638a0e66efac"
+
+[[files]]
+file = "config/fancymenu/assets/quesitos/icono/32.png"
+hash = "879f89aa982db9c868f502c99881fd1941dd59b568e3cc55c30fc8afe65a7510"
+
+[[files]]
 file = "config/fancymenu/assets/quesitos/logo.png"
 hash = "ceaa326080cff80f7edab9d33546781d569bb9c6f910122afb577a4620610a2a"
 
@@ -358,7 +366,7 @@ hash = "3fa5c920e092895e28d50d219868eedafc46c196ba5fd5332bb43f030a827914"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/version.png"
-hash = "16af318b4b605138cb05da6c07c2b58ce83a1dae6d27205a5130f7a1cbae601b"
+hash = "a9e649c786fa28cd12a23f8200c8ca7d79dd2ba4233d50e9727d9faf6903e133"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/vida/barco.apng"
@@ -398,7 +406,7 @@ hash = "b4ef9d9a56761eeda9c51a54905ba082918f7b9259f808f5e562d3524eab6c78"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "e75c28e6079d1538f4787f0cf6486b11eb6a1cc0866b7238011220ef0bb964d2"
+hash = "4c4c623aee50af22fa5a6b549fb5f8af3aa0661cce1369818cc77bd19c0254bd"
 
 [[files]]
 file = "mods/a-good-place.pw.toml"
@@ -573,6 +581,11 @@ metafile = true
 [[files]]
 file = "mods/dynamictrees.pw.toml"
 hash = "b299c3a87b88255dcdc93723d729dac99709d39fdaeecb81396b8788e9b4569b"
+metafile = true
+
+[[files]]
+file = "mods/easy-mob-farm.pw.toml"
+hash = "8308bad96a041734a17727a54d330005b8c91c9bf40a0a52048e0aac6bfb0b10"
 metafile = true
 
 [[files]]
@@ -766,6 +779,11 @@ hash = "f83b253ca6a8e6f2f847952704da0e1fb00e65cbb10b7c9cb15d1a1780618da0"
 metafile = true
 
 [[files]]
+file = "mods/og-core.pw.toml"
+hash = "227269701f54f059cb705a4ba9e1086ed55adb31947b52243b467514050697bf"
+metafile = true
+
+[[files]]
 file = "mods/open-parties-and-claims.pw.toml"
 hash = "b965c8fcf823eab888007b226be168215945abedf66f8c351c81871e6a7e2474"
 metafile = true
@@ -848,6 +866,11 @@ metafile = true
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "9513ac09c89048e99b836510845da11933a7fd6cbd9cfa50073d3b0b31faa98f"
+metafile = true
+
+[[files]]
+file = "mods/sort-og.pw.toml"
+hash = "f50302bcba6614be5dd365764f48b1060cd49a0f25bb0b2a00ef51b1ded6b8b3"
 metafile = true
 
 [[files]]

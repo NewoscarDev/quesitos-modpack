@@ -1,0 +1,13 @@
+name = "OG Core"
+filename = "ogcore-forge-1.20.1-1.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b930853f1fa93710d47307fa583085b12d894f03"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10340374
+project-id = 1786936
