@@ -366,7 +366,7 @@ hash = "3fa5c920e092895e28d50d219868eedafc46c196ba5fd5332bb43f030a827914"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/version.png"
-hash = "a9e649c786fa28cd12a23f8200c8ca7d79dd2ba4233d50e9727d9faf6903e133"
+hash = "3f706fba9cada8d5813176cef2f45b8c6e03ad3c425fd218dd171c8ff95869a3"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/vida/barco.apng"
@@ -837,6 +837,10 @@ metafile = true
 file = "mods/puzzles-lib.pw.toml"
 hash = "26569e19bf9fb02bf38c8870b65158912d2bc024a6d78af3647257c7f8fe50d1"
 metafile = true
+
+[[files]]
+file = "mods/quesitos-interfaz-1.0.0.jar"
+hash = "b268db68e7fda100f71147a2d6b0a9eff631f7095dcdf8a3b891dfb80f563a60"
 
 [[files]]
 file = "mods/renderscale.pw.toml"

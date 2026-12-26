@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="quesitos_interfaz"
+version="${file.jarVersion}"
+displayName="Quesitos: interfaz"
+authors="NewoscarDev"
+description="Viste el inventario, los cofres y el menú del juego de Quesitos. Solo cambia el aspecto y no hace falta en el servidor."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.quesitos_interfaz]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="CLIENT"
+[[dependencies.quesitos_interfaz]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="CLIENT"
