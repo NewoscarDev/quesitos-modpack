@@ -1,0 +1,16 @@
+{
+ "block.minecraft.set_spawn": "Tu nido está listo: aquí volverás si caes en combate",
+ "block.minecraft.spawn.not_valid": "Te has quedado sin nido: tu cama o nexo de reaparición no está, o algo lo tapa",
+ "block.minecraft.bed.no_sleep": "Los vikingos solo duermen de noche o con tormenta eléctrica",
+ "block.minecraft.bed.not_safe": "No puedes dormir ahora: hay monstruos rondando tu nido",
+ "block.minecraft.bed.occupied": "Otro vikingo ya duerme en esta cama",
+ "multiplayer.player.joined": "%s ha aterrizado en Isla Mema",
+ "multiplayer.player.joined.renamed": "%s (antes conocido como %s) ha aterrizado en Isla Mema",
+ "multiplayer.player.left": "%s ha alzado el vuelo",
+ "multiplayer.disconnect.server_shutdown": "Isla Mema se ha cerrado. Si es un reinicio, vuelve a entrar en un minuto",
+ "sleep.players_sleeping": "%s/%s vikingos durmiendo",
+ "sleep.skipping_night": "Isla Mema duerme hasta el amanecer",
+ "chat.type.advancement.task": "%s ha logrado la hazaña %s",
+ "chat.type.advancement.goal": "%s ha alcanzado la meta %s",
+ "chat.type.advancement.challenge": "%s ha completado el desafío vikingo %s"
+}
