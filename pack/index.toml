@@ -366,7 +366,7 @@ hash = "3fa5c920e092895e28d50d219868eedafc46c196ba5fd5332bb43f030a827914"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/version.png"
-hash = "b36bd316f4a56fb1ac5761d1e6c9300bbe3c00c5c79d499bccb4282ec2cfead1"
+hash = "b81caac33e506d0aae47a30a3a9d953968775dc578d46f22be74be625cfe3675"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/vida/barco.apng"
@@ -843,8 +843,8 @@ hash = "26569e19bf9fb02bf38c8870b65158912d2bc024a6d78af3647257c7f8fe50d1"
 metafile = true
 
 [[files]]
-file = "mods/quesitos-interfaz-1.1.0.jar"
-hash = "ed2a729226c124cec653830e97bb73f314ebd809d504b416c5aa06175c29785c"
+file = "mods/quesitos-interfaz-1.2.0.jar"
+hash = "70c6f3124f575c298cc87d9c398a77f1d72ece460007dbcc07359e61ba4dc202"
 
 [[files]]
 file = "mods/renderscale.pw.toml"
@@ -990,3 +990,13 @@ metafile = true
 file = "options.txt"
 hash = "ac25a6eaebeb45c9fcfd5018a7235dd9236c653d13d934b002a7e744c3b72d29"
 preserve = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt"
+hash = "a3e816202048f8b345bb51f15f6a0c4d25fe26e149b7ec6cd11ed7950289191d"
+preserve = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "80af4c44d04126210e622677a7f0331bb6fb17abda4be5fb7fe9561f3a0fe470"
+metafile = true

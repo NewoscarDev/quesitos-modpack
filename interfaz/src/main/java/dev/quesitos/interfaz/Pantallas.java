@@ -63,7 +63,7 @@ final class Pantallas {
 
     /** El juego escribe los letreros en gris oscuro, que no se lee sobre madera: se apartan y los escribe este mod. */
     private static void alAbrir(ScreenEvent.Init.Post e) {
-        if (!repartidas) { repartidas = true; Teclas.aplicar(); }
+        if (!repartidas) { repartidas = true; Teclas.aplicar(); Shaders.preparar(); }
         if (e.getScreen().getClass() == PauseScreen.class) juntar(e.getScreen());
         if (!inventario(e.getScreen()) && !cofre(e.getScreen())) return;
         var s = (AbstractContainerScreen<?>) e.getScreen();

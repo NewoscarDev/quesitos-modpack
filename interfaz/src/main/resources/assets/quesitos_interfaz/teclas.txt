@@ -38,6 +38,8 @@ key.doggytalents.whistle.2 keypad.7
 key.doggytalents.whistle.3 keypad.8
 key.doggytalents.whistle.4 keypad.9
 # Otras
+key.quesitos.luz l
+key.advancements keypad.subtract
 key.aether.invisibility_toggle.desc semicolon
 key.picturemode.open f6
 key.newchat.quick_share f7

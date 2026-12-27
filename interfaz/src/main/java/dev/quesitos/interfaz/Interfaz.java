@@ -8,6 +8,6 @@ public class Interfaz {
     public static final String ID = "quesitos_interfaz";
 
     public Interfaz() {
-        if (FMLEnvironment.dist.isClient()) Pantallas.iniciar();
+        if (FMLEnvironment.dist.isClient()) { Pantallas.iniciar(); Luz.iniciar(); }
     }
 }

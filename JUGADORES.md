@@ -27,7 +27,8 @@ Lo de siempre no cambia: WASD, Espacio, Mayús, Ctrl, E, Q, F, T, Tab y del 1 al
 | **H** | Comercio (Trade Hub) |
 | **P** | Tu grupo y tus terrenos |
 | **R** / **U** | En los menús: receta y usos del objeto señalado |
-| **K** / **O** | Activar shaders / elegirlos |
+| **L** | Ver en la oscuridad: encender o apagar. Al abrir el juego empieza apagado |
+| **K** / **O** | Encender o apagar los shaders / elegir otros o cambiar sus ajustes |
 | **C**, **X**, **Z** | Sobre el dragón: segunda habilidad, agarrar y fijar objetivo |
 | **Y** / **J** (dos veces) | Inventario del dragón / bajarte |
 | **Flechas** | Arriba: ampliar el minimapa. Abajo: lista de puntos. Derecha: punto nuevo. Izquierda: herramienta de la mochila |
@@ -35,10 +36,17 @@ Lo de siempre no cambia: WASD, Espacio, Mayús, Ctrl, E, Q, F, T, Tab y del 1 al
 | **Botón lateral del ratón** | Señalar un sitio a los demás |
 | **F6** / **F7** | Modo foto / compartir captura |
 | **F8** / **F9** | Ajustes del chat de voz / apagarlo |
+| **Menos del teclado numérico** | Progresos (antes, la L) |
 | **Inicio** / **Fin** | Historial de muertes / ajustes de la paravela |
 | **6 a 9 del teclado numérico** | Silbidos para tus perros |
 
 En Controles verás algunas en rojo, como el clic izquierdo o Mayús. Es normal: el juego marca cualquier tecla repetida aunque las dos acciones no puedan coincidir, como atacar a pie y atacar montado en el dragón.
+
+## Shaders
+
+Pulsa **K** para encenderlos o apagarlos. Vienen con **Complementary Reimagined**, de [Complementary Development](https://www.complementary.dev), ajustado para que los minerales brillen a oscuras. El carbón y los minerales de otros mods no brillan.
+
+Gastan mucho: si el juego va a tirones, pulsa **K** otra vez. También puedes pulsar **O**, entrar en los ajustes del shader y elegir un perfil más bajo.
 
 ## Añadir tus propios mods
 
