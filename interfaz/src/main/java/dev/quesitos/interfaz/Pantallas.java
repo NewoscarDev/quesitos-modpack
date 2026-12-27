@@ -10,9 +10,8 @@ import net.minecraft.client.gui.components.AbstractWidget;
 import net.minecraft.client.gui.components.StringWidget;
 import net.minecraft.client.gui.screens.PauseScreen;
 import net.minecraft.client.gui.screens.Screen;
-import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
-import net.minecraft.client.gui.screens.inventory.ContainerScreen;
-import net.minecraft.client.gui.screens.inventory.InventoryScreen;
+import net.minecraft.client.gui.screens.inventory.*;
+import net.minecraft.client.gui.screens.recipebook.RecipeUpdateListener;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.packs.PackType;
 import net.minecraft.server.packs.repository.Pack;
@@ -60,12 +59,17 @@ final class Pantallas {
     /** Exactas: otros mods heredan de estas pantallas con otra forma. */
     private static boolean inventario(Screen s) { return s.getClass() == InventoryScreen.class; }
     private static boolean cofre(Screen s) { return s.getClass() == ContainerScreen.class; }
+    /** Mesa de trabajo, hornos y demás bancos: a cada pantalla, sus adornos. */
+    private static final Map<Class<?>, String> BANCOS = Map.of(CraftingScreen.class, "mesa", StonecutterScreen.class, "mesa", GrindstoneScreen.class, "mesa",
+            CartographyTableScreen.class, "mesa", FurnaceScreen.class, "horno", BlastFurnaceScreen.class, "horno", SmokerScreen.class, "horno");
+    private static boolean banco(Screen s) { return BANCOS.containsKey(s.getClass()); }
+    private static boolean nuestra(Screen s) { return inventario(s) || cofre(s) || banco(s); }
 
     /** El juego escribe los letreros en gris oscuro, que no se lee sobre madera: se apartan y los escribe este mod. */
     private static void alAbrir(ScreenEvent.Init.Post e) {
         if (!repartidas) { repartidas = true; Teclas.aplicar(); Shaders.preparar(); }
         if (e.getScreen().getClass() == PauseScreen.class) juntar(e.getScreen());
-        if (!inventario(e.getScreen()) && !cofre(e.getScreen())) return;
+        if (!nuestra(e.getScreen())) return;
         var s = (AbstractContainerScreen<?>) e.getScreen();
         ObfuscationReflectionHelper.setPrivateValue(AbstractContainerScreen.class, s, FUERA, "f_97729_"); // titleLabelY
         ObfuscationReflectionHelper.setPrivateValue(AbstractContainerScreen.class, s, FUERA, "f_97731_"); // inventoryLabelY
@@ -115,7 +119,25 @@ final class Pantallas {
             Dibujo.grupo(g, "cofre", x, y);
             Dibujo.grupo(g, "cofre-abajo", x, y + s.getYSize() - 166);
             Dibujo.tabla(g, Dibujo.pieza("placa"), x, y - 3, letra().width(titulo(s)) + 20, 18, 30);
+        } else if (banco(s)) {
+            var p = Dibujo.pieza("placa");
+            Dibujo.tabla(g, p, x + placa(s), y - 4, letra().width(titulo(s)) + 22, 17, 30);
+            Dibujo.tabla(g, p, x - 1, y + 70.6f, letra().width(mochila()) + 18, 12.2f, 30);
+            Dibujo.grupo(g, BANCOS.get(s.getClass()), x, y);
         }
+        libro(s, g);
+    }
+
+    /** El letrero del horno va centrado; los demás, a la izquierda. */
+    private static int placa(Screen s) { return BANCOS.get(s.getClass()).equals("horno") ? (176 - letra().width(titulo(s)) - 22) / 2 : 7; }
+    private static Component mochila() { return Minecraft.getInstance().player.getInventory().getDisplayName(); }
+
+    /** Adornos del libro de recetas. Se pinta a 100 de altura; con la ventana estrecha tapa el panel y va sin ellos. */
+    private static void libro(AbstractContainerScreen<?> s, GuiGraphics g) {
+        if (s.width < 379 || !(s instanceof RecipeUpdateListener r) || !nuestra(s) || !r.getRecipeBookComponent().isVisible()) return;
+        g.pose().pushPose(); g.pose().translate(0, 0, 101);
+        Dibujo.grupo(g, "libro", (s.width - 147) / 2 - 86, (s.height - 166) / 2);
+        g.pose().popPose();
     }
 
     private static void letreros(ContainerScreenEvent.Render.Foreground e) {
@@ -124,7 +146,10 @@ final class Pantallas {
         if (inventario(s)) g.drawString(letra(), s.getTitle(), 97, 7, CREMA, true);
         else if (cofre(s)) {
             g.drawString(letra(), titulo(s), 10, 2, CREMA, true);
-            g.drawString(letra(), Minecraft.getInstance().player.getInventory().getDisplayName(), 9, s.getYSize() - 94, CREMA, true);
+            g.drawString(letra(), mochila(), 9, s.getYSize() - 94, CREMA, true);
+        } else if (banco(s)) {
+            g.drawString(letra(), titulo(s), placa(s) + 11, 1, CREMA, true);
+            g.drawString(letra(), mochila(), 8, 73, CREMA, true);
         }
         else if (s.getClass().getName().startsWith("top.theillusivec4.curios.client.gui.CuriosScreen")) g.drawString(letra(), FABRICAR, 97, 6, CREMA, true);
         else if (es(s, "lain.mods.cos.impl.client.gui.GuiCosArmorInventory")) {
@@ -142,7 +167,7 @@ final class Pantallas {
     private static void encima(ScreenEvent.Render.Post e) {
         var s = e.getScreen();
         var g = e.getGuiGraphics();
-        if (inventario(s) || cofre(s)) {
+        if (nuestra(s)) {
             RenderSystem.enableDepthTest();
             for (var h : s.children()) if (h instanceof AbstractButton b) {
                 if (b.visible && ordena(b)) boton(g, b, "ordenar", 0, 10);

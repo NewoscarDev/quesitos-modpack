@@ -219,5 +219,145 @@ for k in (0, 1):
         pega(o, q, x + 64 * k, y)
 guardar(o, destino("trashslot", "slot.png"))
 
+# ---------- mesa de trabajo, hornos, libro de recetas, cortapiedras, piedra de afilar y mesa de cartografía ----------
+MESA, HORNO, LIBRO = (np.asarray(Image.open(AQUI / f"boceto-{n}.webp").convert("RGB")) for n in ("mesa", "horno", "recetas"))
+DORADO = [(28, 14, 7), (252, 190, 88), (230, 150, 48), (184, 108, 32), (112, 64, 22), (28, 14, 7)]
+HUECO = (56, 40, 30); PANEL = (104, 62, 33)
+def banco():
+    q = panel(176, 166, PANEL); barra(q, 80 * U + 1); casillas(q, 7, 83, 9, 3, HUECO, DORADO); casillas(q, 7, 141, 9, 1, HUECO, DORADO); return q
+def hueco(q, x, y, lado=18):
+    """Casilla suelta; las de 26 llevan el hueco de 18 centrado, como en el juego."""
+    a, b, n = x * U, y * U, lado * U; q[b:b + n, a:a + n, :3] = np.array(HUECO) + (madera(n, n, HUECO) - np.array(HUECO)) * .35
+    for i, k in enumerate((.5, .66, .82, .92)): q[b + 4 + i, a + 4 + i:a + n - 4, :3] *= k; q[b + 4 + i:b + n - 4, a + 4 + i, :3] *= k
+    marco(q, a - 3, b - 3, n + 6, n + 6, DORADO[:3] + [DORADO[2]] + DORADO[3:], 4)
+def forma(q, pts, tono, borde=(24, 12, 6), grueso=5):
+    """Polígono con contorno y luz de arriba abajo; pts en unidades."""
+    p_ = np.int32([[round(x * U), round(y * U)] for x, y in pts]); H, W = q.shape[:2]
+    m = np.zeros((H, W), np.uint8); cv2.fillPoly(m, [p_], 255); f = cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (grueso, grueso)))
+    y0, y1 = p_[:, 1].min(), max(p_[:, 1].max(), p_[:, 1].min() + 1); luz_ = np.clip(1.16 - .42 * (np.arange(H) - y0) / (y1 - y0), .7, 1.2)[:, None, None]
+    q[f > 0, :3] = borde
+    if q.shape[2] == 4: q[f > 0, 3] = 255
+    c = np.ones((H, W, 3)) * np.array(tono) * luz_; q[m > 0, :3] = np.clip(c, 0, 255)[m > 0]
+def flecha_(q, x, y, tono=(240, 164, 56)): forma(q, [(x + 1, y + 6), (x + 13, y + 6), (x + 13, y + 1.2), (x + 22, y + 8.5), (x + 13, y + 15.8), (x + 13, y + 11), (x + 1, y + 11)], tono)
+def mas(q, x, y, r=5): a = 1.2; forma(q, [(x - a, y - r), (x + a, y - r), (x + a, y - a), (x + r, y - a), (x + r, y + a), (x + a, y + a), (x + a, y + r), (x - a, y + r), (x - a, y + a), (x - r, y + a), (x - r, y - a), (x - a, y - a)], (240, 164, 56))
+def equis(q, x, y, r):
+    for a, b in ((-1, 1), (1, 1)): cv2.line(z_ := q[..., :3].astype(np.uint8).copy(), (int((x - r * a) * U), int((y - r) * U)), (int((x + r * a) * U), int((y + r) * U)), (30, 8, 6), 13, cv2.LINE_AA); q[..., :3] = z_
+    for a, b in ((-1, 1), (1, 1)): cv2.line(z_ := q[..., :3].astype(np.uint8).copy(), (int((x - r * a) * U), int((y - r) * U)), (int((x + r * a) * U), int((y + r) * U)), (226, 52, 40), 7, cv2.LINE_AA); q[..., :3] = z_
+
+q = banco(); casillas(q, 29, 16, 3, 3, HUECO, DORADO); hueco(q, 119, 30, 26); flecha_(q, 90, 34); guardar(lienzo(q), MC / "container/crafting_table.png")
+
+q = banco(); hueco(q, 55, 16); hueco(q, 55, 52); hueco(q, 111, 30, 26); flecha_(q, 79, 34, (196, 124, 40))
+z = HORNO[352:430, 508:598]; v = z.astype(int); m = ((v.max(2) - v.min(2) < 26) & (v.min(2) > 95)).astype(np.uint8); ys, xs = np.where(m); m = m[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
+m = (cv2.resize(m * 255, (52, 50), interpolation=cv2.INTER_AREA) > 120).astype(np.uint8); fuego = np.zeros((56, 56), np.uint8); fuego[3:53, 2:54] = m; contorno = cv2.dilate(fuego, np.ones((3, 3), np.uint8))
+def llama(fondo_, colores):
+    f = fondo_.copy(); f[contorno > 0, :3] = (24, 12, 6); f[contorno > 0, 3] = 255
+    g_ = np.linspace(0, 1, 56)[:, None, None]; c = np.array(colores[0]) * (1 - g_) + np.array(colores[1]) * g_; f[fuego > 0, :3] = np.broadcast_to(c, (56, 56, 3))[fuego > 0]; return f
+q[36 * U:50 * U, 56 * U:70 * U] = llama(q[36 * U:50 * U, 56 * U:70 * U], ((176, 168, 160), (128, 120, 114)))
+o = lienzo(q); pega(o, llama(np.zeros((56, 56, 4), np.float32), ((255, 226, 96), (240, 84, 20))), 176, 0)
+t = np.zeros((17 * U, 24 * U, 4), np.float32); flecha_(t, 0, 0, (255, 240, 170)); pega(o, t, 176, 14)
+for n in ("furnace", "blast_furnace", "smoker"): guardar(o, MC / f"container/{n}.png")
+
+def piedra(w, h, tono=(122, 120, 116)):
+    t = np.ones((h, w, 3), np.float32) * tono + cv2.resize(rng.normal(0, 9, (h // 4 + 1, w // 4 + 1)).astype(np.float32), (w, h), interpolation=cv2.INTER_NEAREST)[..., None]
+    for k, y in enumerate(range(0, h, 24)): t[y:y + 2] *= .6; t[y + 2:y + 4] *= 1.12; a = 14 + 18 * (k % 2); t[y:y + 24, a:a + 2] *= .6
+    return t
+q = banco(); hueco(q, 19, 32); hueco(q, 138, 28, 26)
+t = np.ones((57 * U, 67 * U, 3), np.float32) * (50, 47, 40) + cv2.resize(rng.normal(0, 3, (57, 67)).astype(np.float32), (67 * U, 57 * U), interpolation=cv2.INTER_NEAREST)[..., None]
+q[13 * U:70 * U, 51 * U:118 * U, :3] = t; marco(q, 51 * U - 2, 13 * U - 2, 67 * U + 4, 57 * U + 4, DORADO)
+q[13 * U:70 * U, 118 * U:132 * U, :3] = piedra(14 * U, 57 * U) * .62; marco(q, 118 * U, 13 * U - 2, 14 * U, 57 * U + 4, DORADO[:1] + DORADO[2:4] + DORADO[5:])
+o = lienzo(q)
+for k, luz_ in ((0, 1.25), (1, .8)):                          # tirador: activo y sin nada que desplazar
+    t = np.dstack([piedra(48, 60, (150, 148, 144)) * luz_, np.full((60, 48), 255.0)]).astype(np.float32); marco(t, 0, 0, 48, 60, [(24, 12, 6), (226, 222, 212) if k == 0 else (130, 126, 120), (150, 146, 140)] if k == 0 else [(24, 12, 6), (130, 126, 120)])
+    for y in range(18, 46, 7): t[y:y + 3, 12:36, :3] = (52, 48, 44)
+    pega(o, t, 176 + 12 * k, 0)
+for k, (tono, borde_) in enumerate((((92, 60, 36), DORADO[3]), ((52, 36, 26), (255, 214, 120)), ((132, 88, 50), (255, 196, 92)))):   # normal, elegida y con el ratón encima
+    t = np.dstack([madera(64, 72, tono), np.full((72, 64), 255.0)]).astype(np.float32); marco(t, 0, 0, 64, 72, [(28, 14, 7), borde_, tuple(v * .75 for v in borde_), (28, 14, 7)]); pega(o, t, 0, 166 + 18 * k)
+guardar(o, MC / "container/stonecutter.png")
+
+def tachada(q, x, y):
+    """Trozo de panel con la flecha tachada, para ponerlo encima cuando la mezcla no vale."""
+    t = q[y * U:(y + 21) * U, x * U:(x + 28) * U].copy(); equis(t, 14, 10.5, 6); return t
+q = banco(); hueco(q, 48, 18); hueco(q, 48, 39); flecha_(q, 94, 33); hueco(q, 124, 29, 26)
+o = lienzo(q); pega(o, tachada(q, 92, 31), 176, 0); guardar(o, MC / "container/grindstone.png")
+
+def pergamino(w, h):
+    t = np.ones((h, w, 3), np.float32) * (222, 190, 136) + cv2.resize(rng.normal(0, 5, (h, w)).astype(np.float32), None, fx=1, fy=1)[..., None]
+    a = np.ones((h, w), np.uint8)
+    for lado in range(4):
+        n = w if lado < 2 else h; i = 0
+        while i < n:
+            l = int(rng.integers(1, 5)); f = int(rng.choice([0, 0, 1, 1, 2]))
+            if f: a[(slice(0, f), slice(i, i + l)) if lado == 0 else (slice(h - f, h), slice(i, i + l)) if lado == 1 else (slice(i, i + l), slice(0, f)) if lado == 2 else (slice(i, i + l), slice(w - f, w))] = 0
+            i += l
+    d = cv2.distanceTransform(np.pad(a, 1), cv2.DIST_L1, 3)[1:-1, 1:-1]; t[d <= 1] = (92, 58, 30); t[(d > 1) & (d <= 2)] *= .8
+    return cv2.resize(np.dstack([t, a * 255.0]).astype(np.float32), (w * U, h * U), interpolation=cv2.INTER_NEAREST)
+q = banco(); hueco(q, 14, 14); hueco(q, 14, 51); mas(q, 23, 41.5); flecha_(q, 37, 33); hueco(q, 140, 34, 26); o = lienzo(q)
+pega(o, tachada(q, 35, 31), 226, 132); hoja_ = pergamino(66, 66); pega(o, hoja_, 176, 0)
+t = hoja_.copy()
+for i in range(5, 60, 4):
+    for a, b in ((slice(i, i + 2), 5), (slice(i, i + 2), 60), (5, slice(i, i + 2)), (60, slice(i, i + 2))):
+        a, b = (s if isinstance(s, slice) else slice(s, s + 1) for s in (a, b)); t[a.start * U:a.stop * U, b.start * U:b.stop * U, :3] = (92, 58, 30)
+marco(t, 17 * U, 17 * U, 31 * U, 31 * U, [(92, 58, 30)] * U); pega(o, t, 176, 66)
+pega(o, pergamino(50, 50), 176, 132)
+t = np.zeros((66 * U, 66 * U, 4), np.float32); cv2.ellipse(z_ := t.astype(np.uint8).copy(), (57 * U, 53 * U), (13, 16), 0, 180, 360, (24, 12, 6, 255), 11, cv2.LINE_AA); cv2.ellipse(z_, (57 * U, 53 * U), (13, 16), 0, 180, 360, (206, 200, 190, 255), 5, cv2.LINE_AA)
+t = z_.astype(np.float32); forma(t, [(52.5, 53), (61.5, 53), (61.5, 61), (52.5, 61)], (244, 172, 60)); forma(t, [(56.5, 55.5), (57.5, 55.5), (57.5, 58.5), (56.5, 58.5)], (40, 20, 8), grueso=3); pega(o, t, 0, 166)
+guardar(o, MC / "container/cartography_table.png")
+
+# Libro de recetas: panel, pestañas, filtro, huecos y flechas de página
+EL = 5.97; q = panel(147, 166, PANEL); q[8 * U:157 * U, 8 * U:139 * U, :3] = madera(131 * U, 149 * U, (62, 42, 30))
+marco(q, 8 * U - 3, 8 * U - 3, 131 * U + 6, 149 * U + 6, [(28, 14, 7), (128, 74, 28), (28, 14, 7)])
+q[11 * U:26 * U, 23 * U:107 * U, :3] = (16, 9, 6); marco(q, 23 * U, 11 * U, 84 * U, 15 * U, [(28, 14, 7), (214, 150, 80), (150, 92, 40), (28, 14, 7)]); q[28 * U:28 * U + 2, 9 * U:138 * U, :3] *= .5; q[133 * U:133 * U + 2, 9 * U:138 * U, :3] *= .5
+z = LIBRO[204:288, 344:428]; v = cv2.cvtColor(z, cv2.COLOR_RGB2HSV); m = ((v[..., 2] > 125)).astype(np.uint8); m = cv2.morphologyEx(cv2.dilate(m, np.ones((5, 5), np.uint8)), cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8))
+z = cv2.resize(limpio(z, m), (13 * U, 13 * U), interpolation=cv2.INTER_AREA); a = np.clip(z[..., 3:] / 255, 0, 1); s = q[12 * U:25 * U, 9 * U + 2:22 * U + 2]; s[..., :3] = s[..., :3] * (1 - a) + z[..., :3] * a
+o = np.zeros((1024, 1024, 4), np.float32); pega(o, q, 1, 1)
+for x, w, tono in ((153, 31, (92, 54, 30)), (188, 35, (142, 88, 46))):      # pestañas: sin elegir y elegida; por la derecha se unen al libro
+    t = np.dstack([madera((w + 6) * U, 27 * U, tono), np.full((27 * U, (w + 6) * U), 255.0)]).astype(np.float32); marco(t, 0, 0, (w + 6) * U, 27 * U, ORO[:2] + ORO[3:12:2] + ORO[12:], 10); pega(o, t[:, :w * U], x, 2)
+f = np.asarray(Image.fromarray(LIBRO[201:291, 981:1146]).resize((26 * U, 16 * U), Image.LANCZOS)).astype(np.float32); liso = np.dstack([madera(26 * U, 16 * U, (150, 98, 48)), np.full((64, 104), 255.0)]).astype(np.float32); marco(liso, 0, 0, 104, 64, DORADO)
+cubo_ = f[6:58, 47:98]; v = cubo_.astype(np.uint8); yy, xx = np.mgrid[0:52, 0:51]; mcubo = (np.abs(xx - 25.5) / 24 * .5 + np.abs(yy - 25.5) / 26 <= 1.0) & (np.abs(xx - 25.5) < 24)
+def filtro(on, horno_, sobre):
+    t = liso.copy()
+    if horno_:
+        k = t[10:54, 52:94]; k[..., :3] = piedra(42, 44, (134, 132, 128)); marco(k, 0, 0, 42, 44, [(24, 12, 6), (176, 172, 166)]); k[8:12, 8:34, :3] = (50, 46, 44); k[22:38, 9:33, :3] = (24, 12, 6); k[28:38, 12:30, :3] = (244, 130, 30); k[32:38, 16:26, :3] = (255, 222, 96)
+    else: s_ = t[6:58, 47:98]; s_[mcubo, :3] = cubo_[mcubo]
+    if on:
+        for col, g_ in (((14, 34, 10), 12), ((104, 214, 62), 6)): cv2.polylines(z_ := t[..., :3].astype(np.uint8).copy(), [np.int32([(13, 34), (22, 44), (39, 20)])], False, col, g_, cv2.LINE_AA); t[..., :3] = z_
+    else: equis(t, 6.5, 8, 3)
+    return luz(t) if sobre else t
+for v0, h_ in ((41, False), (182, True)):
+    for a in (0, 1):
+        for b in (0, 1): pega(o, filtro(a, h_, b), 152 + 28 * a, v0 + 18 * b)
+ROJO = [(28, 14, 7), (228, 84, 46), (196, 58, 32), (140, 36, 22), (28, 14, 7)]; CLARO = [(28, 14, 7), (255, 244, 222), (236, 214, 178), (190, 156, 112), (28, 14, 7)]
+def celda(n, colores, fondo_=(70, 49, 35)): t = np.dstack([madera(n * U, n * U, fondo_), np.full((n * U, n * U), 255.0)]).astype(np.float32); marco(t, 1, 1, n * U - 2, n * U - 2, colores); return t
+for a, col in enumerate((CLARO, ROJO)):
+    for b in (0, 1):
+        t = celda(25, col, (92, 68, 48) if a == 0 else (70, 49, 35))
+        if b:                                                  # varias recetas en el mismo hueco
+            for x in (70, 79, 88): cv2.circle(z_ := t.astype(np.uint8).copy(), (x, 89), 3, (255, 206, 90, 255), -1, cv2.LINE_AA); t = z_.astype(np.float32)
+        pega(o, t, 29 + 25 * a, 206 + 25 * b)
+for a, col in enumerate((CLARO, ROJO)):
+    for h_ in (0, 1):
+        for b in (0, 1):
+            t = celda(24, col, (92, 68, 48) if a == 0 else (84, 46, 36))
+            if h_: marco(t, 8 * U - 4, 8 * U - 4, 8 * U + 8, 8 * U + 8, [(150, 92, 40)] * 2)
+            else:
+                for k in (9, 15): t[3 * U:21 * U, k * U - 1:k * U + 1, :3] = (150, 92, 40); t[k * U - 1:k * U + 1, 3 * U:21 * U, :3] = (150, 92, 40)
+            pega(o, luz(t) if b else t, 152 + 26 * a, (130 if h_ else 78) + 26 * b)
+t = panel(32, 32, (92, 58, 34)); pega(o, t, 82, 208)
+for b in (0, 1):
+    for a in (0, 1):
+        t = np.zeros((18 * U, 13 * U, 4), np.float32); pts = [(2, 1.5), (11.5, 8.5), (2, 15.5)]; forma(t, [(13 - x, y) for x, y in pts] if a else pts, (255, 226, 130) if b else (240, 164, 56)); pega(o, t, 1 + 13 * a, 208 + 18 * b)
+guardar(o, MC / "recipe_book.png")
+
+# Dragones y hojas de cada boceto
+EM = 5.2; d, x0, y0 = silueta(MESA, [(453,100),(480,73),(520,50),(570,36),(625,28),(633,22),(655,24),(663,33),(655,45),(657,65),(672,88),(695,102),(702,108),(700,75),(703,66),(716,68),(718,40),(728,22),(750,12),(758,18),(752,45),(768,33),(780,28),(795,35),(805,38),(812,48),(835,28),(858,17),(867,30),(858,60),(842,80),(865,84),(852,100),(858,118),(845,124),(880,122),(905,95),(918,65),(908,58),(925,52),(945,60),(1000,68),(1050,92),(1085,125),(1107,148),(1102,152),(1060,135),(1035,140),(1020,156),(960,162),(908,152),(903,162),(890,170),(876,175),(866,168),(850,174),(828,165),(822,152),(770,155),(745,158),(715,150),(700,137),(692,146),(680,140),(660,150),(640,145),(625,130),(618,125),(595,118),(570,126),(552,102),(520,88),(480,90)])
+adorno("mesa", "dragon-mesa", d, (x0 - 205) / EM, (y0 - 170) / EM + 1.4, EM)
+for n, a, b, c_, d_ in (("mesa-arriba-izq", 183, 108, 290, 298), ("mesa-arriba-der", 940, 140, 1134, 310), ("mesa-medio-izq", 172, 365, 264, 512), ("mesa-bajo-izq", 165, 530, 245, 642), ("mesa-medio-der", 1055, 500, 1152, 642), ("mesa-abajo-izq", 172, 928, 310, 1090)): adorno("mesa", n, hojas(MESA, a, b, c_, d_, [(1055, 588, 1092, 642)] if n == "mesa-medio-der" else ()), (a - 205) / EM, (b - 170) / 5.27, EM)
+EH = 5.6; d, x0, y0 = silueta(HORNO, [(544,125),(560,100),(600,65),(650,38),(700,22),(745,20),(760,28),(758,42),(765,70),(785,95),(805,110),(808,75),(825,55),(823,45),(832,22),(855,8),(862,14),(858,45),(870,40),(895,30),(898,45),(912,42),(940,28),(963,20),(968,35),(955,65),(938,82),(945,90),(976,86),(968,100),(955,108),(968,122),(955,130),(985,122),(1003,100),(1010,75),(1002,55),(1020,48),(1040,45),(1090,50),(1150,80),(1195,120),(1230,172),(1226,177),(1200,155),(1160,145),(1130,155),(1118,182),(1100,165),(1060,155),(1010,150),(995,158),(985,165),(970,165),(960,182),(945,199),(915,195),(905,178),(905,165),(890,160),(860,160),(835,160),(815,150),(800,135),(775,132),(765,145),(745,152),(725,145),(715,132),(690,125),(655,133),(640,115),(610,105),(575,110)])
+adorno("horno", "dragon-horno", d, 56 + (x0 - 544) / EH, (y0 - 165) / EH, EH)
+for n, a, b, c_, d_ in (("horno-arriba-izq", 160, 125, 314, 352), ("horno-arriba-der", 992, 143, 1144, 368), ("horno-medio-izq", 172, 525, 276, 698), ("horno-medio-der", 1026, 536, 1142, 700), ("horno-abajo-izq", 192, 982, 316, 1094), ("horno-abajo-der", 1050, 1033, 1144, 1106)): adorno("horno", n, hojas(HORNO, a, b, c_, d_), (a - 223) / 4.97, (b - 165) / 5.4, 5.4)
+d, x0, y0 = silueta(LIBRO, [(497,125),(510,100),(550,60),(600,35),(660,15),(705,8),(715,3),(730,15),(718,25),(720,50),(735,80),(755,100),(765,75),(785,58),(778,45),(785,25),(800,12),(818,8),(815,25),(808,45),(830,32),(855,26),(872,38),(895,22),(910,11),(922,22),(915,55),(898,75),(905,85),(925,82),(918,95),(905,105),(918,115),(945,112),(965,95),(975,65),(975,45),(964,40),(980,25),(1000,33),(1050,30),(1110,48),(1160,85),(1190,125),(1206,150),(1200,154),(1180,130),(1140,118),(1110,130),(1100,150),(1090,135),(1050,128),(1010,140),(985,142),(982,155),(965,168),(925,177),(895,172),(892,155),(880,150),(850,155),(815,160),(780,152),(755,140),(740,150),(730,160),(715,170),(690,172),(660,165),(652,145),(650,125),(645,118),(615,132),(600,110),(560,105),(520,118)])
+adorno("libro", "dragon-libro", d, (x0 - 323) / EL, (y0 - 150) / EL, EL)
+for n, a, b, c_, d_ in (("libro-arriba-izq", 250, 94, 406, 192), ("libro-arriba-der", 1000, 125, 1102, 192), ("libro-pestana", 276, 290, 360, 394), ("libro-medio-der", 1146, 412, 1228, 560), ("libro-abajo-izq", 228, 960, 388, 1184), ("libro-abajo-der", 1043, 1028, 1224, 1174)): adorno("libro", n, hojas(LIBRO, a, b, c_, d_), (a - 323) / EL, (b - 150) / EL, EL)
+
 (RES / "assets/quesitos_interfaz/adornos.txt").write_text("\n".join(lista) + "\n", encoding="utf-8")
 print("\n".join(lista))
