@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="quesitostab"
+version="1.1.0"
+displayName="Quesitos (TAB y chat)"
+displayTest="IGNORE_ALL_VERSION"
+description="TAB y mensajes del chat del servidor Quesitos. Solo cliente."
+[[dependencies.quesitostab]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="CLIENT"
