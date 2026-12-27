@@ -8,7 +8,7 @@ import json, pathlib, re, sys
 raiz = pathlib.Path(__file__).resolve().parents[2]
 version = re.search(r'^version = "(.+)"', (raiz / "pack/pack.toml").read_text(encoding="utf-8"), re.M)[1]
 destino = raiz / "pack/config/fancymenu"
-SERVIDOR = "quesitos.seedloaf.gg"
+SERVIDOR = "45.142.112.239"
 IMG = "[source:local]/config/fancymenu/assets/quesitos/"
 partes = ["type = fancymenu_layout\n"]
 dato = lambda n: '{"placeholder":"%s"}' % n

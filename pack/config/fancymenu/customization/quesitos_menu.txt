@@ -180,7 +180,7 @@ element {
   should_be_affected_by_decoration_overlays = false
   element_loading_requirement_container_identifier = estado-cond
   [loading_requirement_container_meta:estado-cond] = [groups:][instances:estado-req;]
-  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:estado-req] = quesitos.seedloaf.gg
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:estado-req] = 45.142.112.239
   source = [source:local]/config/fancymenu/assets/quesitos/estado.png
 }
 
@@ -197,8 +197,8 @@ element {
   should_be_affected_by_decoration_overlays = false
   element_loading_requirement_container_identifier = conectados-cond
   [loading_requirement_container_meta:conectados-cond] = [groups:][instances:conectados-req;]
-  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:conectados-req] = quesitos.seedloaf.gg
-  source = [source:local]/config/fancymenu/assets/quesitos/n/{"placeholder":"split_text","values":{"input":"{"placeholder":"serverplayercount","values":{"ip":"quesitos.seedloaf.gg"}}","regex":"/","max_parts":"2","split_index":"0"}}.png
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:conectados-req] = 45.142.112.239
+  source = [source:local]/config/fancymenu/assets/quesitos/n/{"placeholder":"split_text","values":{"input":"{"placeholder":"serverplayercount","values":{"ip":"45.142.112.239"}}","regex":"/","max_parts":"2","split_index":"0"}}.png
 }
 
 element {
@@ -214,8 +214,8 @@ element {
   should_be_affected_by_decoration_overlays = false
   element_loading_requirement_container_identifier = maximo-cond
   [loading_requirement_container_meta:maximo-cond] = [groups:][instances:maximo-req;]
-  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:maximo-req] = quesitos.seedloaf.gg
-  source = [source:local]/config/fancymenu/assets/quesitos/m/{"placeholder":"split_text","values":{"input":"{"placeholder":"serverplayercount","values":{"ip":"quesitos.seedloaf.gg"}}","regex":"/","max_parts":"2","split_index":"1"}}.png
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:maximo-req] = 45.142.112.239
+  source = [source:local]/config/fancymenu/assets/quesitos/m/{"placeholder":"split_text","values":{"input":"{"placeholder":"serverplayercount","values":{"ip":"45.142.112.239"}}","regex":"/","max_parts":"2","split_index":"1"}}.png
 }
 
 element {
@@ -231,7 +231,7 @@ element {
   should_be_affected_by_decoration_overlays = false
   element_loading_requirement_container_identifier = estado-apagado-cond
   [loading_requirement_container_meta:estado-apagado-cond] = [groups:][instances:estado-apagado-req;]
-  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if_not][req_id:estado-apagado-req] = quesitos.seedloaf.gg
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if_not][req_id:estado-apagado-req] = 45.142.112.239
   source = [source:local]/config/fancymenu/assets/quesitos/estado-apagado.png
 }
 
@@ -253,7 +253,7 @@ element {
   button_element_executable_block_identifier = entrar-bloque
   navigatable = true
   [executable_block:entrar-bloque][type:generic] = [executables:entrar-accion;]
-  [executable_action_instance:entrar-accion][action_type:joinserver] = quesitos.seedloaf.gg
+  [executable_action_instance:entrar-accion][action_type:joinserver] = 45.142.112.239
 }
 
 element {
