@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8","package":"quesitos.silla.mixin","compatibilityLevel":"JAVA_17","mixins":["PonerSillaMixin","MontarMixin","InventarioMixin","AsientoMixin"],"client":["DibujoMixin","PosturaMixin","CamaraMixin"],"injectors":{"defaultRequire":1}}
