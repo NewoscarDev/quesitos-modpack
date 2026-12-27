@@ -10,3 +10,4 @@ dist/
 !pack/mods/quesitos-interfaz-*.jar
 !pack/mods/quesitos-1.*.jar
 !pack/mods/quesitos-silla-*.jar
+!pack/quesitos-ram.jar

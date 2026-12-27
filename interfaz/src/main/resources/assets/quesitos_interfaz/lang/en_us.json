@@ -2,5 +2,16 @@
   "key.categories.quesitos": "Quesitos",
   "key.quesitos.luz": "Ver en la oscuridad",
   "quesitos.luz.si": "Ver en la oscuridad: activado",
-  "quesitos.luz.no": "Ver en la oscuridad: desactivado"
+  "quesitos.luz.no": "Ver en la oscuridad: desactivado",
+  "quesitos.entrada.1": "Entrando en Quesitos",
+  "quesitos.entrada.2": "Puede quedarse quieto unos segundos: no lo cierres",
+  "quesitos.ram.titulo": "¿Quieres elegir la memoria antes de jugar?",
+  "quesitos.ram.pregunta": "Al abrir Quesitos saldrá una ventana para elegir cuánta RAM usa el juego.",
+  "quesitos.ram.si": "Sí, activar",
+  "quesitos.ram.no": "No, gracias",
+  "quesitos.ram.listo": "Ya casi está",
+  "quesitos.ram.cierra": "Cierra el juego y también la ventana de Prism Launcher. La próxima vez que lo abras ya podrás elegir la RAM.",
+  "quesitos.ram.cerrar": "Cerrar el juego",
+  "quesitos.ram.fallo": "No se ha podido activar. Puedes cambiar la memoria en Prism: Editar, Configuración, Memoria.",
+  "quesitos.ram.volver": "Volver al menú"
 }

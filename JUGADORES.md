@@ -11,6 +11,12 @@ Necesitas Windows 10 u 11, una cuenta de Microsoft con **Minecraft Java comprado
 
 **¿Ya lo tenías instalado con Quesitos.exe?** No hace falta repetir nada. Si el antivirus te ha borrado ese programa, tu juego sigue en `%LOCALAPPDATA%\Quesitos\prism`: abre ahí `prismlauncher.exe`.
 
+## Memoria (RAM)
+
+Antes de abrirse el juego sale una ventana para elegir cuánta memoria usa. Mueve la barra y pulsa **Jugar**. La próxima vez sale con lo que elegiste y, si no tocas nada, empieza sola a los 15 segundos. Si cierras la ventana, el juego no se abre.
+
+**Si ya tenías Quesitos de antes:** el menú del juego te preguntará si quieres activarla. Pulsa **Sí, activar**, cierra el juego y cierra también Prism. Desde la siguiente vez ya sale.
+
 ## Teclas
 
 La primera vez que abres el juego, Quesitos reparte las teclas de todos los mods para que no se pisen. Si ya habías cambiado alguna, se respeta. Puedes cambiarlas cuando quieras en **Opciones → Controles**: las actualizaciones no te las tocan.
@@ -64,7 +70,8 @@ Tu carpeta de Quesitos es `C:\Quesitos`, o `%LOCALAPPDATA%\Quesitos\prism` si lo
 - **El juego no abre desde que añadiste un mod:** quita ese mod de `instances\Quesitos\.minecraft\mods`, dentro de tu carpeta de Quesitos.
 - **No se puede conectar o «Unknown host»:** el servidor está apagado. Pregunta en Discord.
 - **Se abrió con la cuenta equivocada:** abre `prismlauncher.exe` y cámbiala arriba a la derecha.
-- **Va a tirones:** en ese mismo programa, clic derecho en Quesitos → **Editar → Configuración → Memoria**.
+- **Al entrar se queda quieto:** la primera vez de cada sesión tarda entre 10 y 20 segundos. Espera sin cerrarlo. Si Windows avisa de que «no responde», elige **Esperar a que el programa responda**.
+- **Va a tirones:** prueba con más memoria en la ventana que sale antes de jugar. También se cambia en Prism: clic derecho en Quesitos → **Editar → Configuración → Memoria**, si no usas esa ventana.
 - **Desinstalar:** borra tu carpeta de Quesitos y el icono. Ahí están también tus capturas y ajustes.
 
 El juego se abre con [Prism Launcher](https://prismlauncher.org), un programa libre. Quesitos no es un producto oficial de Minecraft ni está aprobado por Mojang o Microsoft, ni por Prism Launcher.

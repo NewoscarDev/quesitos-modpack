@@ -13,8 +13,8 @@ web = 'https://newoscardev.github.io/quesitos-modpack/'
 i = 'instances/Quesitos/'; m = i + '.minecraft/'
 poner = {
  'prismlauncher.cfg': '[General]\nConfigVersion=1.3\nLanguage=es\nApplicationTheme=dark\nIconTheme=flat_white\nAutomaticJavaDownload=true\nAutomaticJavaSwitch=true\nUserAskedAboutAutomaticJavaDownload=true\nSelectedInstance=Quesitos\n',
- # 4 GB: cabe también en ordenadores de 8 GB.
- i + 'instance.cfg': '[General]\nConfigVersion=1.3\nInstanceType=OneSix\nname=Quesitos\niconKey=quesitos\nOverrideCommands=true\nPreLaunchCommand="\\"$INST_JAVA\\" -jar packwiz-installer-bootstrap.jar ' + web + 'pack/pack.toml"\nOverrideMemory=true\nMinMemAlloc=1024\nMaxMemAlloc=4096\nJoinServerOnLaunch=false\n',
+ # La memoria la pregunta quesitos-ram.jar antes de abrir el juego; 4 GB es solo por si esa ventana fallara.
+ i + 'instance.cfg': '[General]\nConfigVersion=1.3\nInstanceType=OneSix\nname=Quesitos\niconKey=quesitos\nOverrideCommands=true\nPreLaunchCommand="\\"$INST_JAVA\\" -jar packwiz-installer-bootstrap.jar ' + web + 'pack/pack.toml"\nWrapperCommand="\\"$INST_JAVA\\" -Xmx96m -jar \\"$INST_MC_DIR/quesitos-ram.jar\\""\nOverrideMemory=true\nMinMemAlloc=1024\nMaxMemAlloc=4096\nJoinServerOnLaunch=false\n',
  i + 'mmc-pack.json': '{"formatVersion":1,"components":[{"uid":"net.minecraft","version":"1.20.1","important":true},{"uid":"net.minecraftforge","version":"47.4.32"}]}',
  'LICENCIAS.txt': 'Prism Launcher 12.0.0 se incluye sin modificar (GPL-3.0). Codigo: https://github.com/PrismLauncher/PrismLauncher/tree/12.0.0\npackwiz-installer-bootstrap (MIT): https://github.com/packwiz/packwiz-installer-bootstrap\nQuesitos no es un producto oficial de Minecraft ni de Prism Launcher.\n',
 }
