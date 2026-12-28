@@ -366,7 +366,7 @@ hash = "3fa5c920e092895e28d50d219868eedafc46c196ba5fd5332bb43f030a827914"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/version.png"
-hash = "cb1a68635967675bce264cb0b17888caa74f749ab2d14ba3bab708ac8469f76c"
+hash = "090a472c686db3fe3000175aa3823e056fdcb36bb740d6fc0b9204bc362861d0"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/vida/barco.apng"
@@ -745,6 +745,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "0fee87abd81391d7152c2d2a4ba3170410f59bb3e38fbc51724d66c4bc521992"
+metafile = true
+
+[[files]]
+file = "mods/more-albinos-book-of-dragons.pw.toml"
+hash = "49b762e6158ad985e179fcdd5cdb1e1dca6d1a61044509906c61cae0cfd7d895"
 metafile = true
 
 [[files]]
