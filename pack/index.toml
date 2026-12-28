@@ -366,7 +366,7 @@ hash = "3fa5c920e092895e28d50d219868eedafc46c196ba5fd5332bb43f030a827914"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/version.png"
-hash = "090a472c686db3fe3000175aa3823e056fdcb36bb740d6fc0b9204bc362861d0"
+hash = "185acd9a41e075b95bf24e8b2b91ddd434c407359e0599ba2a4b22409f260eef"
 
 [[files]]
 file = "config/fancymenu/assets/quesitos/vida/barco.apng"
@@ -485,6 +485,11 @@ metafile = true
 [[files]]
 file = "mods/chat-heads.pw.toml"
 hash = "7eac00def4395b62dc85d04a9f52e022736404fd44c1cd11b052fdab127ec7cb"
+metafile = true
+
+[[files]]
+file = "mods/chisels-bits.pw.toml"
+hash = "bb8b36ded9744d09db566e56b13368b6f4396180b531b36323982c852bea09d2"
 metafile = true
 
 [[files]]
@@ -858,6 +863,11 @@ hash = "1454127c79d47d506e3d602f58e45b7b129a8c4a5a19bf3ef33f3e4f618babef"
 [[files]]
 file = "mods/quesitos-silla-1.1.0.jar"
 hash = "bba0ddbe106d063940dc89156b3603bb6fa6b4ff2e6348c9fcb980197a550375"
+
+[[files]]
+file = "mods/refined-storage.pw.toml"
+hash = "4f8fa2d8bba834bac3240024294ff9f2881fe20e11d775a93497dec5d25be571"
+metafile = true
 
 [[files]]
 file = "mods/renderscale.pw.toml"
